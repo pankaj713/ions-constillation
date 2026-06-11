@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "schema_description": "IONS Donor Constellation — node schema. Every node in the constellation conforms to this structure. All financial figures in USD unless otherwise noted. All dates ISO 8601.",
+  "node_template": {
+    "id": "string — unique slug",
+    "label": "string — short display name for graph",
+    "node_kind": "ions | person_focus | person_connector | foundation_priority | foundation_active | vc_fund | initiative | peer_institution | ions_staff | ions_board",
+    "cohort": "A_active_institutional | B_active_individual | C_external_prospect | D_lapsed_reengagement | ions_internal | connector",
+    "identity": {
+      "full_name": "string",
+      "display_name": "string",
+      "type": "Individual | Foundation | VC fund | Charitable trust | Funder collective | Peer institution | Initiative",
+      "primary_role": "string",
+      "age_or_founded": "string",
+      "location": "string",
+      "nationality": "string",
+      "primary_website": "string — URL",
+      "wikipedia_url": "string — URL or null",
+      "linkedin_url": "string — URL or null",
+      "secondary_links": ["array of URLs"]
+    },
+    "capacity": {
+      "wealth_or_assets_tier": "Very High | High | Substantial | Mid | Unknown",
+      "assets_usd": "number or null",
+      "annual_giving_usd": "number or null",
+      "typical_grant_size": "string",
+      "largest_documented_gift": "string",
+      "primary_wealth_source": "string",
+      "estate_phase": "Active accumulation | Plateau | Active legacy planning | Estate execution | NA",
+      "application_policy": "string"
+    },
+    "strategic_alignment_ions": {
+      "ionsy_score": "0-3 integer",
+      "ionsy_rationale": "string",
+      "ionsx_score": "0-3 integer",
+      "ionsx_rationale": "string",
+      "strong_foundation_score": "0-3 integer",
+      "strong_foundation_rationale": "string",
+      "global_mindchange_score": "0-3 integer",
+      "global_mindchange_rationale": "string",
+      "stated_funding_priorities": ["array of strings"],
+      "stated_exclusions": ["array of strings"],
+      "best_fit_ions_program": "string"
+    },
+    "existing_relationship": {
+      "status": "Active major | Active mid | Lapsed major | Lapsed mid | Cold prospect | Warm prospect | Cultivating | Stewarding",
+      "first_ions_gift_year": "string or null",
+      "last_ions_gift_year": "string or null",
+      "ions_giving_history": {
+        "FY20": "string — tier or null",
+        "FY21": "string — tier or null",
+        "FY22": "string — tier or null",
+        "FY23": "string — tier or null",
+        "FY24": "string — tier or null",
+        "FY25": "string — tier or null"
+      },
+      "cumulative_giving_tier": "string",
+      "notable_ions_interactions": ["array of strings"],
+      "personal_connections_at_ions": ["array of strings — name + role"],
+      "current_owner_at_ions": "string"
+    },
+    "network_position": {
+      "founded_or_chairs": ["array of strings"],
+      "boards_served": ["array of strings"],
+      "co_funded_with": ["array of strings"],
+      "close_collaborators": ["array of strings"],
+      "direct_connections_to_active_ions_donors": ["array of {name, nature_of_connection}"],
+      "direct_connections_to_prospects": ["array of {name, nature_of_connection}"]
+    },
+    "readiness": {
+      "readiness_score": "0-5 integer",
+      "readiness_rationale": "string",
+      "recommended_ask_size": "string",
+      "recommended_ask_timing": "string",
+      "recommended_ask_type": "Personal gift | Foundation grant | Planned giving | Campaign cabinet role | Programmatic partnership",
+      "recommended_ask_owner": "string — name + role",
+      "stewardship_before_ask": ["array of strings"],
+      "risks_and_nuances": "string"
+    },
+    "action_layer": {
+      "next_step_summary": "string",
+      "next_step_owner": "string",
+      "draft_email_subject": "string",
+      "draft_email_body": "string — full email",
+      "talking_points": ["array of strings"],
+      "supporting_evidence": ["array of strings"]
+    },
+    "provenance": {
+      "confidence_overall": "Verified | Likely | Inferred",
+      "sources": ["array of strings"],
+      "last_refresh_date": "YYYY-MM-DD",
+      "unverified_claims_requiring_user_input": ["array of strings"]
+    }
+  }
+}

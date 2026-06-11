@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "compiled": "2026-05-14",
+  "version": "v0.19",
+  "source_note": "Compiled from IONS Annual Reports FY2017, FY2018, FY2019, FY2020, FY2023, FY2024, FY2025 (FY2021-22 hosted on Google Drive; not text-extractable in this session). FY2015 and FY2014 donor pages did not render via PDF text extraction. Banding structure changed in FY2023 from 'Explorers/Leadership/Founders/Presidents Circle' to 'Visionaries/Honor Roll' tiers. Tier-to-tier mapping: FY17-FY19 'Explorers Circle ($50K+)' approximates FY20+ '$100K-$249K + $25K-$99K'. FY17-FY19 'Leadership Circle ($25K-$50K)' approximates FY20+ '$25K-$99K'.",
+  "fiscal_years_scraped": ["FY2017", "FY2018", "FY2019", "FY2020", "FY2023", "FY2024", "FY2025"],
+  "fiscal_years_pending_scrape": ["FY2014", "FY2015", "FY2016", "FY2021-22"],
+  "edgar_mitchell_founders_circle_lifetime_1M_plus": {
+    "definition": "Cumulative lifetime gifts $1M+ honored in perpetuity. First appeared as named tier in FY23 report; structurally consistent across FY23, FY24, FY25.",
+    "members_consistent_across_FY23_FY24_FY25": [
+      "Anonymous (2)",
+      "BIAL Foundation",
+      "Daphne Crocker-White",
+      "Harriett Crosby",
+      "Carla V.R. Delray (deceased)",
+      "Federico & Elvia Faggin",
+      "John E. Fetzer Institute",
+      "Betsy Gordon",
+      "Christina & James Grote",
+      "Elda Hartley (deceased)",
+      "Sally Krahn (deceased)",
+      "Calvin & Marilyn LeHew",
+      "Payne Middleton (deceased)",
+      "Linda O'Bryant",
+      "Fred Segal (deceased)",
+      "Paul (deceased) & Diane Temple",
+      "Ian & Victoria Watson",
+      "George Zimmer"
+    ],
+    "members_added_or_removed_across_years": {
+      "Bokara Legendre (deceased)": "appeared in FY20 Founders Circle ($1M+); not in FY23-FY25 lists",
+      "FY25_additions_vs_FY23": ["Anonymous (3) up from (2) — implies one new anonymous founder added"]
+    },
+    "deceased_with_potentially_open_estate_windows": [
+      {"name": "Paul Temple", "died": 2019, "implication": "Estate gifts likely flowing FY20-FY25; widow Diane Temple still active Life Director and donor"},
+      {"name": "Carla V.R. Delray", "died": "pre-2020", "implication": "Estate has been resolving since at least FY20"},
+      {"name": "Elda Hartley", "died": "pre-2020", "implication": "Long-resolved estate"},
+      {"name": "Sally Krahn", "died": "pre-2020", "implication": "Long-resolved estate"},
+      {"name": "Fred Segal", "died": "2021", "implication": "Estate gifts flowing FY22-FY24 via Segal Family United World fund"},
+      {"name": "Bokara Legendre", "died": "pre-2019", "implication": "Appeared in FY20 only; estate likely resolved"},
+      {"name": "Payne Middleton", "died": "by FY23", "implication": "Reported as Visionary $500K-$999K in FY23 specifically — estate distribution year"},
+      {"name": "Austin F. Marx", "died": "2025", "implication": "Just deceased; estate window OPEN. MIT physics + Hewlett-Packard 30yr career. Long-term Life Director. Significant prospect."},
+      {"name": "Sandra S. Hobson", "died": "2025", "implication": "Just deceased; estate window OPEN. Former SFMOMA Board President. Co-founded Hobson Family Foundation. Life Director. Significant prospect."},
+      {"name": "Eve Konstantine", "died": "January 2025", "implication": "Estate window OPEN. Longtime supporter, 'Vibrational Intelligence' framework, Barbara Marx Hubbard network."}
+    ]
+  },
+  "donor_multi_year_matrix": {
+    "_note": "Tier shown for each fiscal year. EC50=Explorers Circle ($50K+), LC25-50=Leadership Circle ($25-50K), FC10-25=Founders Circle ($10-25K), PC5-10=Presidents Circle ($5-10K), IC2-5=Investors Circle ($2-5K), PC1-2=Patrons Circle ($1-2K), V500K=Visionaries $500K-$999K, V250K=Visionaries $250K-$499K, V100K=Visionaries $100K-$249K, V25K=Visionaries $25K-$99K, E10K=Explorers $10K-$24K, E5K=Explorers $5K-$9K. Blank=not on Honor Roll that year (or appeared in lower-tier not tracked).",
+    "Emerald Gate Charitable Trust": {
+      "FY2017": "LC25-50",
+      "FY2018": "LC25-50",
+      "FY2019": "EC50",
+      "FY2020": "V100K",
+      "FY2023": "V25K",
+      "FY2024": "V25K",
+      "FY2025": "V25K",
+      "pattern": "9+ consecutive years of giving. Peaked at FY20 V100K ($100K-$249K tier), now consistent at V25K ($25K-$99K) for FY23-FY25 era. ~$200K/yr per Karen's read consistent with this. Active funder; uplift opportunity is to return to or exceed FY20 level.",
+      "relationship": "Dominik chairs Emerald Gate (former IONS board); Yotopoulos CEO (IONS-network node via Merraki)"
+    },
+    "BIAL Foundation": {
+      "FY2017": "EC50",
+      "FY2018": "EC50",
+      "FY2019": "EC50",
+      "FY2020": "V25K",
+      "FY2023": "V25K (also Edgar Mitchell Founders Circle $1M+ lifetime)",
+      "FY2024": "V25K (also Edgar Mitchell Founders Circle $1M+ lifetime)",
+      "FY2025": "V25K (also Edgar Mitchell Founders Circle $1M+ lifetime)",
+      "pattern": "9+ consecutive years. Was at EC50 ($50K+) FY17-FY19, dropped to V25K ($25K-$99K) from FY20 onward, but is in Edgar Mitchell Founders Circle ($1M+ lifetime) — suggesting historical larger gifts.",
+      "relationship": "Portugal-based foundation. Long-time research partnership via Wahbeh, Radin, Delorme. Co-sponsored 'Behind and Beyond the Brain' conference. FY25 partnered with Portuguese public TV on documentary."
+    },
+    "John Sperling Foundation": {
+      "FY2017": "",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "V100K",
+      "FY2023": "V25K",
+      "FY2024": "E10K",
+      "FY2025": "E5K",
+      "pattern": "DECLINING TRAJECTORY. Peaked at V100K ($100K-$249K) in FY20, dropped a tier each subsequent year. Now at E5K ($5K-$9K) in FY25. Phoenix-based, founder of University of Phoenix. Likely steward succession issue.",
+      "relationship": "Named on public Impact Funders page (noetic.org/support/impact-partners/) alongside Emerald Gate and BIAL — flagship status doesn't match declining giving. Worth investigating who at Sperling is the current contact."
+    },
+    "Linda O'Bryant": {
+      "FY2017": "FC10-25",
+      "FY2018": "EC50 (separate listing)",
+      "FY2019": "EC50",
+      "FY2020": "V250K",
+      "FY2023": "V500K",
+      "FY2024": "V500K",
+      "FY2025": "V500K",
+      "pattern": "INCREASING TRAJECTORY. From FC10-25 in FY17 to V500K ($500K-$999K) FY23-FY25. Endowed the $100K Linda G. O'Bryant Noetic Sciences Research Prize. Joined Edgar Mitchell Founders Circle ($1M+ lifetime).",
+      "relationship": "Board member since at least FY16. Joined IONS in 1980s after series of psychic experiences. On Edgar Mitchell Founders Circle. Most reliable major-donor anchor."
+    },
+    "Claudia Welss": {
+      "FY2017": "FC10-25",
+      "FY2018": "EC50",
+      "FY2019": "EC50",
+      "FY2020": "V100K",
+      "FY2023": "V25K (now also Chair/Interim CEO with $300K salary)",
+      "FY2024": "V25K",
+      "FY2025": "V25K",
+      "pattern": "Declining giving since taking on Interim CEO + Chair role FY22+. Earlier as board member only, was at V100K. Salary appears to have replaced giving.",
+      "relationship": "Board Chair from 2017+, now Executive Chair (Interim CEO responsibilities 2022-FY24 consolidated into the Executive Chair role). NEXUS Global founder."
+    },
+    "George Zimmer": {
+      "FY2017": "EC50",
+      "FY2018": "EC50",
+      "FY2019": "EC50",
+      "FY2020": "EC50 (Founders Circle)",
+      "FY2023": "V100K",
+      "FY2024": "V100K (Founders Circle $1M+)",
+      "FY2025": "V25K",
+      "pattern": "Edgar Mitchell Founders Circle lifetime member. Recent giving trended down from V100K (FY23-FY24) to V25K (FY25). Worth checking why.",
+      "relationship": "Founder of Men's Wearhouse, well-known philanthropist. Board member."
+    },
+    "Calvin & Marilyn LeHew": {
+      "FY2017": "FC10-25",
+      "FY2018": "FC10-25",
+      "FY2019": "FC10-25",
+      "FY2020": "V100K (also Edgar Mitchell Founders Circle $1M+)",
+      "FY2023": "V100K (also Edgar Mitchell Founders Circle $1M+)",
+      "FY2024": "V100K (also Edgar Mitchell Founders Circle $1M+)",
+      "FY2025": "E5K",
+      "pattern": "INCREASING then SHARP DROP. From FC10-25 (FY17-FY19) to V100K (FY20-FY24) — significant uplift coinciding with joining board. Then dropped to E5K in FY25 (no public explanation; possibly health-related or completing pledged commitment).",
+      "relationship": "Board member since ~2014, Life Director. Tennessee businessman. On Edgar Mitchell Founders Circle."
+    },
+    "Olivia Hansen": {
+      "FY2017": "LC25-50",
+      "FY2018": "LC25-50",
+      "FY2019": "LC25-50",
+      "FY2020": "V25K",
+      "FY2023": "E10K (FY23) / E10K (FY24)",
+      "FY2024": "E10K",
+      "FY2025": "V25K",
+      "pattern": "Long-term consistent giver. 8+ consecutive years. FY25 bounced back to V25K from E10K. Reliable mid-major donor.",
+      "relationship": "Legacy Society member. Estate plans include IONS."
+    },
+    "John Brockway Huntington Foundation": {
+      "FY2017": "EC50",
+      "FY2018": "EC50",
+      "FY2019": "EC50",
+      "FY2020": "V25K",
+      "FY2023": "V25K",
+      "FY2024": "E10K",
+      "FY2025": "V25K",
+      "pattern": "9+ consecutive years. EC50 → V25K → E10K → V25K range. Stable but variable mid-major institutional funder.",
+      "relationship": "Liz Huntington (Board Member + Development Committee Chair) is the steward. Direct board representation."
+    },
+    "Federico & Elvia Faggin / Faggin Foundation": {
+      "FY2017": "LC25-50 (Faggin Foundation specifically)",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "",
+      "FY2023": "Edgar Mitchell Founders Circle $1M+ lifetime",
+      "FY2024": "Edgar Mitchell Founders Circle $1M+ lifetime",
+      "FY2025": "Edgar Mitchell Founders Circle $1M+ lifetime",
+      "pattern": "Foundation gave at LC25-50 in FY17 specifically, then drops off Honor Roll tiers. But Faggins are in Edgar Mitchell Founders Circle ($1M+ lifetime) — meaning historical cumulative giving exceeds $1M. Current annual contributions may be below Honor Roll thresholds.",
+      "relationship": "Federico Faggin himself is connected node; Foundation self-sustaining from $13M endowed corpus, $300K-$870K/yr disbursements. Strong endorsement value beyond cash."
+    },
+    "John E. Fetzer Institute": {
+      "FY2017": "LC25-50",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "",
+      "FY2023": "Edgar Mitchell Founders Circle $1M+ lifetime",
+      "FY2024": "Edgar Mitchell Founders Circle $1M+ lifetime",
+      "FY2025": "Edgar Mitchell Founders Circle $1M+ lifetime",
+      "pattern": "Same pattern as Faggin: large historical lifetime giving ($1M+) but not appearing in current annual Honor Roll tiers. Funded the 'Science within Consciousness' grant per Infinity Foundation. May be reactivation prospect.",
+      "relationship": "Kalamazoo MI-based, $500M+ assets, mission-aligned on spirit/love/wisdom. Strong reactivation candidate."
+    },
+    "James Temerty": {
+      "FY2017": "EC50",
+      "FY2018": "EC50",
+      "FY2019": "",
+      "FY2020": "V250K",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "",
+      "pattern": "Canadian power-industry billionaire (Northland Power). Major spike to V250K in FY20 ($250K-$499K), then disappears from Honor Roll FY23-FY25. LAPSED MAJOR DONOR — reactivation prospect.",
+      "relationship": "Founder Northland Power, est. net worth ~$1B+. Order of Canada. Worth investigating why he stopped giving."
+    },
+    "Patrick H. Laing": {
+      "FY2017": "",
+      "FY2018": "LC25-50",
+      "FY2019": "",
+      "FY2020": "V25K",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "",
+      "pattern": "Appeared FY18 and FY20 at $25K-$50K tier, then disappears. LAPSED — reactivation prospect."
+    },
+    "Patricia Beck Phillips Foundation": {
+      "FY2017": "PC1-2 (small)",
+      "FY2018": "PC1-2 (small)",
+      "FY2019": "",
+      "FY2020": "V100K (with memorial-gift context — Charles Phillips deceased)",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "PC1-2 (small)",
+      "pattern": "Spike to V100K in FY20 was Patricia's memorial gift for husband Charles. Returned to PC1-2 small giving FY25. May still be an active relationship at smaller scale.",
+      "relationship": "Couple gave for 14+ years. Tribute section FY20 noted gift specifically went to IONS Discovery Lab investigation of exceptional healers."
+    },
+    "Three Swallows Foundation": {
+      "FY2017": "EC50",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "V25K",
+      "FY2023": "V25K",
+      "FY2024": "",
+      "FY2025": "E10K",
+      "pattern": "Long-term reliable institutional funder. Has supported NextGen scholarships and program work. 5+ years documented giving."
+    },
+    "Diane Temple": {
+      "FY2017": "(Edgar Mitchell Founders Circle with Paul $1M+)",
+      "FY2018": "(Edgar Mitchell Founders Circle with Paul $1M+)",
+      "FY2019": "(Edgar Mitchell Founders Circle with Paul $1M+)",
+      "FY2020": "V25K (Paul deceased 2019; Diane continuing)",
+      "FY2023": "V25K (Edgar Mitchell Founders Circle)",
+      "FY2024": "V25K",
+      "FY2025": "E10K",
+      "pattern": "Paul Temple co-founded IONS with Edgar Mitchell in 1973. Was primary funder for 46 years until death 2019. Diane Temple Life Director, continuing giving at V25K-E10K levels. Daughter Paulina Yampolsky on board.",
+      "relationship": "MOST HISTORICALLY SIGNIFICANT IONS family relationship. Edgar Mitchell Founders Circle. Estate window post-Paul still active."
+    },
+    "Hittman Family Foundation / Mark Gober": {
+      "FY2017": "FC10-25 (Mark Gober)",
+      "FY2018": "EC50 (Mark Gober + Hittman combined)",
+      "FY2019": "EC50",
+      "FY2020": "E10K (Mark Gober and the Hittman Family Foundation)",
+      "FY2023": "E10K",
+      "FY2024": "E10K",
+      "FY2025": "E10K",
+      "pattern": "Consistent E10K-EC50 range for 8+ years. Mark Gober is on the Board. Hittman Family Foundation is his family vehicle."
+    },
+    "Richard & Connie Adams": {
+      "FY2017": "LC25-50",
+      "FY2018": "LC25-50",
+      "FY2019": "",
+      "FY2020": "V25K (Richard deceased *)",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "",
+      "pattern": "Richard Adams now deceased per FY24 listing (*). Couple gave consistently FY17-FY20 at $25K-$50K. Estate window for Richard appears resolved or quietly continuing via Connie."
+    },
+    "Marilyn Clements / The Clements Foundation Inc.": {
+      "FY2017": "LC25-50",
+      "FY2018": "FC10-25",
+      "FY2019": "FC10-25 (also paired with The Clements Foundation Inc.)",
+      "FY2020": "E10K",
+      "FY2023": "E10K",
+      "FY2024": "",
+      "FY2025": "E10K",
+      "pattern": "8+ years consistent giver. Steady at E10K range now after early larger gifts."
+    },
+    "Ray Benton Family Fund": {
+      "FY2017": "LC25-50",
+      "FY2018": "LC25-50",
+      "FY2019": "",
+      "FY2020": "E10K",
+      "FY2023": "",
+      "FY2024": "E10K",
+      "FY2025": "E10K",
+      "pattern": "Long-term consistent. Notable: 'Ray Benton Family Fund' appears in Visionary Circle (Legacy Society) of all years AND active giving. Strong relationship."
+    },
+    "Mental Insight Foundation": {
+      "FY2017": "EC50",
+      "FY2018": "EC50",
+      "FY2019": "",
+      "FY2020": "",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "",
+      "pattern": "Two-year giver in EC50 ($50K+) FY17-FY18. FUNDED iRest meditation research for older adults specifically. LAPSED — but possibly because grant cycle completed. Reactivation prospect for relevant program."
+    },
+    "Fred Tsao": {
+      "FY2017": "",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "V25K",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "",
+      "pattern": "One-time at V25K in FY20. Octave Institute founder (China), keynote speaker at 2019 conference. LAPSED single-year donor."
+    },
+    "Vishen Lakhiani (Mindvalley)": {
+      "FY2017": "",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "V25K",
+      "pattern": "NEW MAJOR DONOR in FY25. Mindvalley founder. $25K-$99K range first appearance. Significant catch — Mindvalley has 20M+ consciousness/personal-growth audience."
+    },
+    "SMJ Spark Foundation / Josh Mittledorf": {
+      "FY2017": "IC2-5 (Josh Mitteldorf, no foundation)",
+      "FY2018": "IC2-5 (Josh Mitteldorf, no foundation)",
+      "FY2019": "",
+      "FY2020": "",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "V100K (SMJ Spark Foundation, Josh Mittledorf)",
+      "pattern": "MAJOR UPLIFT FY25. Was IC2-5 ($2K-$5K) personal donor FY17-FY18. Now formed SMJ Spark Foundation and gave at V100K ($100K-$249K). Aging-research scientist; theoretical biologist (Univ of Arizona). Top FY25 new institutional funder.",
+      "relationship": "Was a small personal donor; now systematizing giving via foundation. Worth deep relationship investment."
+    },
+    "3 C's Foundation": {
+      "FY2017": "",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "V25K",
+      "pattern": "NEW FY25. First appearance at $25K-$99K tier. Unidentified — needs research on who 3 C's Foundation is."
+    },
+    "N. Franklin Adkinson, Jr., MD & Judy Adkinson": {
+      "FY2017": "PC1-2 (Franklin & Judy Adkinson)",
+      "FY2018": "PC1-2",
+      "FY2019": "",
+      "FY2020": "V25K (Richard & Connie Adams listed separately at V25K)",
+      "FY2023": "V25K",
+      "FY2024": "V25K",
+      "FY2025": "V25K",
+      "pattern": "UPLIFTING DONOR. Was PC1-2 ($1-2K) FY17-FY18, now consistent V25K ($25K-$99K) FY23-FY25. Major-donor cultivation success."
+    },
+    "Lou & Ronda Leeburg": {
+      "FY2017": "FC10-25",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "E10K",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "",
+      "pattern": "Lou Leeburg is Life Director. Sporadic Honor Roll appearances; consistent member-level giving expected."
+    },
+    "F. Bruce & Nancy Roberts": {
+      "FY2017": "FC10-25",
+      "FY2018": "FC10-25",
+      "FY2019": "",
+      "FY2020": "E10K",
+      "FY2023": "E10K",
+      "FY2024": "E10K",
+      "FY2025": "E10K",
+      "pattern": "Life Directors. 8+ years consistent E10K-FC10-25 range giving. Strong relationship."
+    },
+    "Stanny Foundation": {
+      "FY2017": "EC50",
+      "FY2018": "EC50",
+      "FY2019": "",
+      "FY2020": "E10K",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "",
+      "pattern": "Strong EC50 donor FY17-FY18. Now LAPSED. Worth investigating."
+    },
+    "Glenn & April Bucksbaum": {
+      "FY2017": "PC5-10",
+      "FY2018": "PC5-10",
+      "FY2019": "",
+      "FY2020": "E10K",
+      "FY2023": "",
+      "FY2024": "",
+      "FY2025": "",
+      "pattern": "Iowa real estate family (General Growth Properties). Lapsed after FY20."
+    },
+    "Christopher Cherney": {
+      "FY2017": "",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "",
+      "FY2023": "E10K",
+      "FY2024": "E10K",
+      "FY2025": "E10K",
+      "pattern": "Newer 3-year consistent E10K donor FY23-FY25."
+    },
+    "Martha Easter-Wells": {
+      "FY2017": "IC2-5 / PC5-10",
+      "FY2018": "PC5-10",
+      "FY2019": "",
+      "FY2020": "E10K",
+      "FY2023": "E10K",
+      "FY2024": "E10K",
+      "FY2025": "E10K",
+      "pattern": "Long-term steady. UPLIFTING — went from $2K-$10K range FY17-FY18 to consistent E10K FY20-FY25."
+    },
+    "Anna & Luigi Morelli / The Marco Project Fund": {
+      "FY2017": "",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "",
+      "FY2023": "E10K",
+      "FY2024": "E10K",
+      "FY2025": "E10K",
+      "pattern": "Newer consistent E10K donor FY23-FY25."
+    },
+    "Edna Wardlaw Charitable Trust": {
+      "FY2017": "",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "",
+      "FY2023": "E10K",
+      "FY2024": "",
+      "FY2025": "E10K",
+      "pattern": "Newer institutional donor. Trust giving suggests bequest-style support."
+    },
+    "John Sperling Foundation": {
+      "FY2017": "",
+      "FY2018": "",
+      "FY2019": "",
+      "FY2020": "V100K",
+      "FY2023": "V25K",
+      "FY2024": "E10K",
+      "FY2025": "E5K",
+      "pattern": "DECLINING TRAJECTORY. Same as listed above. Worth strategy attention."
+    }
+  },
+  "key_observations": [
+    {
+      "observation": "Emerald Gate Charitable Trust is consistently in the Honor Roll for ALL 7 fiscal years scraped (FY17-FY25), spanning at least 9 years of giving. Confirmed flagship institutional partner.",
+      "implication": "Renewal + uplift conversation has strong relational foundation. The relationship is not new and not at risk — it's ready to be elevated."
+    },
+    {
+      "observation": "Both Emerald Gate AND BIAL appear at V25K tier (FY20-FY25) but BIAL is in Edgar Mitchell Founders Circle ($1M+ lifetime) while Emerald Gate is not (yet).",
+      "implication": "Emerald Gate has been giving for ~10 years; if at ~$200K/yr that's ~$2M cumulative — they likely qualify for Founders Circle but haven't been listed there. Worth confirming and proactively recognizing."
+    },
+    {
+      "observation": "John Sperling Foundation shows CLEAR DECLINING TRAJECTORY: V100K (FY20) → V25K (FY23) → E10K (FY24) → E5K (FY25). Steward succession or refocus likely.",
+      "implication": "URGENT: Find out who at Sperling is the current decision-maker and what changed. They're still on the public Impact Funders page — disconnect between public framing and reality. Risk of complete lapse FY26."
+    },
+    {
+      "observation": "Linda O'Bryant is the most consistent and accelerating major donor: FC10-25 (FY17) → EC50 (FY18-FY19) → V250K (FY20) → V500K (FY23-FY25). Plus $100K endowed prize.",
+      "implication": "Already the strongest individual major-donor relationship. Continue stewardship; major asks for new initiatives can land here first."
+    },
+    {
+      "observation": "LeHew giving collapsed FY25: was V100K (FY20-FY24) and dropped to E5K. No public explanation.",
+      "implication": "URGENT: relationship check. Are Calvin/Marilyn LeHew okay? Has there been a difficult conversation? They're on Edgar Mitchell Founders Circle so lifetime giving is intact, but FY25 drop is significant and unexplained."
+    },
+    {
+      "observation": "Three brand-new FY25 institutional donors at V25K+ tier: Vishen Lakhiani (Mindvalley), SMJ Spark Foundation/Josh Mittledorf (at V100K!), 3 C's Foundation.",
+      "implication": "FY25 brought significant new institutional giving. Lakhiani especially valuable for ecosystem reach (Mindvalley 20M+ audience). Need new-donor onboarding/stewardship plan for each."
+    },
+    {
+      "observation": "Three Life Directors died in 2025: Austin F. Marx, Sandra S. Hobson, Eve Konstantine. Plus prior years: Paul Temple (2019), Fred Segal (~2021), Bokara Legendre, Carla Delray, Elda Hartley.",
+      "implication": "Estate windows actively open for Marx, Hobson, Konstantine. Sandra Hobson co-founded Hobson Family Foundation — strategic prospect. Marx was MIT physics + HP 30yr — modest personal estate but symbolic legacy. Need bequest/estate-coordinator follow-up for each."
+    },
+    {
+      "observation": "Lapsed major donors needing reactivation outreach: James Temerty (V250K FY20, gone since), Patrick H. Laing (LC25-50 multiple years, gone), Fred Tsao (one-time V25K FY20), Mental Insight Foundation (EC50 FY17-FY18), Stanny Foundation (EC50 FY17-FY18), Glenn & April Bucksbaum.",
+      "implication": "Concrete prospect list with prior giving history. Each warrants outreach with specific 'we'd love to update you on the impact of your prior support' framing."
+    },
+    {
+      "observation": "Patricia Beck Phillips Foundation gave V100K in FY20 specifically as a memorial gift for husband Charles Phillips (deceased then) directed to Discovery Lab. Returned to small giving PC1-2 in FY25.",
+      "implication": "Patricia is still an active donor at small level. Memorial-gift framework could be re-used for other deceased Life Directors' surviving spouses or family. Pattern: substantial memorial pledge year + sustaining small giving after."
+    },
+    {
+      "observation": "Anonymous donor count grew from 2 in FY23 Founders Circle to 3 in FY25 — one new $1M+ lifetime anonymous donor added between FY23 and FY25.",
+      "implication": "Karen/Calderalo would know who. Worth knowing if they're identifiable internally — may indicate a stewardship opportunity if they're trusted enough to be named publicly."
+    },
+    {
+      "observation": "Liz Huntington (board, Development Committee Chair) is direct steward of John Brockway Huntington Foundation gifts. Direct board-to-funder relationship.",
+      "implication": "Board representation is the strongest stewardship structure IONS has. Model: replicate this with new major donors becoming board members."
+    },
+    {
+      "observation": "BIAL Foundation Annual Report mentions in FY25 a documentary collaboration with Portuguese public TV ('Beyond the Brain') featuring IONS scientists. Active partnership beyond grant-making.",
+      "implication": "BIAL is research-partnership-deep. Reactivation strategies for OTHER faded funders (Fetzer, etc.) might follow this template: co-produced content/research as relationship anchor."
+    }
+  ],
+  "honor_roll_banding_evolution_note": "IONS reorganized its Honor Roll banding structure between FY2020 and FY2023. Pre-FY23 used 'Explorers Circle ($50K+) / Leadership Circle ($25-50K) / Founders Circle ($10-25K) / Presidents Circle ($5-10K) / Investors Circle ($2-5K) / Patrons Circle ($1-2K) / Supporter ($500-1K)'. FY23+ uses 'Visionaries $500K-$999K / Visionaries $250K-$499K / Visionaries $100K-$249K / Visionaries $25K-$99K / Explorers $10K-$24K / Explorers $5K-$9K / Circle $2.5K-$4.9K / Circle $1K-$2.5K'. Added 'Edgar Mitchell Founders Circle' tier for $1M+ cumulative lifetime giving (separate, listed first). This is a more donor-centric, less institution-language framing.",
+  "data_gaps": {
+    "FY2014": "PDF available but donor section not text-extractable",
+    "FY2015": "PDF available but donor section not text-extractable",
+    "FY2016": "Combined FY16-17 report; FY16-specific data not separable",
+    "FY2021-FY2022": "Hosted on Google Drive, not text-fetchable in this session. Bridges critical gap between Lachance CEO era (ended 2022) and Welss Executive Chair + Brophy President era (2023+)."
+  },
+  "what_else_needs_to_be_built": [
+    "Add Vishen Lakhiani as new constellation node (cohort A/B major donor + ecosystem-reach Mindvalley)",
+    "Add SMJ Spark Foundation / Josh Mittledorf as new institutional node",
+    "Add 3 C's Foundation as institutional node (needs identification research)",
+    "Add Hobson Family Foundation as institutional node (Sandra Hobson estate context)",
+    "Mark James Temerty, Patrick H. Laing, Fred Tsao, Mental Insight Foundation, Stanny Foundation as LAPSED reactivation prospects",
+    "Mark John Sperling Foundation with DECLINING_URGENT flag",
+    "Mark LeHew family with FY25-DROP_URGENT flag for relationship-check",
+    "Add Austin Marx, Sandra Hobson, Eve Konstantine as ESTATE_WINDOW_OPEN deceased major donors",
+    "Add SMJ Spark / Adkinson family as UPLIFT_SUCCESS exemplars for cultivation model documentation"
+  ]
+}

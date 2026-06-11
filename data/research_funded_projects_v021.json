@@ -1,0 +1,510 @@
+{
+  "schema_version": "1.0",
+  "compiled": "2026-05-15",
+  "version": "v0.21",
+  "purpose": "Deep dive into actual research projects funded at consciousness research labs and human flourishing universities, with funder attribution. This is a research-expedition diligence file rather than a complete database — gaps exist where institutional websites do not publish funder-project pairs.",
+  "sources": [
+    "Institution press releases (most reliable funder-project pairings)",
+    "BIAL Foundation grant lists 2016 and 2018 (full PI lists published publicly)",
+    "Sherry Consulting field-scan report 'A Brief Overview of Funding in the Field of Consciousness' (June 2020)",
+    "John Templeton Foundation, Templeton World Charity Foundation, Templeton Religion Trust grant announcements",
+    "DOPS (UVA) press releases — Rothenberg gift, CORT program, Exline appointment",
+    "JHU Center for Psychedelic and Consciousness Research founding documentation",
+    "Inside Philanthropy psychedelic-research overview"
+  ],
+  "consciousness_research_labs": {
+    "uva_dops": {
+      "name": "UVA Division of Perceptual Studies",
+      "ein_parent": "(UVA Rector and Visitors — gifts routed through UVA Foundation)",
+      "location": "Charlottesville, VA",
+      "leadership": {
+        "Research Director (incoming July 2025)": "Julie Exline, PhD — from Case Western Reserve, will hold Bonner-Lowry Professor chair, has $8M lifetime research funding history, national leader on spiritual struggles",
+        "Senior researchers": ["Bruce Greyson, MD (NDE pioneer)", "Marieta Pehlivanova, PhD", "Philip Cozzolino, PhD", "Edward Kelly, PhD", "Jim Tucker, MD", "Marina Weiler", "David Acunzo", "Andrea Denton"]
+      },
+      "scope": "Founded 1967 by Ian Stevenson. Research on near-death experiences, reincarnation cases (CORT), mediumship, after-death communication, altered states, study of psi, nature of consciousness",
+      "key_funder_program_pairs_2024_2025": [
+        {
+          "program_name": "Cases of the Reincarnation Type (CORT)",
+          "amount_usd": 750000,
+          "duration": "2-year initiative, launched 2025, runs through early 2027",
+          "lead_investigators": ["Marieta Pehlivanova, PhD", "Philip Cozzolino, PhD"],
+          "funders": ["BIAL Foundation", "The Dreamery Foundation", "Philip B. Rothenberg Research Fund", "TMT Foundation"],
+          "methods": "State-of-the-art neuroimaging + contemporary research methodologies; pioneer-process-oriented strategy moving beyond evidence collection to mechanistic understanding",
+          "research_questions": "Why do certain children report memories of past lives; memory and trauma as potential pathways"
+        },
+        {
+          "program_name": "Philip B. Rothenberg Research Fund — Rothenberg Research Fellows",
+          "amount_usd": 1000000,
+          "structure": "$1M estate gift, first installment received 2024; supports early-career researchers studying survival of consciousness",
+          "lead": "Bruce Greyson",
+          "origin_story": "Phil Rothenberg (plastic/reconstructive surgeon in Houston, studied thanatology with Elizabeth Kubler-Ross) approached Greyson at 2018 IANDS conference. Estate gift activated after Rothenberg's death.",
+          "strategic_note": "IANDS conferences are donor-recruitment venues; replicable model"
+        },
+        {
+          "program_name": "Julie Exline appointment — Bonner-Lowry Professor in Psychiatry",
+          "structure": "Named-chair recruit; Exline begins July 2025",
+          "implication": "DOPS now has a major mainstream-credentialed director with $8M lifetime grant history, signaling institutional resources expansion"
+        }
+      ],
+      "historical_bial_research_funded_at_dops": [
+        {"year": "2016", "researchers_at_dops_funded_by_bial": "Bruce Greyson and team (from BIAL Foundation 2016 grant cycle)"},
+        {"year": "2018", "researchers_at_dops_funded_by_bial": "DOPS researchers continued (from BIAL Foundation 2018 grant cycle)"},
+        {"meta_finding": "BIAL Foundation has funded 1,555 scientific articles in parapsychology from 1994-2020 — IONS and DOPS scientists appear repeatedly across BIAL grant lists"}
+      ],
+      "advisory_board_member_relevant_to_IONS": "Tom Dingledine — UVA DOPS advisory board, also Wake Forest trustee/Life Trustee, Walker Family Foundation collaborator on biofield/subtle-energy field scan"
+    },
+    "rhine_research_center": {
+      "name": "Rhine Research Center",
+      "ein": "27-1240690",
+      "location": "Durham, NC",
+      "founded": "1962 as Foundation for Research on the Nature of Man (renamed 1995); successor to Duke Parapsychology Lab",
+      "current_director": "Richard S. Broughton (per encyclopedic sources)",
+      "operating_model": "Small operation supported primarily through memberships, course tuition, small donations; not foundation-grant-dependent",
+      "ions_relationship": "Field peer organization, attended same conferences (PA, ASSC, BIAL); no documented overlap in major funders",
+      "strategic_note": "Rhine is operationally small. Unlikely path for institutional joint pursuit. But Rhine scholars overlap with IONS publication network."
+    },
+    "iands": {
+      "name": "International Association for Near-Death Studies",
+      "ein": "06-1050150",
+      "location": "Durham, NC",
+      "founded": "1981 (orig 1978 as Association for the Scientific Study of Near-Death Phenomena)",
+      "operating_model": "Membership-based (~1,400 members); publishes Journal of Near-Death Studies; hosts annual conferences; runs small grants program for NDE research; 60 local groups across US plus international",
+      "key_funder_program_pairs_2024_2025": [
+        {
+          "program_name": "Annual Conference 2024 (Phoenix)",
+          "attendance": "800+ online and in-person; CME for nurses",
+          "funders": "Not publicly disclosed — conference revenue from registrations"
+        }
+      ],
+      "historical_funder_attention": {
+        "templeton_immortality_project_2012": "John Templeton Foundation gave $5M to UC Riverside philosopher John Fischer for The Immortality Project — research on NDE and afterlife. UCR collaborated with IANDS researchers."
+      },
+      "strategic_note_for_ions": "IANDS conferences are MAJOR donor-recruitment venues. Phil Rothenberg met Bruce Greyson at IANDS conference 2018, led to $1M estate gift to DOPS. IONS should be present/visible at IANDS conferences as a recruiting strategy."
+    },
+    "irva": {
+      "name": "International Remote Viewing Association",
+      "scope": "Remote viewing community of practice; small professional org",
+      "funding_model": "Membership-based; conferences; not foundation-grant-funded research org",
+      "ions_relationship": "Field-peer; IONS scientists like Stephan Schwartz have appeared at IRVA events",
+      "strategic_note": "Too small and operationally distinct to be a major IONS bridge"
+    },
+    "ucsb_sage_schooler": {
+      "name": "UCSB SAGE Center for Study of the Mind / Schooler Lab",
+      "lead": "Jonathan Schooler (Distinguished Professor of Psychological & Brain Sciences)",
+      "research_focus": "Consciousness, memory, creativity, problem-solving, decision-making, language-thought relationship",
+      "key_funder_program_pairs": [
+        {
+          "program_name": "Metascience of Consciousness research",
+          "funder": "Templeton World Charity Foundation",
+          "lead": "Walter Veit (Carnegie Mellon, then UCSB collaboration with Schooler)",
+          "context": "Part of TWCF Accelerating Research on Consciousness initiative — $20M portfolio"
+        }
+      ]
+    },
+    "ucsd_mindfulness_centers": {
+      "name": "UCSD Center for Mindfulness / Mindfulness Awareness Research Center",
+      "research_focus": "Mindfulness-based interventions, clinical applications, neurophysiology",
+      "strategic_note": "Mainstream mindfulness focus; IONS connection less direct than to contemplative-traditional-frame programs"
+    },
+    "stanford_ccare": {
+      "name": "Stanford Center for Compassion And Altruism Research and Education",
+      "founded": "2008",
+      "founder_and_director_until_2025": "James 'Jim' R. Doty, MD — Stanford neurosurgeon, entrepreneur, philanthropist; DIED July 16, 2025",
+      "post_doty_status": "Center continues; New director TBD; Lab transitioning",
+      "key_funder_program_pairs_documented": [
+        {
+          "program_name": "First International Science of Compassion Conference, Belfast Ireland",
+          "amount_usd": 100000,
+          "funder": "Fetzer Institute",
+          "year": "2020"
+        },
+        {
+          "program_name": "Compassion Cultivation Training (CCT) vs MBSR comparative study",
+          "amount_usd": 198000,
+          "funder": "Fetzer Institute",
+          "lead": "Clifford Saron, UC Davis Center for Mind and Brain"
+        }
+      ],
+      "strategic_implication": "Doty's death July 2025 creates leadership transition. Major institutional fundraising effort underway to honor his legacy. This is also a moment of relationship-rebuilding for CCARE — they will be receptive to new partnerships."
+    },
+    "brown_contemplative": {
+      "name": "Brown Contemplative Studies",
+      "scope": "Concentration in contemplative studies; School of Public Health has separate Mindfulness Center",
+      "leadership_history": "Willoughby Britton (negative effects of meditation research)",
+      "strategic_note": "Active mid-tier program; receives Mind & Life Institute grants and BIAL grants for individual researchers"
+    },
+    "wake_forest": {
+      "name": "Wake Forest University consciousness research",
+      "key_initiatives": [
+        {
+          "name": "Beyond Being conference (2017)",
+          "scope": "Frontiers in consciousness research: science, spirituality, and wellness",
+          "lead": "Fadel Zeidan, PhD (Assistant Prof Neurobiology and Anatomy, Wake Forest School of Medicine; Associate Director of Neuroscience Research, Wake Forest Baptist's Center for Integrative Medicine)",
+          "founding_donor": "Tom Dingledine (Wake Forest Life Trustee, also UVA DOPS advisory board)"
+        },
+        {
+          "name": "Program for Leadership and Character",
+          "Dingledine_endowed_funds": ["Thomas A. Dingledine Fund for Responsible Business", "Dingledine Scholarship for Positive Social Impact", "Molly Dingledine Art Scholarship Fund", "Dingledine Faculty Fund for Support of International Activities"]
+        }
+      ],
+      "strategic_note": "Wake Forest has well-defined consciousness/contemplative donor infrastructure via Dingledine. Direct IONS-Wake Forest bridge would route through Dingledine"
+    },
+    "harvard_human_flourishing_program": {
+      "name": "Harvard Human Flourishing Program (at Institute for Quantitative Social Science)",
+      "founded": "2016",
+      "director": "Tyler J. VanderWeele (John L. Loeb and Frances Lehman Loeb Professor of Epidemiology, Harvard T.H. Chan School of Public Health)",
+      "scope": "Synthesis of empirical social sciences and humanities on flourishing: happiness, virtue, marriage/family, religion, work, forgiveness, social relationships, well-being",
+      "key_funder_program_pairs": [
+        {
+          "program_name": "Global Flourishing Study",
+          "amount_usd": 43400000,
+          "duration": "5-year longitudinal, 22 countries, 240K participants, started 2021",
+          "co_lead_institution": "Baylor Institute for Studies of Religion",
+          "co_leads": ["Tyler VanderWeele (Harvard)", "Byron Johnson (Baylor)"],
+          "data_partners": ["Gallup", "Center for Open Science"],
+          "funders_consortium": ["John Templeton Foundation", "Templeton Religion Trust", "Templeton World Charity Foundation", "Fetzer Institute", "Paul L. Foster Family Foundation", "Wellbeing for Planet Earth Foundation", "Well Being Trust", "David & Carol Myers Foundation"]
+        }
+      ],
+      "strategic_implication_for_ions": "Eight-funder consortium for flourishing science represents major IONS-adjacent prospect cluster. Fetzer is shared with IONS (reactivation prospect). Paul Foster, Wellbeing for Planet Earth, Well Being Trust, David & Carol Myers are all NEW prospects to add to constellation."
+    },
+    "university_of_michigan_chmr": {
+      "name": "University of Michigan Center for Consciousness Science",
+      "lead": "George Mashour (also at Center for Healthy Minds collaboration)",
+      "research_focus": "Neuroscience of consciousness, anesthesia and consciousness",
+      "key_funder_program_pairs": "Mostly NIH; Templeton World Charity Foundation has funded consciousness-mechanism research at U-Mich through TWCF Accelerating Research on Consciousness initiative"
+    },
+    "uw_madison_center_for_healthy_minds": {
+      "name": "Center for Healthy Minds (University of Wisconsin-Madison)",
+      "founded": "Founded by Richard Davidson",
+      "scope": "Well-being science, contemplative practices, mindfulness training, prosocial development",
+      "key_funder_program_pairs": [
+        {
+          "program_name": "Healthy Minds Innovations Inc app development",
+          "amount_usd": 1595000,
+          "funder": "Fetzer Institute",
+          "purpose": "Develop app and companion website for scientifically informed contemplative practices"
+        }
+      ]
+    },
+    "chapman_brain_institute": {
+      "name": "Institute for Interdisciplinary Brain and Behavioral Science (Chapman University)",
+      "founded": "March 2019",
+      "founding_funders": ["John Templeton Foundation", "Fetzer Institute", "Fetzer Memorial Trust"],
+      "founding_amount_usd": 1700000,
+      "founding_event": "International Conference on Neuroscience of Free Will, March 2019 — 90 researchers from 40 universities",
+      "key_program_funder_pair_2018": {
+        "program_name": "Causal efficacy of human intentions on decision/behavior; role of consciousness in intention-guided behavior",
+        "amount_usd": 1560214,
+        "funder": "Fetzer Institute",
+        "lead": "Professor Uri Maoz, Chapman University"
+      }
+    },
+    "u_arizona_consciousness_studies": {
+      "name": "Center for Consciousness Studies (University of Arizona)",
+      "lead": "Stuart Hameroff (Director)",
+      "flagship_event": "The Science of Consciousness Conference (TSC) — biennial",
+      "sponsors_historical": ["Fetzer Franklin Fund", "John Templeton Foundation indirectly via FQXi", "Various individual donors and conference revenue"]
+    },
+    "johns_hopkins_psychedelic_consciousness": {
+      "name": "Johns Hopkins Center for Psychedelic and Consciousness Research",
+      "founded_with_capital": 17000000,
+      "founded_year": "2019",
+      "current_total_funding_usd": 55000000,
+      "founding_funders": [
+        {"donor": "Tim Ferriss", "personal_gift_usd": "2000000+", "additional_organized_usd": "8000000"},
+        {"donor": "Steven A. Cohen / Alexandra Cohen Foundation", "amount_usd_estimated": "7000000-9000000 (the other half of the $17M founding)"},
+        "Additional anonymous private donors"
+      ],
+      "previous_director": "Roland R. Griffiths (psychedelic research pioneer; deceased October 2023)",
+      "research_published": "150+ peer-reviewed articles since 2019",
+      "psilocybin_research_legacy": [
+        "Psilocybin for Cancer Anxiety (Riverstyx initial funder 2008)",
+        "Psilocybin for Smoking Cessation",
+        "Psilocybin for Major Depression",
+        "Psilocybin for Religious Leaders",
+        "Psilocybin for Long-Term Meditators",
+        "Psilocybin for Alzheimer's (2022, Riverstyx)",
+        "Roland R. Griffiths Professorship in Psychedelic Research on Secular Spirituality and Well-Being (2023, Riverstyx)"
+      ],
+      "strategic_implication_for_ions": "The JHU model — $17M private-donor founding from a small cadre led by Ferriss + Cohen Foundation — is the proven template for IONS consciousness-research center capital campaign. IONS could pursue equivalent structure with Dominik/Yotopoulos at Emerald Gate, Bedari, and other large prospects."
+    }
+  },
+  "top_25_constituent_diligence": {
+    "david_dominik": {
+      "full_role": "Founder and Managing Director, Golden Gate Capital (private equity, ~$12-20B AUM); founder/Chairman/Trustee Emerald Gate Charitable Trust; former IONS board member",
+      "career": "10 years Managing Director at Bain Capital (managed Information Partners fund focused on software, info services, transaction processing); opened/ran Bain California office; previously Partner at Zero Stage Capital; early investor/assistant to Chairman of Genzyme; Bain & Co consultant",
+      "education": "JD Harvard Law (cum laude); AB Harvard (magna cum laude, Phi Beta Kappa)",
+      "named_in_field_scan": "Yes — #11 in Sherry Consulting field-scan PEOPLE section",
+      "ions_giving_strategic_role": "Emerald Gate at $136K/yr to IONS (one-third of EGCT typical grant size of $327K); 9+ consecutive years on Honor Roll; recognized as Edgar Mitchell Founders Circle ($1M+ lifetime)",
+      "leverage_uplift": "Direct Karen + APEI conversation with Yotopoulos (CEO, decision-maker) about bringing IONS to par with EGCT's typical grant tier ($327K-$500K annual, plausibly $1M+ multi-year)"
+    },
+    "chris_and_kylie_hohn": {
+      "chris_hohn_role": "Founder/CEO TCI Fund Management (The Children's Investment Fund); UK's largest individual philanthropist with $4.5B+ cumulative to CIFF",
+      "kylie_hohn_role": "Dr. Kylie Richardson — CEO of LightEn Education Network (UK charity 1198876)",
+      "lighten_2024_25_total_grants_gbp": 10545792,
+      "lighten_2023_24_total_grants_gbp": 3134788,
+      "lighten_focus": "Spiritual education and consciousness research; over 30 countries; 'collaborate with partners in spirit of deeper connection and meaningful support rather than traditional grant-giving'",
+      "specific_grants_2024_25_disclosed": "£498,672 across 11 grants to 10 writers, educators, practitioners in spirituality and consciousness — including applications in medicine, mental health, and animal communication",
+      "ciff_strategic_2025_pivot": "After 2025 watchdog report indicating Hohn sent $553M to US political/environmental advocacy 2014-2023, CIFF announced it would STOP giving to US-based groups (citing uncertainty about US)",
+      "implication_for_ions": "CIFF cannot fund IONS US directly post-2025 pivot. BUT LightEn is a separate UK charity (Kylie Hohn is CEO) that CAN — and is already aligned with consciousness/spiritual education mission. APEI is already actively pitching LightEn the Library of Light platform. This is potentially the single highest-leverage funder relationship in the IONS network if developed properly.",
+      "lighten_facility_under_development": "LightEn Center of Consciousness & Action, North Carolina — opening 2026; private estate in Spain as sanctuary for spiritual/transformational growth",
+      "strategic_action": "APEI's Forward from Love / Library of Light pitch to LightEn is the inflection point. If successful, opens warm-intro path from Kylie to Chris on individual giving, AND positions Forward from Love as a LightEn 'aligned partner' to layer additional collaboration onto"
+    },
+    "emerald_gate_charitable_trust": {
+      "ein": "47-6977596",
+      "leadership": "David Dominik (Chairman/Trustee), Jason Yotopoulos (CEO/Trustee, $360K comp), Jonathan Davies (Trustee), Michele Shahroody (Trustee)",
+      "assets_usd": 169774124,
+      "annual_giving_usd": 5247408,
+      "grants_volume_since_2016": "96 grants totaling $13M",
+      "avg_grant_usd": 327963,
+      "median_grant_usd": 150000,
+      "yotopoulos_prior_role": "Founded Merraki Institute (consciousness research funding); Stanford MBA + BS Industrial Engineering",
+      "ions_giving_FY23_confirmed_usd": 136000,
+      "field_scan_quote": "$100M+ Emerald Gate has a systems change approach to funding and leverages a Silicon Valley-style research and invention approach. In order to build and scale a new field of endeavor, Emerald Gate currently advances institutional research, sets rigorous research standards, and provides ecosystem level support.",
+      "collaboration_documented_2020": "Emerald Gate + Walker Family Foundation + Tom Dingledine + several others completed Subtle Energy and Biofield Healing: Evidence, Practice and Future Directions report (estimated $2B market, 250+ subtle-energy technologies, hundreds of researchers, thousands of publications)",
+      "bedari_funded_emerald_gate": "Confirmed — Bedari Foundation supports Emerald Gate Foundation",
+      "strategic_uplift_target": "$327K-$500K annual minimum (par with foundation average); aspirational $1M+ multi-year on level of Harvard, MD Anderson recipients"
+    },
+    "jeff_walker": {
+      "full_role": "Co-founder/former CEO CCMP Capital ($12B successor to JPMorgan Partners); now 90% time on non-profit work",
+      "named_in_field_scan": "Yes — #16 in Sherry Consulting field-scan PEOPLE section",
+      "walker_family_foundation_2023_giving_usd": 4083921,
+      "ions_giving_status": "None documented",
+      "key_grantees_documented": ["David Lynch Foundation (TM)", "Foundation for A Mindful Society", "UVA Contemplative Sciences Center (Walker chairs advisory board)", "Compassionate Schools Project (UVA + Jefferson County schools)", "Robin Hood Foundation", "LIFT", "Single Stop", "Berklee College of Music", "Harvard Business School", "MIT Media Lab", "Drexel University", "New Profit"],
+      "uva_csc_chair_role": "Walker chairs UVA Contemplative Sciences Center advisory board — this is the bridge node to IONS",
+      "subtle_energy_collaboration": "Documented co-funder of 2020 Subtle Energy and Biofield Healing field scan alongside Emerald Gate and Dingledine",
+      "personal_practice": "40+ year meditator; sousaphone player; systems entrepreneurship framing",
+      "strategic_approach": "Cold pitch unlikely to succeed. Path is through UVA CSC bridge — find shared researcher/program between IONS and UVA CSC, then joint project pitch to Walker. The biofield/subtle-energy work he already co-funded with Emerald Gate is the warmest natural overlap."
+    },
+    "tom_dingledine": {
+      "full_role": "President Virginia Exploration Inc (real estate/commercial property); formerly headed Exploration Partners LLC (oil/gas)",
+      "career_pivot": "Banking → energy → real estate → subtle energy/biofield healing/human connection/consciousness",
+      "wake_forest_role": "Trustee since 2008; Life Trustee 2020; chair of advisory board of Babcock School of Business (now School of Business)",
+      "uva_role": "Currently on advisory board of UVA Division of Perceptual Studies (DOPS) in Psychiatry and Neurobehavioral Sciences",
+      "wake_forest_funded_programs": [
+        "Thomas A. Dingledine Fund for Responsible Business at Babcock Graduate School",
+        "Dingledine Scholarship for Positive Social Impact",
+        "Molly Dingledine Art Scholarship Fund",
+        "Dingledine Faculty Fund for Support of International Activities",
+        "Beyond Being symposium (2017) examining consciousness and survival"
+      ],
+      "subtle_energy_collaboration": "Documented co-funder of 2020 Subtle Energy and Biofield Healing field scan alongside Emerald Gate and Walker Family Foundation",
+      "training": "Barbara Brennan School of Healing (energy healing certification)",
+      "education": "UVA undergrad; Wake Forest MBA 1978",
+      "geographic_location": "Awendaw, SC / Charlottesville, VA",
+      "strategic_implication_for_ions": "Already on UVA DOPS advisory board (natural IONS adjacency). Already collaborating with Emerald Gate. Already collaborating with Walker. This is the human node who could broker introductions across the entire biofield/subtle-energy/consciousness-research funder network. APEI and Karen should prioritize relationship-building with Dingledine — he is the network's natural bridge weaver."
+    },
+    "ivy_ross": {
+      "full_role": "VP of Hardware Design (formerly Chief Design Officer for Consumer Devices), Google — 240+ global design awards under her leadership",
+      "career_arc": "Calvin Klein → Swatch → Coach → Mattel (girls' product design) → Old Navy → Disney Stores → Gap → Art.com → Google X (2014) → Google Hardware (current)",
+      "consciousness_book": "Your Brain on Art: How the Arts Transform Us (Random House 2023, NYT Bestseller) co-authored with Susan Magsamen (Executive Director of International Arts + Mind Lab Center for Applied Neuroaesthetics at Johns Hopkins)",
+      "key_connection_point": "Magsamen at JHU + Bedari Foundation funds Neuroarts Resource Center — this puts Ivy Ross in the neuroaesthetics/Bedari/consciousness orbit",
+      "mill_valley_residence": "Lives in Mill Valley CA (Marin County) — geographically proximate to IONS in Petaluma and Forward from Love network",
+      "google_milan_installation": "A Space for Being (2019) — collaboration with Reddymade Architecture, Susan Magsamen and IAML at JHU, Muuto Furniture Design; measured physical/physiological responses in three differently-designed rooms — neuroaesthetics demonstration",
+      "personal_philanthropy_status": "No documented personal foundation; not currently in major IONS donor tier",
+      "strategic_implication": "Ivy Ross is a bridge-influencer rather than a primary funder prospect. Her natural network (Magsamen, Heartland Whole Health Institute Alice Walton, Arianna Huffington/Thrive Global) reaches deeply into consciousness-adjacent wellness ecosystem. Cultivation strategy: invite to IONS event, build relationship around shared interests in arts-and-wellness science, pursue board engagement or named program for the longer term rather than direct grant pursuit"
+    },
+    "evolve_ventures_foundation": {
+      "leadership": "Bo Shao + Oleg Gorelik (co-founders)",
+      "named_in_field_scan": "Yes — Bo Shao #12, Oleg Gorelik not in numbered list but documented as Evolve co-lead",
+      "structure": "Umbrella org: Evolve Foundation (philanthropic grants + direct initiatives) + Evolve Ventures (for-profit impact investments)",
+      "stated_mission": "Facilitate the evolution of human consciousness — operates globally with focus on US and China; rooted in belief that internal suffering alleviation leads to positive external changes",
+      "documented_foundation_grantees": ["Strong Minds", "Ridhwan Foundation (A.H. Almaas / Diamond Approach)", "Center for Humane Technology", "Kedumah Institute", "GRIP Training Institute"],
+      "documented_ventures_portfolio": ["Parent Lab", "Fabriq", "Insight Timer (meditation app, 25M+ users)", "10% Happier (meditation, Dan Harris)", "TruLuv"],
+      "operating_principle": "Primary goal is social good not investment returns; no external investors; particularly interested in unique companies that can't get capital elsewhere",
+      "funder_collaboration_interest": "Strong interest in working with other funders to share information, due diligence, insights — similar to Big Bang Philanthropy",
+      "bo_shao_background": "eBay founding team member; founder of EachNet (China's eBay equivalent, sold to eBay 2003); now Matrix Partners China founding partner",
+      "oleg_gorelik_background": "Tech entrepreneur; long-time consciousness/meditation practitioner",
+      "strategic_implication_for_ions": "Evolve has explicit consciousness-evolution mission. IONS Discovery Lab (biofield/transformative practices study) is direct mission fit. Evolve has stated openness to funder collaboration — this is a hot prospect. Path: through Bo Shao directly, or through Mind & Life Institute/Charlie Hartwell network connections."
+    },
+    "bo_shao": {
+      "named_in_field_scan": "Yes — #12 in Sherry Consulting field-scan PEOPLE section",
+      "evolve_role": "Co-founder Evolve Foundation/Evolve Ventures",
+      "tech_career": "Founded EachNet (China's eBay), sold to eBay; Matrix Partners China founding GP",
+      "wealth_estimate": "Likely $500M-$2B+ depending on portfolio valuation",
+      "consciousness_interest": "Explicit mission focus on consciousness evolution through Evolve; suggests personal meditation/consciousness practice"
+    },
+    "oleg_gorelik": {
+      "named_in_field_scan": "Co-leads Evolve with Bo Shao",
+      "consciousness_orientation": "Long-time consciousness/meditation practitioner; co-conceived Evolve's inner-work-leads-to-outer-change theory of change"
+    },
+    "tim_chang": {
+      "full_role": "Partner, Mayfield Fund (Silicon Valley VC)",
+      "named_in_field_scan": "Yes — #28 in Sherry Consulting field-scan PEOPLE section",
+      "consciousness_orientation": "Speaker at Awakened Futures Summit 2020 (Consciousness Hacking); active in transformative tech community alongside Mikey Siegel, Jamie Wheal, Charlie Hartwell",
+      "investment_focus": "Consumer tech, transformative tech, consciousness-adjacent ventures",
+      "strategic_implication": "VC operator rather than primary philanthropist. May be useful for IONS as advisory/connector node into Silicon Valley tech-consciousness ecosystem"
+    },
+    "tracy_brandmeyer": {
+      "current_role": "Chief Science Officer at BrainMind (consciousness/neuroscience funder collective)",
+      "other_affiliations": ["Research scientist at Institute for Advanced Consciousness Studies (IACS)", "Scientific advisor to Lionheart Ventures", "Advisor to multiple neuro/biotech startups"],
+      "ions_alumna_status": "Co-published with IONS scientist Arnaud Delorme on closed-loop frontal midline theta neurofeedback for meditation training (Frontiers in Human Neuroscience 2020)",
+      "education": "PhD Neuroscience CNRS France; MSc Donders Institute Netherlands; BA Psychology UC Santa Cruz; Postdoc UCSF Osher Center for Integrative Medicine",
+      "specialty": "Meditation neurophysiology; brain-computer interfaces; closed-loop systems for meditation training; field research in Himalayas",
+      "personal_background": "Grandfather introduced her to Tao Te Ching, I Ching, Tibetan Book of the Dead, Alan Watts, Krishnamurti, Suzuki — early-childhood consciousness orientation",
+      "strategic_implication_for_ions": "Tracy is a major bridge node — IONS-trained researcher now embedded as CSO at BrainMind (which BrainMind has Cambridge MA, Asilomar CA, Bellagio Italy, Oxford UK gatherings planned). Karen and APEI should maintain warm relationship; she's positioned to advocate for IONS to BrainMind's funder network."
+    },
+    "scott_kriens": {
+      "named_in_field_scan": "Yes — #13 in Sherry Consulting field-scan PEOPLE section",
+      "role": "Co-founder 1440 Foundation (with wife Joanie Kriens) — over $20M to 150+ nonprofits since 2011",
+      "1440_focus_areas": ["Cancer collaboration (pancreatic focus)", "Inner well-being (incl. mental self-care, licensed psychedelics)", "Community building"],
+      "1440_multiversity": "California learning destination and wellness retreat; faculty-led programs; True North Leadership 5-day immersive",
+      "documented_grantees": ["ClinWiki", "Reciprocity Foundation", "Center for Mind-Body Medicine"],
+      "strategic_implication": "1440 explicitly funds inner-well-being. IONS contemplative/consciousness research is fit. Approach as ecosystem partner, not just grant prospect."
+    },
+    "peggy_dulany": {
+      "named_in_field_scan": "Yes — #14 in field-scan",
+      "role": "Founder Synergos (1986); David Rockefeller's daughter",
+      "key_initiative": "Co-founded Synergos Global Philanthropists Circle (GPC) 2001 with David Rockefeller — 100+ member families across 30 countries",
+      "spiritual_civilization_affinity_group": "Within GPC, focuses on consciousness, altruism, mindfulness as ideals for spiritual civilization — co-funded by Templeton and Fetzer; 100+ members",
+      "strategic_implication_for_ions": "GPC Spiritual Civilization Affinity Group is the perfect introduction-vector for IONS major-donor cultivation. If IONS can present at one GPC gathering, exposure to 100+ ultra-high-net-worth philanthropists in one room."
+    },
+    "elizabeth_koch": {
+      "named_in_field_scan": "Yes — #5 in field-scan",
+      "role": "Co-founder Tiny Blue Dot Foundation (with Alexander Bystritsky, 2015); Founder/CEO Catapult publishing; Founder Unlikely Collaborators",
+      "lineage": "Daughter of Charles Koch",
+      "tiny_blue_dot_focus": "Measuring consciousness; brain regions critical to consciousness; consciousness from connectome; community of academic/scientific/medical debate",
+      "tiny_blue_dot_research_partners": "Allen Institute, UW-Madison, Mass General, UCLA, MUSC, University of Milan, Institute for Advanced Consciousness Studies",
+      "strategic_implication": "Tiny Blue Dot's mission is mainstream-scientific measurement of consciousness — overlaps with IONS Discovery Lab's research arm but distinct from psi/parapsychology. Worth ongoing field-relationship building."
+    },
+    "owsley_brown_iii": {
+      "named_in_field_scan": "Yes — #33 in field-scan (alphabetical section)",
+      "role": "Brown-Forman heir; philanthropist active in Louisville and consciousness/contemplative giving",
+      "strategic_implication": "Worth ongoing diligence — listed in field scan for consciousness philanthropy"
+    },
+    "paul_tudor_jones": {
+      "named_in_field_scan": "Yes — #21 in field-scan",
+      "role": "Founder Tudor Investment Corporation hedge fund; major philanthropist",
+      "consciousness_giving": "Documented interest in meditation and inner work; Robin Hood Foundation founder (anti-poverty)",
+      "strategic_implication": "Massive wealth (~$8B+ net worth). Path would be through TM/David Lynch Foundation or Robin Hood network."
+    },
+    "khaliya_aga_khan": {
+      "named_in_field_scan": "Yes — #38 in field-scan",
+      "role": "Co-founder Falkora (mental health initiative); royal lineage",
+      "advocacy_focus": "MDMA and psilocybin for mental health; reframing 'mental illness' to 'mental injury' to imply recoverability",
+      "personal_story": "Public account of PTSD after violent kidnapping; recovery via psilocybin"
+    },
+    "richard_davidson": {
+      "named_in_field_scan": "Yes — #23 in field-scan",
+      "role": "William James and Vilas Professor of Psychology and Psychiatry, UW-Madison; founder of Center for Healthy Minds; Mind & Life Institute board",
+      "relevance": "Field anchor in contemplative neuroscience; Healthy Minds Innovations app is Fetzer-funded ($1.595M)",
+      "strategic_implication": "Field peer — IONS researchers regularly publish in adjacent space; could be useful field-credential anchor"
+    }
+  },
+  "high_value_new_prospects_identified_v021": [
+    {
+      "name": "The Dreamery Foundation",
+      "context": "Co-funder of UVA DOPS $750K CORT reincarnation research program 2025",
+      "status": "Unknown size/giving history — needs further diligence",
+      "priority": "MEDIUM — emerging consciousness funder, mission-aligned"
+    },
+    {
+      "name": "Philip B. Rothenberg Research Fund",
+      "context": "$1M estate gift to UVA DOPS via IANDS conference recruitment (Phil Rothenberg met Bruce Greyson at IANDS 2018)",
+      "status": "Now an institutional fund supporting Rothenberg Research Fellows at DOPS",
+      "priority": "REFERENCE MODEL — replicable template for IONS estate-development strategy"
+    },
+    {
+      "name": "TMT Foundation",
+      "context": "Co-funder of UVA DOPS $750K CORT program",
+      "status": "Unknown details — needs further diligence",
+      "priority": "MEDIUM"
+    },
+    {
+      "name": "Paul L. Foster Family Foundation",
+      "context": "Member of 8-funder consortium funding $43.4M Global Flourishing Study at Harvard/Baylor",
+      "status": "Texas-based; UTEP namesake (Paul Foster Engineering Building)",
+      "priority": "HIGH — flourishing-science funder, mission-adjacent to IONS Worldview Explorations and Discovery Lab"
+    },
+    {
+      "name": "Wellbeing for Planet Earth Foundation",
+      "context": "Member of Global Flourishing Study consortium",
+      "status": "Unknown details",
+      "priority": "HIGH"
+    },
+    {
+      "name": "Well Being Trust",
+      "context": "Member of Global Flourishing Study consortium",
+      "status": "Mental health-focused funder",
+      "priority": "MEDIUM"
+    },
+    {
+      "name": "David & Carol Myers Foundation",
+      "context": "Member of Global Flourishing Study consortium",
+      "status": "David Myers is Hope College psychologist (positive psychology); foundation supports flourishing-related research",
+      "priority": "MEDIUM"
+    },
+    {
+      "name": "Templeton World Charity Foundation",
+      "context": "$20M Accelerating Research on Consciousness initiative; funds Schooler/Veit/Carnegie Mellon metascience of consciousness work; member of GFS consortium",
+      "status": "Mainstream consciousness-science funder, but IONS positioning may need adjustment to fit (TWCF emphasizes adversarial collaboration, hard problem distinction)",
+      "priority": "MEDIUM — long-cycle cultivation"
+    },
+    {
+      "name": "Fetzer Franklin Fund (separate from Fetzer Institute)",
+      "context": "$1.5M / 9 projects on Intelligence in the Physical World 2019; consciousness as agency/free will focus; partner with FQXi",
+      "status": "Endowed and operated by Fetzer Institute and Fetzer Memorial Trust; smaller, more agile sister vehicle",
+      "priority": "HIGH — separate cultivation channel from Fetzer Institute reactivation"
+    },
+    {
+      "name": "BrainMind",
+      "context": "Funder collective hosting gatherings in Cambridge MA, Asilomar CA, Bellagio Italy, Oxford UK; Tracy Brandmeyer is CSO",
+      "status": "Network of neuroscience institutions, researchers, entrepreneurs, investors",
+      "priority": "HIGH — Tracy Brandmeyer (IONS-published) is the bridge"
+    },
+    {
+      "name": "Mind & Life Institute",
+      "context": "$5.2M+ across 260+ projects in cognitive science, psychology, medicine, anthropology, religious studies, education; PEACE grants; Varela Grants",
+      "status": "Foundational Dalai Lama-affiliated org; not currently an IONS funder",
+      "priority": "MEDIUM — field-peer with potential for co-publication and bridge to Davidson"
+    },
+    {
+      "name": "Garrison Institute",
+      "context": "Hudson River-based contemplative org; CARE for Teachers; CMB (Climate, Mind and Behavior); CBR (Contemplative-Based Resilience)",
+      "status": "Not currently funding IONS; field-adjacent",
+      "priority": "LOW-MEDIUM — partner not funder"
+    }
+  ],
+  "v021_key_strategic_findings": [
+    {
+      "finding": "LightEn (Kylie Hohn) is the highest-leverage near-term funder relationship in the IONS extended network",
+      "evidence": "UK charity backed by billionaire Chris Hohn (TCI); £10.5M in 2024-25 grants; explicit consciousness mission; Kylie Hohn as CEO; APEI is actively pitching Library of Light platform; ChrisHohn 2025 pivot away from US-based giving means LightEn is the channel that survives",
+      "action": "Land the Library of Light pitch; build into deepening partnership; through Kylie develop warm path to Chris on individual giving; layer multiple collaboration opportunities (research grants, joint events, IONS-Forward From Love-LightEn triangulation)"
+    },
+    {
+      "finding": "Tom Dingledine is the natural network-weaver across the entire subtle-energy/biofield/consciousness funder cluster",
+      "evidence": "Already on UVA DOPS advisory board; already collaborating with Emerald Gate; already collaborating with Walker Family Foundation; wrote 2020 Subtle Energy and Biofield Healing field scan; Wake Forest Life Trustee; UVA grad; Barbara Brennan-trained energy healer",
+      "action": "Direct cultivation — APEI/Karen should prioritize meeting Dingledine. He sits at the intersection of every Tier-1 IONS funder relationship and could broker introductions"
+    },
+    {
+      "finding": "The Johns Hopkins Center for Psychedelic and Consciousness Research $17M founding model is the proven template for IONS major center campaign",
+      "evidence": "Tim Ferriss organized $10M (his $2M+ + $8M from network); Steven Cohen Foundation $7-9M; total $17M founding, now $55M; 150+ peer-reviewed papers",
+      "action": "APEI/Karen should evaluate whether IONS could pursue equivalent named-center capital campaign — through Dominik/Yotopoulos + Bedari + Faggin + new funders identified here, $25M-$50M founding capital for a 'Center for Consciousness Research' is plausible. This would be transformational for IONS's research credibility"
+    },
+    {
+      "finding": "DOPS leadership transition (Julie Exline incoming July 2025 with $8M research-funding history) signals IONS-adjacent program is professionalizing rapidly",
+      "evidence": "Exline brings major mainstream-research credibility; CORT program is $750K and growing; Rothenberg Fellows program institutionalizes early-career pipeline",
+      "implication": "IONS should view DOPS not as a competitor but as a research peer with growing legitimacy. Co-publication and joint events would lift both. APEI could explore IONS-DOPS programming partnership"
+    },
+    {
+      "finding": "CCARE leadership transition (Jim Doty died July 2025) creates relationship-rebuilding opportunity",
+      "evidence": "Doty founded CCARE 2008; was Stanford-affiliated; received Fetzer Institute grants; major institutional name",
+      "implication": "CCARE will be receptive to new partnerships and donor relationships in 2026-2027 as leadership stabilizes. IONS should pursue research collaboration or joint compassion-and-consciousness program"
+    },
+    {
+      "finding": "Tracy Brandmeyer at BrainMind is a high-leverage alumna bridge",
+      "evidence": "Co-published with IONS Arnaud Delorme; now CSO at BrainMind; BrainMind has international gathering circuit (Cambridge, Asilomar, Bellagio, Oxford); fed by neuroscience institutions, researchers, entrepreneurs, investors",
+      "action": "Karen should maintain explicit relationship with Tracy. Possible programmatic invitation to IONS or co-presentation at IONS-adjacent conference"
+    },
+    {
+      "finding": "Synergos Global Philanthropists Circle Spiritual Civilization Affinity Group is the single highest-density major-donor target audience IONS could ever address",
+      "evidence": "100+ ultra-high-net-worth families; co-funded by Templeton + Fetzer; mission alignment with IONS is exact match",
+      "action": "APEI/Karen should pursue formal engagement with Peggy Dulany at Synergos to seek presentation opportunity at GPC Spiritual Affinity Group gathering"
+    },
+    {
+      "finding": "Global Flourishing Study consortium reveals 4 new IONS-prospect funders previously not in constellation",
+      "evidence": "Paul L. Foster Family Foundation, Wellbeing for Planet Earth, Well Being Trust, David & Carol Myers — all funded $43.4M GFS at Harvard/Baylor",
+      "action": "Add all four as new prospect nodes; pursue diligence on each"
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "schema_version": "1.0",
+  "compiled": "2026-05-14",
+  "source_note": "All data from public 990-PF filings via ProPublica Nonprofit Explorer, CauseIQ, Instrumentl, organization websites, Inside Philanthropy, and trade press. No confidential Schedule B data.",
+  "funders": [
+    {
+      "id": "EmeraldGate",
+      "name": "Emerald Gate Charitable Trust / Emerald Gate Foundation",
+      "ein": "47-6977596",
+      "category": "private_operating_foundation",
+      "ions_relationship_status": "ACTIVE FUNDER — listed in IONS FY23 and FY24 Annual Report Honor Roll of Donors at $25,000-$99,999 tier (same tier as BIAL Foundation). Karen's working estimate ~$200K/yr restricted research support. Also named on IONS public Impact Funders page (noetic.org/support/impact-partners/) alongside BIAL and John Sperling Foundation as flagship institutional partner.",
+      "headquarters": "Jackson, WY (mailing); Foundation operates from Bay Area",
+      "established": "August 2015",
+      "tier_for_ions": "TIER 1 — highest-leverage renewal-and-uplift opportunity",
+      "principals": {
+        "chairman_and_founder": "David C. Dominik (former IONS board; Founder/CIO Golden Gate Capital, $20B+ AUM, 75%+ ownership)",
+        "ceo_trustee": "Jason Yotopoulos (Stanford BS Engineering + Stanford MBA; FY24 comp $397,928)",
+        "trustees": ["Jonathan J. Davies (EVP Golden Gate Capital, former PwC partner 30+ yrs)", "Michele Shahroody"]
+      },
+      "mission_statement": "Fundamental and applied research at the intersection of consciousness/mind and biology/physics in a way that is foundational and integrative to conventional materialist science.",
+      "self_description": "$200M+ nonprofit operating foundation. Self-sustaining and perpetual. Silicon Valley iterative research and invention approach, leveraging entrepreneurs, investors, and technologists in a multidisciplinary way. Working with existing Tier 1 universities.",
+      "annual_financials": [
+        {"year": 2024, "contributions_received": 0, "charitable_disbursements": 6997593, "net_assets": 178875013},
+        {"year": 2023, "contributions_received": 15000000, "charitable_disbursements": 6890025, "net_assets": 169774124, "note": "21 grants made"},
+        {"year": 2022, "contributions_received": 15000000, "charitable_disbursements": 5691638, "net_assets": 142248853, "note": "19 grants made"},
+        {"year": 2021, "contributions_received": 31015020, "charitable_disbursements": 3057399, "net_assets": 143120759, "note": "11 grants made"},
+        {"year": 2020, "contributions_received": 30000000, "charitable_disbursements": 2331717, "net_assets": 108617293},
+        {"year": 2019, "contributions_received": 25000000, "charitable_disbursements": 1425725, "net_assets": 81893724},
+        {"year": 2018, "contributions_received": 25000000, "charitable_disbursements": 972148, "net_assets": 48451332},
+        {"year": 2017, "contributions_received": 20000000, "charitable_disbursements": 639605, "net_assets": 27704799},
+        {"year": 2016, "contributions_received": 0, "charitable_disbursements": 828012, "net_assets": 5385587},
+        {"year": 2015, "contributions_received": 6200000, "charitable_disbursements": 134700, "net_assets": 6012919, "note": "seed year"}
+      ],
+      "cumulative_dominik_contributions": "~$167M since 2015",
+      "recent_grants_fy2023_disclosed": [
+        {"recipient": "MD Anderson Cancer Center", "amount": 1041448},
+        {"recipient": "Metropolitan Youth Symphony Orchestra", "amount": 850000},
+        {"recipient": "Drew School", "amount": 300000}
+      ],
+      "recent_grants_fy2022_disclosed": [
+        {"recipient": "Harvard University", "amount": 1000000},
+        {"recipient": "Mount Tamalpais School", "amount": 600000},
+        {"recipient": "Drew School", "amount": 350000},
+        {"recipient": "Yale University C19 Policy Lab", "amount": null}
+      ],
+      "incoming_grants_received_from_other_foundations": [
+        {"funder": "Bedari Foundation", "amount": 50000, "purpose": "for the charitable purpose of donee"}
+      ],
+      "scaling_trajectory": "Charitable disbursements scaling from $135K (2015) to $7M (2024). This is the inflection year for institutional asks.",
+      "natural_ki_fits": ["AI-Assisted Mapping", "Consciousness-Physics Models", "CEQUAL", "Friendly Adversarial Collaboration", "any IONSy theoretical pillar initiative"],
+      "warm_path_to_ions": "ALREADY ACTIVE FUNDER. Emerald Gate has been giving IONS in $25K-$99K Honor Roll banding for at least FY23 and FY24 (Karen's read: ~$200K/yr restricted research). Operational counterparty is Yotopoulos (CEO/Trustee, already a node in IONS dataset via Merraki Institute/Mach49). Strategic counterparty is Dominik (former IONS board, founder/chairman of Emerald Gate). Public Impact Funders page (noetic.org/support/impact-partners/) names Emerald Gate alongside BIAL and John Sperling Foundation as flagship institutional partner.",
+      "realistic_ask_range": "$500K-$3M annual UPLIFT from current ~$200K band to transformational multi-year restricted research program",
+      "ask_framing": "Renewal + uplift, NOT first-time cultivation",
+      "key_obstacle_to_uplift": "Emerald Gate's larger grants (>$300K) skew heavily to Tier-1 universities (Harvard, MD Anderson, Yale C19 Policy Lab, Mount Tamalpais School). IONS currently sits at the entry-level $25K-$99K band despite mission fit. To unlock the next tier of giving, IONS must position with university partnerships (Stanford via Nolan/Radin, OHSU via Wahbeh, Harvard via Loeb/Goel) or as research-center peer-grade institution. Brophy's NSF/NASA physicist credentials + Wahbeh's OHSU faculty appointment are the credentials to lean on.",
+      "priority_rank_FY26": "HIGHEST priority external funder uplift conversation"
+    },
+    {
+      "id": "Bedari",
+      "name": "Bedari Foundation (formerly Matthew and Jennifer Harris Family Foundation)",
+      "ein": "45-6661063",
+      "category": "private_family_foundation",
+      "headquarters": "Santa Barbara CA region",
+      "established": "2011 (renamed Bedari ~2019)",
+      "tier_for_ions": "TIER 1",
+      "principals": {
+        "founder": "Matthew C. Harris (Founding Partner Global Infrastructure Partners ~$112B AUM; UCLA Political Science 1984 cum laude)",
+        "cofounder": "Jennifer Harris (PR background, philanthropist)"
+      },
+      "wealth_profile": "Very-high nine to low ten figures personal wealth via GIP partnership",
+      "mission_statement": "Catalyze change in environment, energy, health and wellness, and community systems. Instill the mindfulness necessary to help solve mental health issues such as addiction, depression and trauma.",
+      "flagship_gift": {
+        "recipient": "UCLA (Bedari Kindness Institute)",
+        "amount": 20000000,
+        "year": 2019,
+        "note": "World's first interdisciplinary research institute on kindness; UCLA College Social Sciences Division"
+      },
+      "other_disclosed_grants": [
+        "American Foundation for Addiction Research",
+        "Equal Justice Initiative",
+        "Foundation for Santa Barbara High School",
+        "Neuroarts Resource Center",
+        "Karingani Game Reserve (Mozambique, 350K acres)",
+        "Bhutan for Life (with WWF and Royal Govt of Bhutan)",
+        "Emerald Gate Foundation ($50K confirmed - small but symbolic)"
+      ],
+      "style": "No website. Highly private. Proactively researches grantees rather than accepting proposals. Funds only a few major projects at a time. Personal connection essential.",
+      "natural_ki_fits": ["Convening Pipeline", "Mind2Mind/Telesomatic", "Mind & the Heart's Felt Sense", "Psychedelic & Psi Initiative"],
+      "warm_path_to_ions": "Bedari already gives to Emerald Gate ($50K confirmed). Welss's NEXUS Global network or shared social circles required. Cold solicitation will fail.",
+      "realistic_ask_range": "$500K-$5M (smaller grants $50K-$1M typical; named gifts can be $20M)",
+      "priority_rank_FY26": "Tier 1"
+    },
+    {
+      "id": "FagginFoundation",
+      "name": "Federico and Elvia Faggin Foundation Inc",
+      "ein": "45-1027778",
+      "category": "private_independent_foundation",
+      "headquarters": "Los Altos Hills, CA",
+      "established": "June 2011",
+      "website": "fagginfoundation.org (new site launches March 2026)",
+      "tier_for_ions": "TIER 2 — small grants but high mission alignment + endorser value",
+      "principals": {
+        "ceo": "Federico Faggin ($0 compensation; inventor of Intel 4004 microprocessor; Marconi Prize 1988, Kyoto Prize 1997, National Medal of Technology and Innovation 2009)",
+        "secretary": "Elvia Faggin ($0 compensation)"
+      },
+      "mission_statement": "Scientific investigation of consciousness under the assumption that consciousness is fundamental, irreducible to physical processes (panpsychist/consciousness-as-fundamental framing).",
+      "founder_origin_story": "Faggin had 1990 awakening experience ('white light moment') that pivoted him from semiconductor work to consciousness science. With Giacomo Mauro D'Ariano developed 'quantum theory of free will and consciousness' (Springer 2011, elaborated in book Irreducible 2022/2024).",
+      "annual_financials": [
+        {"year": 2024, "contributions_received": 0, "charitable_disbursements": 754149, "net_assets": 13111397},
+        {"year": 2023, "contributions_received": 0, "charitable_disbursements": 490988, "net_assets": 12184099},
+        {"year": 2022, "contributions_received": 0, "charitable_disbursements": 868369, "net_assets": 12322756},
+        {"year": 2021, "contributions_received": 0, "charitable_disbursements": 326350, "net_assets": 12601193},
+        {"year": 2020, "contributions_received": 0, "charitable_disbursements": 670500, "net_assets": 12334804},
+        {"year": 2019, "contributions_received": 0, "charitable_disbursements": 603150, "net_assets": 12838296},
+        {"year": 2018, "contributions_received": 0, "charitable_disbursements": 624363, "net_assets": 12969262},
+        {"year": 2017, "contributions_received": 0, "charitable_disbursements": 578961, "net_assets": 13261010},
+        {"year": 2016, "contributions_received": 0, "charitable_disbursements": 724500, "net_assets": 13729305},
+        {"year": 2015, "contributions_received": 0, "charitable_disbursements": 516000, "net_assets": 14341228},
+        {"year": 2014, "contributions_received": 0, "charitable_disbursements": 545000, "net_assets": 10516151},
+        {"year": 2013, "contributions_received": 0, "charitable_disbursements": 352100, "net_assets": 7767681},
+        {"year": 2012, "contributions_received": 5908600, "charitable_disbursements": 200500, "net_assets": 7961184},
+        {"year": 2011, "contributions_received": 1890500, "charitable_disbursements": 200000, "net_assets": 1740536}
+      ],
+      "total_seed_contributions": "$7.8M (2011-2012 only); endowed once, self-sustaining since",
+      "typical_annual_disbursements": "$300K-$870K range, typically $500K-$700K",
+      "average_grant_size": 60000,
+      "grant_range": "$3,500-$367,500",
+      "estimated_grants_per_year": "10-12 grants averaging $50-75K each, occasional ~$300K commitment",
+      "natural_ki_fits": ["any IONSy theoretical-physics initiative", "Consciousness-Physics Models", "AI-Assisted Mapping"],
+      "warm_path_to_ions": "Faggin already a connected node in IONS dataset (top science-fit scoring 75/70/64/62 across IONSy initiatives in v0.14 test)",
+      "realistic_ask_range": "$50K-$300K cash grant + co-presenter / endorser value (Marconi Prize legitimacy)",
+      "priority_rank_FY26": "Tier 2 — small grant + high endorsement value",
+      "additional_value": "Faggin co-authorship, conference appearances, and public endorsements may be worth more strategically than the cash"
+    },
+    {
+      "id": "Riverstyx",
+      "name": "Riverstyx Foundation",
+      "category": "private_family_foundation",
+      "headquarters": "Santa Rosa, CA (originally Kirkland, WA)",
+      "established": "2001 by James L. Swift",
+      "tier_for_ions": "TIER 2 — exclusive fit for Psychedelic & Psi Initiative",
+      "principals": {
+        "co_director": "T. Cody Swift (MA existential-phenomenological psychology, Seattle U; therapist-guide in Johns Hopkins psilocybin trials; took over leadership ~2007)",
+        "co_director": "Miriam Volat (MS, soil scientist, complex systems facilitator; 7+ years with Riverstyx)",
+        "father": "James L. Swift, PhD psychology (founded foundation 2001)"
+      },
+      "wealth_source": "Great-grandfather George D. Smith was one of original CEOs of UPS (founded Seattle 1907)",
+      "mission_statement": "Working at the margins of society. Issue areas: psychedelics, Indigenous medicine conservation, drug policy reform, restoring humanity's connection to cycles of life and death.",
+      "focus_areas": ["Psycho-Spiritual (psychedelic research, end-of-life)", "Bio-Cultural (green burial, light pollution, composting)", "Societal (drug policy, criminal justice, LEAD)", "Indigenous (peyote conservation, sacred plant medicines)"],
+      "lifetime_giving_disclosed": {
+        "psychedelic_research": 9000000,
+        "drug_policy_reform": 4200000,
+        "indigenous_medicine_conservation": 3100000,
+        "total_lifetime": "$16.3M+ disclosed (excluding end-of-life and hospice giving)"
+      },
+      "asset_trajectory": "2019-2021 estimate: $35M assets. 2024 latest: $6.5M assets. Active spend-down mode.",
+      "fy2024_grants_total": 1200458,
+      "typical_grant_range": "$1,000-$75,000 (max ~$352K per Instrumentl)",
+      "key_relationships": ["David Bronner (Dr. Bronner's)", "Bob Jesse (Council on Spiritual Practices)", "Roland Griffiths (Johns Hopkins Center for Psychedelic and Consciousness Research)", "Heffter Research Institute (board)", "MAPS (board via Volat)", "Native American Church leaders (Sandor Iron Rope)"],
+      "natural_ki_fits": ["Psychedelic & Psi Initiative (exclusive fit)", "Esoteric Traditions / Siddhis if Indigenous knowledge intersection"],
+      "warm_path_to_ions": "Via David Bronner OR via Heffter / Council on Spiritual Practices. Riverstyx doesn't take cold proposals - almost all giving is proactive.",
+      "realistic_ask_range": "$25K-$200K first-time grant (smaller scale than other tier-1 funders)",
+      "priority_rank_FY26": "Tier 2 - only relevant for Psychedelic & Psi"
+    },
+    {
+      "id": "WalkerFamilyFoundation",
+      "name": "Walker Family Foundation (Jeffrey C. and Suzanne Walker)",
+      "category": "private_family_foundation",
+      "headquarters": "Palm Beach, FL 33480 (recently sold 662 Island Drive estate for $46M)",
+      "phone": "(212) 440-0800",
+      "tier_for_ions": "TIER 1 — direct contemplative alignment",
+      "important_disambiguation": "This is JEFFREY C. WALKER (JPMorgan/CCMP Capital founder, $12B private equity). DIFFERENT from Jeff Walker (Product Launch Formula internet marketer). Constellation should disambiguate.",
+      "principal": "Jeffrey C. Walker — 25 yrs CEO/Co-Founder CCMP Capital ($12B successor to JPMorgan Partners); Vice Chairman JPMorgan Chase & Co; Chairman JPMorgan Chase Foundation; UVA BS + Harvard MBA",
+      "annual_grants_disclosed_2017": "~$3.1M total grants awarded",
+      "personal_contemplative_profile": [
+        "Started meditating 1973 at UVA (in middle of a field)",
+        "Outside Chair, UVA Contemplative Sciences Center (built on the very spot he meditated as a freshman)",
+        "Partner in Bridge Builders (investment fund for social enterprises focused on contemplation and mind training)",
+        "Co-author The Generosity Network",
+        "Vice Chair UN Envoy Office for Health Finance and Malaria",
+        "Co-host System Catalysts Podcast"
+      ],
+      "known_grantees_contemplative": [
+        "Foundation for A Mindful Society (Mindful magazine)",
+        "David Lynch Foundation (Transcendental Meditation)",
+        "UVA Contemplative Sciences Center",
+        "Mindfulness in public schools programs"
+      ],
+      "known_grantees_education_arts": [
+        "Berklee College of Music (board)",
+        "Thomas Jefferson Foundation/Monticello (former Chairman)",
+        "GRAMMY Music Education Coalition",
+        "Quincy Jones Music Consortium",
+        "New Profit (board chair)",
+        "UVA (board)",
+        "Harvard Business School (Dean's Board)",
+        "MIT Media Lab (Advisory)",
+        "Harvard School of Public Health",
+        "Northfield Mount Hermon School",
+        "UCLA School of Theater",
+        "Morgan Library, Lincoln Center Film Society"
+      ],
+      "known_grantees_health_global": [
+        "Robin Hood Foundation",
+        "LIFT",
+        "Single Stop",
+        "MDG Health Alliance",
+        "Millennium Promise (former chair)",
+        "Columbia Mailman School of Public Health"
+      ],
+      "recent_activity_2024_2025": "Leadership Now Project board (since 2018), System Catalysts Podcast co-host, UVA Feast of Reason Jeffersonian Dinners",
+      "natural_ki_fits": ["Mind & the Heart's Felt Sense", "Mind2Mind/Telesomatic", "Convening Pipeline"],
+      "warm_path_to_ions": "UVA Contemplative Sciences Center collaboration is most direct path. OR via Krista Tippett/On Being. NO clear 1-hop path currently in IONS dataset. APEI Consultant LightEn bridge may have UVA touchpoints worth exploring.",
+      "realistic_ask_range": "$100K-$500K institutional grant",
+      "priority_rank_FY26": "Tier 1",
+      "intro_strategy": "System Catalysts Podcast appearance for Welss/Brophy as low-friction first touchpoint"
+    },
+    {
+      "id": "BridgeBuilders",
+      "name": "Bridge Builders Collaborative",
+      "category": "investment_fund_for_social_enterprises",
+      "structure": "Investment fund (not pure grantmaking foundation)",
+      "focus": "Social enterprises focused on contemplation and mind training",
+      "key_partner": "Jeffrey C. Walker (Walker Family Foundation)",
+      "note_for_ions": "Already in IONS dataset. Same entity as Walker's Bridge Builders. Right vehicle for any IONS commercial-product-spinoff (Noetic Signature productized, AI Noetic Navigator commercial, etc) - PRI / program-related investment rather than grant"
+    },
+    {
+      "id": "PSFC",
+      "name": "Psychedelic Science Funders Collaborative",
+      "category": "donor_collaborative_network",
+      "established": "~2018",
+      "founders": ["Joe Green (Mark Zuckerberg's college roommate; entrepreneur)", "Graham Boyd (attorney)"],
+      "scale": "$50M moved to psychedelics research/advocacy. 180 members.",
+      "board_directors": [
+        "Graham Boyd (attorney)",
+        "Joe Green (entrepreneur)",
+        "David Bronner (CEO Dr. Bronner's Magic Soaps; 'Cosmic Engagement Officer')",
+        "Suprotik (Protik) Basu (Managing Partner Helena Special Investments)",
+        "Genevieve Jurvetson (philanthropist)",
+        "Dan Grossman (former BCG partner)",
+        "Michael Cotton (managed-care executive)"
+      ],
+      "donor_network_members": [
+        "David Bronner (Dr. Bronner's)",
+        "Bob and Renee Parsons Foundation (GoDaddy founder)",
+        "Steve and Genevieve Jurvetson (DFJ / Future Ventures; Tesla/SpaceX investor; 'half of net worth into psychedelic science' per Bloomberg)",
+        "Joby Pritzker (Pritzker family)",
+        "Blake Mycoskie (TOMS Shoes founder)",
+        "Tim Ferriss (podcast/angel; massive Johns Hopkins funder; Capstone Challenge for MAPS)",
+        "Matt Mullenweg (WordPress co-founder)",
+        "Antonio Gracias (SpaceX board)",
+        "Steven & Alexandra Cohen Foundation"
+      ],
+      "key_campaigns": [
+        "$30M campaign 2020 with MAPS for MDMA Phase 3 trials",
+        "$17M seed 2019 for Johns Hopkins Center for Psychedelic and Consciousness Research"
+      ],
+      "value_for_ions": "Not a direct grantmaker to IONS; coordinating body. 180 individual members are the prospect cohort. Bronner and Green are highest-leverage warm-path bridges.",
+      "priority_rank_FY26": "Tier 3 (network-of-individuals access)"
+    },
+    {
+      "id": "VineVentures",
+      "name": "Vine Ventures",
+      "category": "venture_capital_special_purpose_vehicle",
+      "key_action": "Created $70M SPV in 2021 to fund MAPS MDMA Phase 3 trials",
+      "structure_note": "Novel: keeps recipient nonprofit while letting it maintain IP control",
+      "value_for_ions": "Model for any future IONS commercial-research hybrid; useful structural reference, not a direct ask target"
+    },
+    {
+      "id": "PsychedelicVCList",
+      "name": "Psychedelic/Consciousness VC Ecosystem",
+      "category": "venture_capital_ecosystem",
+      "active_funds": [
+        "The Conscious Fund (early-stage plant medicine; has accelerator)",
+        "Iter Investments (early-stage psychedelic ecosystem)",
+        "PsyMed Ventures",
+        "Neo Kuma Ventures",
+        "Negev Capital",
+        "Empath Ventures",
+        "Lionheart Ventures",
+        "Ambria Capital",
+        "Ayuh Ventures",
+        "Woven Science",
+        "Tao Capital Partners / Tao Invest (Pritzker-adjacent)",
+        "Apeiron Investment Group",
+        "Prime Movers Lab (scientific startup VC)",
+        "Thiel Capital (Compass Pathways investor)",
+        "Evolve Ventures / Evolve VF (already in IONS dataset)",
+        "The Psychedelic Fund (Brookline MA, public-companies focus)"
+      ],
+      "value_for_ions": "VCs are about commercialization - not natural recipient of VC capital as research nonprofit. Possible paths: licensing Noetic Signature productized, becoming science-partner for studies needing credible consciousness-institution rigor, PRI structures, sponsored research arrangements.",
+      "priority_rank_FY26": "Tier 3 - aligned commercial partnership opportunities"
+    },
+    {
+      "id": "JohnSperlingFoundation",
+      "name": "John Sperling Foundation",
+      "ein": "32-0284165",
+      "category": "private_independent_foundation",
+      "ions_relationship_status": "ACTIVE FUNDER — named on IONS public Impact Funders page (noetic.org/support/impact-partners/) as one of three flagship institutional partners alongside Emerald Gate and BIAL. Tagline IONS uses: 'Supporting a legacy of science, education, and health.'",
+      "headquarters": "Litchfield Park, AZ",
+      "wealth_source": "John Sperling (1921-2014), founder of University of Phoenix / Apollo Education Group. Family-foundation continuation of his estate.",
+      "tier_for_ions": "TIER 1 — active funder, renewal-and-uplift posture",
+      "total_assets_estimated": 74000000,
+      "annual_giving_recent": {
+        "fy2024": {"total_grants": 3755000, "grant_count": 19},
+        "fy2023": {"total_grants": 3180000, "grant_count": 20},
+        "fy2022": {"total_grants": 6400000, "grant_count": 20}
+      },
+      "grant_metrics": {
+        "median_grant_2024": 63000,
+        "average_grant_lifetime": 156000,
+        "grant_range_lifetime": "$5K - $1M",
+        "lifetime_total_disclosed": "$8.7M across 56 grants (recent 990-PF window)",
+        "primary_geographic_focus": "California, DC, New Mexico (68% of grants)",
+        "states_reached": 12,
+        "unique_orgs_supported": 29
+      },
+      "recent_disclosed_grants_2023": [
+        {"recipient": "[3-year climate/energy program installment]", "amount": 1000000},
+        {"recipient": "Environmental Working Group (farm policy)", "amount": 300000},
+        {"recipient": "Food & Water Watch", "amount": 100000},
+        {"recipient": "Gaviota Coast Conservancy", "amount": 20000},
+        {"recipient": "Food Bank of Contra Costa and Solano", "amount": 5000}
+      ],
+      "policy": "Preselected grantees only — does NOT accept unsolicited proposals. Personal connection or invitation only.",
+      "natural_ki_fits": ["Convening Pipeline", "AI-Assisted Mapping (education infrastructure)", "any KI that emphasizes 'science, education, and health' positioning"],
+      "warm_path_to_ions": "ACTIVE relationship — already a recurring funder. Renewal/uplift conversations should leverage existing relationship contact at IONS (Karen/Welss know who the counterparty is).",
+      "realistic_uplift_ask_range": "$100K-$500K annual; consistent with their median $63K grant + their willingness to do $1M+ commitments (per 2023 climate/energy 3-year grant precedent)",
+      "priority_rank_FY26": "Tier 1 — active funder, renew first, uplift second"
+    }
+  ],
+  "cross_funder_synthesis": {
+    "ions_impact_funders_publicly_named": ["Emerald Gate Foundation", "BIAL Foundation", "John Sperling Foundation"],
+    "ions_impact_funders_source": "noetic.org/support/impact-partners/",
+    "ions_honor_roll_25k_99k_tier_fy23_fy24": ["Emerald Gate Charitable Trust", "BIAL Foundation"],
+    "ions_honor_roll_source": "IONS Annual Report FY23-FY24 (noetic.org/wp-content/uploads/2024/12/IONS-Annual-Report-23-24.pdf)",
+    "tier_1_FY26_asks": [
+      {
+        "funder": "Emerald Gate Foundation",
+        "status": "ACTIVE FUNDER at ~$200K/yr (Karen estimate; consistent with $25K-$99K Honor Roll band)",
+        "ask_type": "renewal + uplift, NOT new ask",
+        "uplift_ask_range": "$500K-$3M annual transformational multi-year restricted research",
+        "natural_kis": ["AI-Assisted Mapping", "Consciousness-Physics Models", "CEQUAL", "Friendly Adversarial Collaboration"],
+        "warm_path": "ACTIVE relationship; Yotopoulos operational counterparty + Dominik strategic counterparty; both already in IONS network",
+        "priority": "HIGHEST",
+        "key_obstacle_to_uplift": "Emerald Gate's larger grants skew to Tier-1 universities; IONS must position with university-partnership credibility (Stanford-Nolan, OHSU-Wahbeh, Harvard-Loeb/Goel) or peer-grade research-center positioning via Brophy + Wahbeh"
+      },
+      {
+        "funder": "Bedari Foundation",
+        "status": "no current relationship to IONS",
+        "ask_range": "$250K-$1M",
+        "natural_kis": ["Convening Pipeline", "Mind2Mind/Telesomatic", "Mind & the Heart's Felt Sense"],
+        "warm_path": "Via Emerald Gate-Bedari existing $50K relationship; or NEXUS Global circle"
+      },
+      {
+        "funder": "Walker Family Foundation",
+        "status": "no current relationship to IONS",
+        "ask_range": "$100K-$500K",
+        "natural_kis": ["Mind & the Heart's Felt Sense", "Mind2Mind", "Convening Pipeline"],
+        "warm_path": "UVA Contemplative Sciences Center or System Catalysts Podcast"
+      }
+    ],
+    "tier_2_FY26_asks": [
+      {
+        "funder": "Riverstyx Foundation",
+        "ask_range": "$50K-$200K",
+        "natural_kis": ["Psychedelic & Psi (exclusive fit)"],
+        "warm_path": "Via David Bronner or Heffter/Council on Spiritual Practices"
+      },
+      {
+        "funder": "Faggin Foundation",
+        "ask_range": "$50K-$200K cash + endorsement/co-author value",
+        "natural_kis": ["Any IONSy initiative"],
+        "warm_path": "Direct - Faggin already connected node"
+      }
+    ],
+    "interconnections_documented": [
+      "Bedari -> Emerald Gate ($50K confirmed)",
+      "Emerald Gate -> IONS (already active funder; $25K-$99K Honor Roll FY23 & FY24; ~$200K/yr per Karen)",
+      "BIAL -> IONS (already active funder; $25K-$99K Honor Roll FY23 & FY24)",
+      "John Sperling Foundation -> IONS (active funder; $10K-$24K FY24, $25K-$99K FY23)",
+      "Emerald Gate <- David Dominik (former IONS board)",
+      "Walker partners in Bridge Builders (which is on IONS target list)",
+      "Riverstyx <-> PSFC via David Bronner + Bob Jesse",
+      "PSFC <-> Walker via shared mindfulness-philanthropy circuits (Foundation for A Mindful Society, David Lynch Foundation)",
+      "Faggin Foundation <-> Emerald Gate (mission-language alignment, both consciousness-as-fundamental framing)"
+    ],
+    "keystone_insight": "Emerald Gate is already an active IONS funder at the $25K-$99K Honor Roll banding (~$200K/yr restricted research per Karen). The strategic frame is *renewal + uplift to transformational*, NOT first-time ask. Emerald Gate's giving budget has scaled from $135K (2015) to $7M (2024) and they are deploying more capital each year — making this the inflection moment for a serious uplift conversation. The path from a $200K/yr restricted grant to a $1M-$3M multi-year transformational commitment requires positioning IONS science to fit Emerald Gate's 'Tier 1 universities' pattern. Brophy + Wahbeh + Radin/Nolan/Stanford is the credibility configuration that bridges that gap. If the uplift lands, it becomes the proof-point reference for Bedari, Walker, and Bronner-network conversations."
+  }
+}

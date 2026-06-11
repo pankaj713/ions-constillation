@@ -1,0 +1,944 @@
+{
+  "cohort": "A_active_institutional",
+  "description": "Active institutional donors to deepen — 16 foundations and trusts currently giving",
+  "nodes": [
+    {
+      "id": "BIAL",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "BIAL Foundation",
+        "display_name": "BIAL Foundation",
+        "type": "Foundation",
+        "primary_role": "Largest active institutional IONS donor; Portuguese consciousness/parapsychology funder",
+        "age_or_founded": "Founded 1994",
+        "location": "Coronado, Portugal",
+        "nationality": "Portuguese",
+        "primary_website": "https://www.bialfoundation.com",
+        "secondary_links": [
+          "https://www.bial.com/en/bial-foundation",
+          "https://www.fundacaobial.com"
+        ]
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Substantial",
+        "typical_grant_size": "Up to €60,000 (~$65K USD) per project, biennial",
+        "largest_documented_gift": "€60K per project; 80 projects funded in 2024 cycle out of 432 applications",
+        "primary_wealth_source": "BIAL Group pharmaceutical company",
+        "application_policy": "Biennial open call; 2026/2027 cycle open until Aug 31 2026"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 3,
+        "ionsx_rationale": "Core grant area is psychophysiology + parapsychology — exact fit",
+        "strong_foundation_score": 1,
+        "global_mindchange_score": 2,
+        "global_mindchange_rationale": "Beyond the Brain TV co-production shows appetite for public-engagement programs",
+        "best_fit_ions_program": "IONSx research projects; Beyond the Brain co-production scale-up"
+      },
+      "existing_relationship": {
+        "status": "Active major",
+        "ions_giving_history": {
+          "FY20": "$25K-$99K",
+          "FY23": "$25K-$99K",
+          "FY24": "$25K-$99K",
+          "FY25": "$25K-$99K"
+        },
+        "cumulative_giving_tier": "Multi-year active major institutional",
+        "notable_ions_interactions": [
+          "Beyond the Brain TV series co-production with Portuguese public TV featuring IONS scientists (FY25)",
+          "Wahbeh served on conference committee for Behind and Beyond the Brain biennial symposium",
+          "IONS team featured in BIAL events"
+        ],
+        "personal_connections_at_ions": [
+          "Helané Wahbeh (Director of Research)"
+        ],
+        "current_owner_at_ions": "Wahbeh + Karen Renfroe"
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "BIAL Foundation chaired by Luís Portela"
+        ],
+        "co_funded_with": [
+          "Portuguese public television (RTP)"
+        ],
+        "close_collaborators": [
+          "Windbridge Research Center",
+          "Coelho Foundation",
+          "global parapsychology research community"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "readiness_rationale": "Active multi-year relationship + active programmatic partnership. Leverage point is extending partnership scope, not standard grants (capped €60K)",
+        "recommended_ask_size": "$100K-$300K via partnership-scaled co-production",
+        "recommended_ask_timing": "Q3-Q4 2026, coinciding with Beyond the Brain season planning",
+        "recommended_ask_type": "Programmatic partnership expansion",
+        "recommended_ask_owner": "Wahbeh + Welss",
+        "stewardship_before_ask": [
+          "Attend Behind and Beyond the Brain symposium in Portugal",
+          "Position IONS as essential content partner for Beyond the Brain TV expansion",
+          "Explore co-funded IONSx project under BIAL grants program"
+        ],
+        "risks_and_nuances": "BIAL's grant cap is structural — €60K is the design limit. Partnership model is the only path to larger commitments."
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20, FY23-24, FY25 Annual Reports",
+          "bialfoundation.com",
+          "fundacaobial.com"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Wahbeh",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Fetzer",
+      "node_kind": "foundation_priority",
+      "identity": {
+        "full_name": "John E. Fetzer Institute Inc.",
+        "display_name": "Fetzer Institute",
+        "type": "Private foundation",
+        "primary_role": "Largest spiritually-aligned active IONS funder; field-shaping institution",
+        "age_or_founded": "Founded 1954",
+        "location": "Kalamazoo, MI",
+        "primary_website": "https://fetzer.org",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Fetzer_Institute"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "assets_usd": 829605467,
+        "annual_giving_usd": 12365238,
+        "typical_grant_size": "$50 to $2,350,000",
+        "primary_wealth_source": "John E. Fetzer estate (Detroit Tigers, Fetzer Cablevision)",
+        "application_policy": "NO unsolicited proposals; preselected only; relationship-driven"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 3,
+        "ionsy_rationale": "Fetzer Franklin Fund specifically funds quantum physics and relationship-centered reality",
+        "ionsx_score": 2,
+        "ionsx_rationale": "Funded Shamatha Project, Kabat-Zinn MBSR",
+        "strong_foundation_score": 3,
+        "strong_foundation_rationale": "Multi-year general operating support; institutional resilience focus",
+        "global_mindchange_score": 3,
+        "global_mindchange_rationale": "Mission language 'spiritual foundation for a loving world' = IONS Global Mindchange pillar",
+        "stated_funding_priorities": [
+          "Faith and Spirituality",
+          "Democracy",
+          "Education",
+          "Organizational Culture"
+        ],
+        "best_fit_ions_program": "Strong Foundation general operating + IONSy theoretical via Franklin Fund"
+      },
+      "existing_relationship": {
+        "status": "Active major",
+        "ions_giving_history": {
+          "FY23": "Honor Roll",
+          "FY24": "Honor Roll",
+          "FY25": "Honor Roll"
+        },
+        "notable_ions_interactions": [
+          "Lou Leeburg (IONS Life Director) is chair of Fetzer Memorial Trust — THE bridge",
+          "Historic alignment via Willis Harman era",
+          "Fetzer Franklin Fund directly aligned with IONSy"
+        ],
+        "personal_connections_at_ions": [
+          "Lou Leeburg"
+        ],
+        "current_owner_at_ions": "Karen Renfroe + Welss; Leeburg as relationship bridge"
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "John E. Fetzer Institute",
+          "Fetzer Franklin Fund"
+        ],
+        "co_funded_with": [
+          "John Templeton Foundation",
+          "Democracy Fund",
+          "Hewlett Foundation",
+          "Einhorn Collaborative",
+          "Stand Together"
+        ],
+        "close_collaborators": [
+          "Templeton Foundation",
+          "Synergos Spiritual Civilization Group",
+          "Center for Courage & Renewal"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "readiness_rationale": "Existing donor + warmest internal bridge (Leeburg) + strongest mission alignment in the constellation. Conversation is about scaling commitment.",
+        "recommended_ask_size": "$500K-$2M over 3 years",
+        "recommended_ask_timing": "Q3 2026",
+        "recommended_ask_type": "Multi-year general operating + Franklin Fund IONSy research grant",
+        "recommended_ask_owner": "Leeburg introducer; Welss + Brophy principals; Wahbeh for Franklin Fund science thread",
+        "stewardship_before_ask": [
+          "Leeburg-hosted dinner with Bob Boisture (Fetzer President & CEO)",
+          "Position IONSy as the theoretical engine Franklin Fund has been looking for",
+          "Demonstrate IONS' Global Mindchange programs as Boisture's mission language operationalized"
+        ],
+        "risks_and_nuances": "Fetzer's relational-only model means cold approach is impossible. Leeburg is THE pathway."
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "ProPublica 990 EIN 386052788",
+          "fetzer.org",
+          "Wikipedia: Fetzer Institute",
+          "IONS FY23-24 + FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "EmeraldGate",
+      "node_kind": "foundation_priority",
+      "identity": {
+        "full_name": "Emerald Gate Charitable Trust",
+        "display_name": "Emerald Gate Trust",
+        "type": "Private foundation / charitable trust",
+        "primary_role": "Co-founder of SEFC; David Dominik vehicle",
+        "age_or_founded": "Founded 2015",
+        "location": "Jackson, WY",
+        "secondary_links": [
+          "https://projects.propublica.org/nonprofits/organizations/476977596"
+        ]
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "assets_usd": 169774124,
+        "annual_giving_usd": 5247408,
+        "typical_grant_size": "$328K average",
+        "primary_wealth_source": "David Dominik / Golden Gate Capital",
+        "application_policy": "Preselected only"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 3,
+        "ionsx_rationale": "Co-funded CHI Subtle Energy Roadmap — exact IONSx fit",
+        "strong_foundation_score": 2,
+        "global_mindchange_score": 2,
+        "best_fit_ions_program": "IONSx biofield and subtle energy research"
+      },
+      "existing_relationship": {
+        "status": "Declining major - needs reactivation",
+        "ions_giving_history": {
+          "FY20": "$100K-249K",
+          "FY23": "$25K-99K",
+          "FY24": "Not Honor Roll",
+          "FY25": "$25K-99K"
+        },
+        "notable_ions_interactions": [
+          "David Dominik served on IONS board through FY20 (off board by FY23)",
+          "Giving declined from $100K+ FY20 to $25K-99K range"
+        ],
+        "personal_connections_at_ions": [
+          "David Dominik (former director)",
+          "Jason Yotopoulos (Emerald Gate CEO)"
+        ],
+        "current_owner_at_ions": "Welss + Karen Renfroe - principal-gift attention needed"
+      },
+      "network_position": {
+        "co_funded_with": [
+          "Walker Family Foundation",
+          "Tom Dingledine",
+          "SEFC partner pool"
+        ],
+        "close_collaborators": [
+          "Subtle Energy Funders Collective (co-founder)",
+          "Consciousness and Healing Initiative"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "readiness_rationale": "v0.23 reframe: Emerald Gate is not a typical declining-grantor — it's a co-publication research partner. EGCT's own website features the IONS Exceptional Healer Study as a 'Published' flagship project with 7 peer-reviewed publications (5 Elsevier EXPLORE, 1 Biostatistics & Biometrics, 1 Anthropology of Consciousness). The $136K Honor Roll line is the smallest part of the relationship. Position next-stage funding as continuing a co-branded research portfolio.",
+        "recommended_ask_size": "$1.5M-$3M over 3 years (institutional research partnership, not grant renewal)",
+        "recommended_ask_timing": "Q3 2026",
+        "recommended_ask_type": "Multi-year program-related research partnership: Exceptional Healer Study continuation + new biofield-oncology line continuing the MD Anderson Scientific Reports April 2026 paper",
+        "recommended_ask_owner": "Welss → Yotopoulos as peer-CEO at institutional-partnership level. Karen Renfroe runs working-level cultivation underneath. Yotopoulos invites Welss into a Dominik conversation at the closing moment — Welss does NOT cold-write Dominik directly. See sefc_constellation.json → dominik_yotopoulos_goldengate_wealth_pipeline.",
+        "risks_and_nuances": "v0.23 architecture correction: For corporate-philanthropy vehicles of this structure (PE founder + named-trustee charitable trust + operational CEO), Welss-to-Yotopoulos is the correct institutional altitude. IRC §4941 self-dealing rules structurally rule out Yotopoulos as a material capital contributor — he is operational decision-maker, Dominik is wealth source ($640M+ documented Herbalife liquidity, $187.2M cumulative contributions to EGCT 2015-2024). 2024 contribution-in = $0 may signal endowment-build-complete OR Dominik directing through other vehicles."
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "ProPublica 990 EIN 476977596",
+          "IONS FY20-FY25 Reports",
+          "funderscollective.org/about-us"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.78,
+      "action": {
+        "stage": "institutional_partnership_pursuit",
+        "next_move": "Welss writes Yotopoulos as peer-CEO Q3 2026, requesting institutional-partnership conversation about Exceptional Healer Study continuation + biofield-oncology line. Frame: continuing co-branded research portfolio, not grant renewal. Karen Renfroe runs working-level cultivation underneath.",
+        "next_move_owner": "Welss → Yotopoulos (NOT Welss + Brophy → Dominik)",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "HuntingtonFdn",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "John Brockway Huntington Foundation",
+        "display_name": "Huntington Foundation",
+        "type": "Private foundation",
+        "primary_role": "Family foundation of Elizabeth Huntington (IONS Board + Development Committee Chair)",
+        "age_or_founded": "Founded 1996",
+        "location": "Larkspur / Sonoma, CA",
+        "secondary_links": [
+          "https://projects.propublica.org/nonprofits/organizations/943252483"
+        ]
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Mid",
+        "assets_usd": 5218677,
+        "annual_giving_usd": 95000,
+        "typical_grant_size": "$1K-$95K"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 2,
+        "strong_foundation_score": 2,
+        "global_mindchange_score": 3,
+        "global_mindchange_rationale": "Liz Huntington's mission focus is integrative medicine and consciousness studies",
+        "best_fit_ions_program": "Cross-pillar via board leadership"
+      },
+      "existing_relationship": {
+        "status": "Active major",
+        "ions_giving_history": {
+          "FY20": "$25K-99K",
+          "FY23": "$25K-99K",
+          "FY24": "$10K-24K",
+          "FY25": "$25K-99K"
+        },
+        "personal_connections_at_ions": [
+          "Elizabeth Huntington (Board, Dev Committee Chair)",
+          "Julie Huntington De Polo (family co-trustee)"
+        ],
+        "current_owner_at_ions": "Welss; Huntington drives cultivation strategy from her board role"
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "readiness_rationale": "Inside-the-house. Foundation already near capacity (~$95K total annual giving). Higher leverage is Liz's role as Development Committee Chair driving OTHER donor cultivation.",
+        "recommended_ask_size": "Foundation near capacity; personal/legacy ask separately",
+        "recommended_ask_type": "Continued foundation grants + personal legacy giving conversation",
+        "recommended_ask_owner": "Welss directly"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "ProPublica 990 EIN 943252483",
+          "IONS FY20-FY25 Reports",
+          "FY23-24 Spotlight on Donors"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.75,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "SMJSpark",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "SMJ Spark Foundation (formerly Vital Spark Foundation)",
+        "display_name": "SMJ Spark / Mitteldorf",
+        "type": "Family foundation",
+        "primary_role": "Josh Mitteldorf personal foundation; 50x elevation in IONS giving between FY23 and FY25",
+        "location": "Philadelphia, PA"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Substantial",
+        "primary_wealth_source": "Mitteldorf family"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 3,
+        "ionsy_rationale": "Mitteldorf's aging-as-evolutionary-programming aligns with non-materialist IONSy framework",
+        "ionsx_score": 2,
+        "strong_foundation_score": 1,
+        "global_mindchange_score": 2,
+        "best_fit_ions_program": "IONSy theoretical work bridging biology and consciousness"
+      },
+      "existing_relationship": {
+        "status": "Active major - newly elevated",
+        "ions_giving_history": {
+          "FY23": "$1K-2.5K (as Vital Spark)",
+          "FY24": "Not Honor Roll",
+          "FY25": "$100K-249K (as SMJ Spark)"
+        },
+        "notable_ions_interactions": [
+          "Josh Mitteldorf is active Vipassana meditator (Insight Meditation Society background)",
+          "Independent scholar on biology of aging",
+          "Co-author with Dorion Sagan (Carl Sagan's son) - Cracking the Aging Code"
+        ],
+        "current_owner_at_ions": "Karen Renfroe - understand what triggered elevation"
+      },
+      "network_position": {
+        "close_collaborators": [
+          "Dorion Sagan",
+          "Insight Meditation Society community",
+          "Visiting positions: MIT, Harvard, Berkeley"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "readiness_rationale": "Just demonstrated $100K+ commitment for first time. Highest-value action is stewardship.",
+        "recommended_ask_size": "$200K-$500K next cycle as multi-year commitment",
+        "recommended_ask_timing": "Q4 2026",
+        "recommended_ask_type": "Multi-year personal commitment under IONSy theoretical work",
+        "recommended_ask_owner": "Karen Renfroe primary",
+        "stewardship_before_ask": [
+          "Direct conversation about what motivated FY25 elevation",
+          "Personal connection point with Wahbeh on aging-consciousness research",
+          "Invite to next Circle Weekend"
+        ]
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY23-24 and FY25 Reports",
+          "scholar.google.com Mitteldorf profile",
+          "Cracking the Aging Code (2016)"
+        ],
+        "last_refresh_date": "2026-05-12",
+        "unverified_claims_requiring_user_input": [
+          "SMJ acronym derivation",
+          "What triggered FY25 elevation"
+        ]
+      },
+      "priority_weight": 0.75,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "ThreeSwallows",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "Three Swallows Foundation",
+        "display_name": "Three Swallows Fdn",
+        "type": "Private foundation",
+        "location": "Woodbridge, VA"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Mid",
+        "assets_usd": 4037179,
+        "typical_grant_size": "$300-$50K (27 awards in 2023)"
+      },
+      "existing_relationship": {
+        "status": "Active",
+        "ions_giving_history": {
+          "FY20": "$25K-99K",
+          "FY23": "$25K-99K",
+          "FY24": "Not Honor Roll",
+          "FY25": "$10K-24K"
+        },
+        "current_owner_at_ions": "Karen Renfroe"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 2,
+        "global_mindchange_score": 2,
+        "strong_foundation_score": 1
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_size": "$25K-50K continuation; elevation potential $100K",
+        "recommended_ask_owner": "Karen Renfroe",
+        "stewardship_before_ask": [
+          "Identify Three Swallows trustees"
+        ]
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "ProPublica 990 EIN 521234546",
+          "IONS FY20, FY23, FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12",
+        "unverified_claims_requiring_user_input": [
+          "Trustee identification"
+        ]
+      },
+      "priority_weight": 0.47,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "3Cs",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "3 C's Foundation Inc.",
+        "display_name": "3 C's Foundation",
+        "type": "Private foundation",
+        "primary_role": "NEW FY25 IONS donor at $25-99K tier",
+        "secondary_links": [
+          "https://projects.propublica.org/nonprofits/organizations/852832422"
+        ]
+      },
+      "existing_relationship": {
+        "status": "Active major - new in FY25",
+        "ions_giving_history": {
+          "FY25": "$25K-99K (NEW)"
+        },
+        "current_owner_at_ions": "Karen Renfroe - understand origin"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 2,
+        "global_mindchange_score": 2,
+        "strong_foundation_score": 2
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "readiness_rationale": "Brand new $25K+ tier donor - stewardship priority",
+        "recommended_ask_owner": "Karen Renfroe"
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY25 Report",
+          "ProPublica 990 EIN 852832422"
+        ],
+        "last_refresh_date": "2026-05-12",
+        "unverified_claims_requiring_user_input": [
+          "Trustees identity",
+          "How relationship originated"
+        ]
+      },
+      "priority_weight": 0.75,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Hittman",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "Hittman Family Foundation",
+        "display_name": "Hittman Family Fdn",
+        "type": "Private family foundation",
+        "primary_role": "Connected to Mark Gober (IONS Director)"
+      },
+      "existing_relationship": {
+        "status": "Active multi-year",
+        "ions_giving_history": {
+          "FY20": "$10K-24K",
+          "FY23": "$10K-24K",
+          "FY24": "$5K-9K",
+          "FY25": "$10K-24K"
+        },
+        "personal_connections_at_ions": [
+          "Mark Gober (Director)"
+        ],
+        "current_owner_at_ions": "Mark Gober via personal relationship"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 2,
+        "global_mindchange_score": 3,
+        "strong_foundation_score": 2
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "recommended_ask_size": "$25K-$50K elevation via Gober",
+        "recommended_ask_owner": "Mark Gober + Karen Renfroe"
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Mark Gober via personal relationship",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Clements",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "The Clements Foundation Inc.",
+        "display_name": "Clements Foundation",
+        "type": "Private foundation",
+        "primary_role": "Marilyn Clements family foundation"
+      },
+      "existing_relationship": {
+        "status": "Active multi-year",
+        "ions_giving_history": {
+          "FY20": "$10K-24K",
+          "FY23": "$10K-24K",
+          "FY24": "$10K-24K",
+          "FY25": "$10K-24K"
+        },
+        "personal_connections_at_ions": [
+          "Marilyn Clements"
+        ],
+        "current_owner_at_ions": "Karen Renfroe"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 2,
+        "global_mindchange_score": 2,
+        "strong_foundation_score": 2
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_size": "Continued; assess elevation possibility"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.47,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Marco_Project",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "The Marco Project Fund",
+        "display_name": "Marco Project (Morelli)",
+        "type": "Donor-advised fund",
+        "primary_role": "Anna and Luigi Morelli family vehicle"
+      },
+      "existing_relationship": {
+        "status": "Active major",
+        "ions_giving_history": {
+          "FY23": "$10K-24K",
+          "FY24": "$10K-24K",
+          "FY25": "$10K-24K"
+        },
+        "notable_ions_interactions": [
+          "Anna & Luigi Morelli also in Legacy Society"
+        ],
+        "current_owner_at_ions": "Karen Renfroe"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 2,
+        "global_mindchange_score": 2,
+        "strong_foundation_score": 2
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "recommended_ask_size": "Continued + elevation given Legacy Society"
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY23-25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "RENSEP",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "Research Network for the Study of Esoteric Practices",
+        "display_name": "RENSEP",
+        "type": "Research network",
+        "primary_role": "Esoteric studies research network — direct IONSy alignment"
+      },
+      "existing_relationship": {
+        "status": "Declining",
+        "ions_giving_history": {
+          "FY23": "$10K-24K",
+          "FY24": "$5K-9K",
+          "FY25": "Not Honor Roll"
+        },
+        "current_owner_at_ions": "Wahbeh + Karen Renfroe"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 3,
+        "ionsx_score": 2,
+        "global_mindchange_score": 2,
+        "strong_foundation_score": 1
+      },
+      "readiness": {
+        "readiness_score": 2,
+        "readiness_rationale": "Declining trajectory - re-engagement needed",
+        "recommended_ask_owner": "Wahbeh"
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY23-25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.28,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Wahbeh",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "CEJohnson",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "CEJohnson Foundation",
+        "display_name": "CEJohnson Fdn",
+        "type": "Private foundation"
+      },
+      "existing_relationship": {
+        "status": "Declining",
+        "ions_giving_history": {
+          "FY23": "$10K-24K",
+          "FY24": "$5K-9K",
+          "FY25": "Not Honor Roll"
+        },
+        "current_owner_at_ions": "Karen Renfroe"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 2,
+        "global_mindchange_score": 2,
+        "strong_foundation_score": 1
+      },
+      "readiness": {
+        "readiness_score": 2,
+        "recommended_ask_size": "Re-engagement priority"
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY23-25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12",
+        "unverified_claims_requiring_user_input": [
+          "Trustee identification"
+        ]
+      },
+      "priority_weight": 0.28,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "HalperinMinkin",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "Carol Ann Halperin Minkin Foundation",
+        "display_name": "Halperin Minkin Fdn",
+        "type": "Private foundation"
+      },
+      "existing_relationship": {
+        "status": "Active multi-year (mid-tier)",
+        "ions_giving_history": {
+          "FY20": "$1K-2.5K",
+          "FY23": "$1K-2.5K",
+          "FY24": "$1K-2.5K",
+          "FY25": "$1K-2.5K"
+        },
+        "current_owner_at_ions": "Karen Renfroe"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "global_mindchange_score": 2
+      },
+      "readiness": {
+        "readiness_score": 2,
+        "recommended_ask_size": "Sustained mid-tier"
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.33,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "CharlesSumnerBird",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "Charles Sumner Bird Jr. Foundation",
+        "display_name": "Bird Jr. Foundation",
+        "type": "Private foundation"
+      },
+      "existing_relationship": {
+        "status": "Declining",
+        "ions_giving_history": {
+          "FY23": "$5K-9K",
+          "FY24": "Not Honor Roll",
+          "FY25": "$2.5K-5K"
+        },
+        "current_owner_at_ions": "Karen Renfroe"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "global_mindchange_score": 2
+      },
+      "readiness": {
+        "readiness_score": 2
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY23-25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.28,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "CaseyFamily",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "Casey Family Fund of the Oregon Community Foundation",
+        "display_name": "Casey Family Fund (OCF)",
+        "type": "Donor-advised fund"
+      },
+      "existing_relationship": {
+        "status": "Active",
+        "ions_giving_history": {
+          "FY20": "$1K-2.5K",
+          "FY23": "$2.5K-5K"
+        },
+        "current_owner_at_ions": "Karen Renfroe"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "global_mindchange_score": 2
+      },
+      "readiness": {
+        "readiness_score": 2
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.33,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "Cultivation touch — deepen relationship before any ask",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "EdnaWardlaw",
+      "node_kind": "foundation_active",
+      "identity": {
+        "full_name": "The Edna Wardlaw Charitable Trust",
+        "display_name": "Edna Wardlaw Trust",
+        "type": "Charitable trust"
+      },
+      "existing_relationship": {
+        "status": "Active multi-year",
+        "ions_giving_history": {
+          "FY23": "$10K-24K",
+          "FY25": "$10K-24K"
+        },
+        "current_owner_at_ions": "Karen Renfroe"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "global_mindchange_score": 2
+      },
+      "readiness": {
+        "readiness_score": 3
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY23-25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.47,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    }
+  ]
+}

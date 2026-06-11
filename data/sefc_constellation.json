@@ -1,0 +1,304 @@
+{
+  "schema_version": "v0.23",
+  "build_date": "2026-05-15",
+  "description": "SEFC (Subtle Energy Funders Collective) deep-dive constellation. Adds the structural funder-cluster layer that v0.17-v0.22 didn't capture: full SEFC member roster with verified 990 capacity figures, Bridge Builders Collaborative ≡ SEFC equivalence, the Hohn philanthropic umbrella (LightEn/CIFF/CH Foundation/TCI), and the Dominik/Yotopoulos/Golden Gate Capital wealth-source pipeline behind Emerald Gate. All claims sourced to ProPublica 990-PFs, UK Charity Commission filings, SEC Form 4 disclosures, foundation websites, or named press materials.",
+
+  "headline_findings": {
+    "1_emerald_gate_operates_sefc": "Subtle Energy Funders Collective is listed on emeraldgatefoundation.org as a 'Field-Building Initiative' the Trust runs. SEFC is not a separate funder collaborative — it is operationally Emerald Gate's. Three co-founders: Jason Yotopoulos (Emerald Gate CEO), Jeffrey C. Walker, David Leibsohn (SEFC Managing Director). Source: emeraldgatefoundation.org/projects/sefc + funderscollective.org/about-us.",
+    "2_ions_is_a_flagship_research_partner_not_a_grantee": "The Emerald Gate Foundation's own website features the IONS Exceptional Healer Study as a 'Published' research project with seven peer-reviewed publications (5 in Elsevier EXPLORE, 1 in Biostatistics & Biometrics, 1 in Anthropology of Consciousness). MD Anderson pancreatic cancer biofield therapy paper sole-funded by EGCT published in Scientific Reports (Nature) April 2026. The $136K Honor Roll grant is the smallest part of the relationship, not the picture of it.",
+    "3_full_sefc_roster_13_partners": "Co-founders: Yotopoulos + Walker + Leibsohn (3). Partners (10): Tom Dingledine, Austin Hearst, Dr. Kylie & Sir Christopher Hohn (one combined partnership), Wayne Jonas MD, Jorge Moll MD PhD, Ivy Ross, Jill Shah, Winslow Strong PhD, Monica Winsor. Staff: Meredith Sprengel (Director of Research & Programs). Source: funderscollective.org/about-us.",
+    "4_bridge_builders_equiv_sefc": "Hearst is BBC founder/principal; Walker is BBC partner. Two SEFC partners co-located at Bridge Builders Collaborative. BBC is the investment-side twin of SEFC — same network of principals, parallel for-profit thesis around mind/wellness technologies (Headspace, Pear, eMindful, Interaxon, Happify).",
+    "5_bedari_egct_is_funder_to_funder": "Bedari Foundation made a $50K grant to Emerald Gate Foundation in 2022. Not just adjacency — Bedari is funding EGCT's operations. Source: Bedari 990-PF 2022.",
+    "6_hohn_umbrella_is_3x_larger": "LightEn FY25 income £33.1M (not £10.5M as v0.21/v0.22 had). Chris Hohn philanthropic system aggregate 2024: £1.44 billion — first Brit ever over £1bn in one year. Four vehicles: CIFF £66.7M income FY24, CH Foundation £119.3M FY25, LightEn £33.1M FY25, TCI Fund Management Ltd (for-profit hedge fund funding the foundations). APEI's Library of Light pitch through LightEn lands inside a much larger philanthropic system than the constellation modeled.",
+    "7_dominik_is_the_wealth_source_yotopoulos_is_operational": "IRS legal entity name is 'EMERALD GATE CHARITABLE TRUST DAVID C DOMINIK TTEE'. Dominik named as Trustee in the entity itself. Wealth source: Golden Gate Capital (Dominik co-founded 2000, $15B AUM peak, $12.2B March 2023). GGC's internal private fund list includes Emerald Gate Credit Fund LLC, Emerald Gate Equities Portfolio LLC, Emerald Gate Treasury Fund LLC — deliberate Golden Gate→Emerald Gate brand pun. Three of four Trust trustees have GGC ties (Dominik founder, Davies EVP, Yotopoulos CEO; only Shahroody is non-GGC). Dominik's documented personal liquidity from SEC Form 4 Herbalife disposals: $638.9M cashed out in 2011 alone; aggregate $640M+ across 2005-2018. Cumulative contributions to Emerald Gate 2015-2024: $187.2M. IRC §4941 self-dealing rules structurally prevent Yotopoulos (CEO + Trustee = disqualified person) from being a material contributor. Dominik provides all or near-all of the capital; Yotopoulos provides operational leadership.",
+    "8_welss_to_yotopoulos_not_welss_to_dominik": "Corrected strategic architecture for corporate-philanthropy vehicles of this structure (PE founder + named-trustee charitable trust + operational CEO): Welss writes Yotopoulos first as peer-CEO at institutional-partnership level. Yotopoulos invites Welss into a Dominik conversation at the closing moment. Dominik is the senior-board-chair closing-moment contact, not the entry-point cold contact. v0.22's Strategic Pathway tab pointed in the right general direction (Karen+Yotopoulos uplift) but at too low an altitude — this is a Welss-to-Yotopoulos conversation, with Karen running working-level cultivation underneath."
+  },
+
+  "sefc_member_capacity_reference": {
+    "description": "Per-entity 990-PF / UK Charity Commission verification for SEFC partners' primary philanthropic vehicles. Used to calibrate IONS ask sizing within capacity-realistic range.",
+    "entities": [
+      {
+        "entity": "Emerald Gate Charitable Trust",
+        "linked_partner": "Yotopoulos (CEO + Trustee) / Dominik (settlor + Trustee)",
+        "ein": "47-6977596",
+        "legal_name": "EMERALD GATE CHARITABLE TRUST DAVID C DOMINIK TTEE",
+        "location": "Jackson WY (Wyoming domicile: no state income tax, dynasty trust laws, asset-protection statutes)",
+        "assets_usd": 178900000,
+        "assets_year": "2024",
+        "annual_giving_usd_2024": 4450000,
+        "annual_giving_2024_grant_count": 8,
+        "trustees_2024": ["David C. Dominik (Chairman/Settlor)", "Jonathan Davies (EVP, ex-PwC partner advising GGC for 10yr)", "Jason Yotopoulos (CEO, $454K total comp)", "Michele Shahroody (new 2023; only non-GGC-affiliated trustee)"],
+        "inflection_2024": "First year since 2017 of $0 new contributions in. Either endowment-build complete (steady-state $4-7M annual giving) or Dominik directing through other vehicles. Both readings matter.",
+        "ions_giving_pattern": "9 consecutive Honor Roll years FY17-FY25. $136K FY23 confirmed. 42% of EGCT $327K average grant, 91% of $150K median.",
+        "source": "ProPublica 990-PF EIN 476977596; Instrumentl May 2026"
+      },
+      {
+        "entity": "Walker Family Foundation",
+        "linked_partner": "Jeffrey C. Walker (SEFC co-founder + BBC partner)",
+        "ein": "06-1543752",
+        "location": "West Palm Beach FL",
+        "assets_usd": 6070000,
+        "assets_year": "2025",
+        "annual_giving_usd": 2200000,
+        "annual_giving_year": "2025",
+        "trustees": ["Jeffrey C. Walker", "Suzanne Walker"],
+        "interpretive_note": "Small relative to Donner ($201M) or Shah Charitable ($85M). Walker's value to SEFC is his network and his co-founder role at SEFC + partner role at BBC, not his foundation's check capacity.",
+        "source": "Instrumentl, 990-PF EIN 061543752"
+      },
+      {
+        "entity": "LightEn Education Network",
+        "linked_partner": "Kylie & Christopher Hohn",
+        "uk_charity_number": "1198876",
+        "registered_date": "9 May 2022",
+        "fy25_income_gbp": 33100000,
+        "fy25_expenditure_gbp": 14950000,
+        "tci_contribution_fy25_gbp": 17050000,
+        "ceo": "Dr. Kylie Hohn (formerly Kylie Richardson, Harvard PhD, Trinity Hall Cambridge tenured faculty 15 years)",
+        "founder": "Sir Christopher Hohn (TCI Fund Management; HBS MBA high distinction)",
+        "centers": "LightEn Center for Consciousness & Action opening NC 2026",
+        "umbrella_context": "One of four Hohn philanthropic vehicles. Aggregate 2024 giving across umbrella: £1.44 billion — first Brit ever over £1bn in a single year.",
+        "source": "UK Charity Commission register charity 1198876; press 2024-2025"
+      },
+      {
+        "entity": "CIFF (Children's Investment Fund Foundation)",
+        "linked_partner": "Christopher Hohn (Hohn umbrella)",
+        "fy24_income_gbp": 66700000,
+        "umbrella_note": "Stopped giving to US-based groups after 2025 watchdog report — LightEn is the channel that survives for US institutional engagement.",
+        "source": "UK Charity Commission filing"
+      },
+      {
+        "entity": "CH Foundation",
+        "linked_partner": "Christopher Hohn (Hohn umbrella)",
+        "fye_march_2025_income_gbp": 119300000,
+        "umbrella_note": "Largest of the four Hohn vehicles by current income.",
+        "source": "UK Charity Commission filing"
+      },
+      {
+        "entity": "Shah Charitable Foundation",
+        "linked_partner": "Jill Shah",
+        "ein": "81-5082563",
+        "legal_name_correction": "Files as 'Shah Charitable Foundation' (not 'Shah Family Foundation' — that's a different Florida/Atlanta entity). v0.22 collapsed these incorrectly.",
+        "address": "251 Newbury St, Boston MA, c/o Paul-McCoy Family Office",
+        "president": "Jill Shah",
+        "board_director": "Niraj Shah (co-founder/CEO Wayfair)",
+        "executive_director": "Ross Wilson (former BPS Deputy Superintendent)",
+        "asset_history": {"2017": 24000000, "2021": 92800000, "2022": 85000000},
+        "headline_grant_feb_2025": "$10M to establish Center for Comprehensive Healing at Brigham & Women's + Mass General Department of Psychiatry — direct integrative-medicine institutional play at scale.",
+        "jill_shah_background": "Founded Jill's List (alternative-medicine practitioner directory) 2008, sold to MindBody 2013. 15+ years in integrative-medicine ecosystem. Now runs MindBody Boston. Trustee Beth Israel Deaconess, MFA Boston, Providence College.",
+        "interpretive_note": "The most direct SEFC-orbit vehicle for IONS to engage right now. Welss-to-Jill-Shah brief proposal within 60 days framed as research collaboration with the new Center, not a grant ask. Cultivation register: ally with field expertise, not check-writer-spouse to be courted.",
+        "source": "ProPublica 990-PF EIN 815082563; Inside Philanthropy 2024; Center for Comprehensive Healing announcement Feb 2025"
+      },
+      {
+        "entity": "William H. Donner Foundation",
+        "linked_partner": "Monica Winsor",
+        "ein": "23-1611346",
+        "location": "Tarrytown NY",
+        "assets_usd": 200700000,
+        "annual_distributions_usd": 12000000,
+        "annual_grant_count": 288,
+        "median_grant_usd": 20000,
+        "grant_range_usd": "$2,500 - $354,000",
+        "winsor_role": "Director and Governor (one of 30+ family trustees: Donner/Winsor/Spencer/Roosevelt descendants)",
+        "executive_director": "Helen McLean",
+        "application_policy": "Preselected only — no unsolicited applications",
+        "october_2024_trustees_added": ["Eliza Winsor (next-generation; Monica Winsor's family bridge)", "Athena Washburn", "Donner Hanson"],
+        "source": "ProPublica 990-PF EIN 231611346"
+      },
+      {
+        "entity": "Donner Canadian Foundation",
+        "linked_partner": "Monica Winsor (cross-board)",
+        "cra_registration": "12982-6210 RR0001",
+        "location": "Toronto ON",
+        "founded": "1950 by William H. Donner",
+        "aggregate_giving_historical_usd": 100000000,
+        "focus_areas": ["public policy", "conservation", "social services", "international development"],
+        "board_composition_note": "6 of 9 board members are Donner descendants. Politics tilts right-of-center (funded Fraser Institute, Frontier Centre climate-skeptic programs).",
+        "winsor_dual_role": "Monica Winsor sits on both US Donner ($201M) and Canadian Donner boards — she is the institutional bridge across the entire Donner family philanthropic system AND into SEFC + Synergos + Garrison.",
+        "source": "CRA registry"
+      },
+      {
+        "entity": "Bedari Foundation",
+        "linked_partner": "Matthew & Jennifer Harris (founders) — note: SEFC does NOT list Bedari, but Bedari→EGCT funder-to-funder grant is documented",
+        "ein": "45-6661063",
+        "location": "New York NY",
+        "assets_usd": 35000000,
+        "annual_giving_usd": 1500000,
+        "annual_grant_count_range": "6-8",
+        "grant_range_usd": "$10K - $1.54M",
+        "founded": "2011",
+        "founder_background": "Matthew C. Harris is founding partner Global Infrastructure Partners; UCLA '84",
+        "website": "No public website; 'exceptionally low profile'; few major projects at a time",
+        "notable_grants_documented": ["$20M to UCLA Bedari Kindness Institute (2019; new director Myers as of 2024, replacing founding director Daniel Fessler — v0.20 staleness)", "Neuroarts Resource Center at JHU International Arts + Mind Lab", "Emerald Gate Foundation $50K (2022) — the funder-bridge edge", "American Foundation for Addiction Research", "Equal Justice Initiative"],
+        "interpretive_note": "Strongest untapped direct IONS prospect. Adjacency to SEFC orbit through EGCT $50K grant. Path: Welss/Karen via warm introduction through Yotopoulos.",
+        "source": "ProPublica 990-PF EIN 456661063; Inside Philanthropy 2023"
+      },
+      {
+        "entity": "Healing Works Foundation",
+        "linked_partner": "Wayne Jonas MD",
+        "ein_status": "Not surfacing in standard 990 databases; likely fiscally sponsored under Samueli Foundation umbrella, or small operating org under $5M revenue",
+        "location": "Alexandria VA",
+        "staff": ["Doug Cavarocchi (Executive Director)", "Jennifer Dorr (Director of Programs)", "Lexie Robinson (Director of Operations)"],
+        "wayne_jonas_credentials": "Former Samueli Institute CEO 2001-2016. Former NIH Director Office of Alternative Medicine 1995-1999. Retired Lt Col Army Medical Corps.",
+        "noetic_medicine_invitation": "Jonas proposed 'noetic medicine' as the renaming of the field at the Menla Biofield Research Conference IONS hosted. That's an open invitation for IONS to claim the terminology — substantial unclaimed asset.",
+        "personal_context_2025": "Jonas's wife died recently (per his Nov 2025 'Caregiving and Healing' essay). Approach cadence and tone need adjustment — avoid first-touch sympathy framing, go straight to substantive scientific collaboration with appropriate gentleness on timing.",
+        "interpretive_note": "Jonas's institutional value to SEFC runs through his Samueli network and his personal authority + NIH credibility, not HWF treasury.",
+        "source": "funderscollective.org/about-us — Wayne Jonas page; Healing Works Foundation site"
+      },
+      {
+        "entity": "D'Or Institute / Paradox Science Institute",
+        "linked_partner": "Jorge Moll MD PhD",
+        "us_990_status": "Non-US (Brazil); not a US 990 filer",
+        "d_or_description": "One of the largest private neuroscience research institutions in Latin America. Founded by Moll. Located Rio de Janeiro.",
+        "paradox_description": "Newer Moll vehicle for 'rigorous science to frontier areas of human consciousness'. Mission directly overlaps IONS.",
+        "moll_credentials": "Brazilian neurologist/neuroscientist, NIH postdoc, Stanford visiting scientist, founder/Chairman D'Or Institute (IDOR)",
+        "interpretive_note": "Bridge to Latin America consciousness-research market and to Stanford neuroscience. Pursue via co-publication / scientific advisory rather than direct grant ask.",
+        "source": "funderscollective.org/about-us — Jorge Moll page"
+      },
+      {
+        "entity": "Consciousness Foundation (CoFo)",
+        "linked_partner": "Winslow Strong PhD",
+        "location": "Puerto Rico (PR registration; different tax structure; not in US 990 search)",
+        "strong_credentials": "PhD Statistics UCSB 2011, Princeton physics undergrad, Palo Alto Neuroscience co-founder/CTO, Far Out Initiative, Qualia Research Institute board member",
+        "stated_mission": "Addressing underfunding of consciousness research, democratizing access to consciousness",
+        "interpretive_note": "Strong is a researcher-philanthropist, not a major dollar source. SEFC value is intellectual — direct mission overlap with IONS. Engage on scientific terms (Wahbeh/Radin collaboration framing), not grant terms.",
+        "source": "funderscollective.org/about-us — Winslow Strong page"
+      },
+      {
+        "entity": "Hearst Family / Bridge Builders Collaborative",
+        "linked_partner": "Austin Hearst",
+        "hearst_principal_role": "Hearst Corporation Board member, ESPN/A&E/Lifetime/HISTORY oversight",
+        "bridge_builders_role": "Principal and founder of Bridge Builders Collaborative",
+        "documented_bbc_investments": ["Headspace", "eMindful", "Happify", "Pear Therapeutics", "Interaxon"],
+        "other_boards": ["Pioneer Works (Chairman)", "Save the Children Action Network (Board)", "The Blue School (Advisory)"],
+        "spouse": "Gabriela Hearst (fashion designer)",
+        "wealth_orbit": "Hearst family $28B+",
+        "interpretive_note": "Single most underweighted prospect in the entire IONS map. Hearst combines unprecedented media reach (Hearst Corp), tech-wellness investment thesis (BBC), and SEFC consciousness-research orientation. No documented IONS giving. Path: through SEFC institutional invitation, NOT cold direct outreach.",
+        "source": "funderscollective.org/about-us — Austin Hearst page; bridgebuilderscollab.com"
+      }
+    ],
+    "estimated_sefc_orbit_annual_deployment": {
+      "conservative_excluding_hohn_umbrella": "$50M-$80M annual deployment across SEFC partner foundations",
+      "inclusive_of_hohn_umbrella": "$70M-$120M annual (LightEn + CH + CIFF + Shah Charitable + Donner US + Donner Canada + Walker + EGCT + Bedari adjacent)",
+      "verification_status": "Built from 990-PF and UK Charity Commission verified figures above. v0.22 'aggregate $890K-$2.86M Year 1 uplift potential' targets the top of this pool. Realistic share for a single year-one engagement: 1-2% capture.",
+      "ions_current_capture_pct_of_orbit": "~0.2-0.3% (single $136K EGCT line item against $50M-$120M pool)"
+    }
+  },
+
+  "dominik_yotopoulos_goldengate_wealth_pipeline": {
+    "description": "Behind Emerald Gate Charitable Trust is the wealth-source-and-operational architecture that determines who Welss should approach, how, and why. Mapped per v0.23.3 to correct v0.22's underspecified 'Welss + Brophy with Dominik' approach.",
+    "david_c_dominik": {
+      "role_at_egct": "Settlor and named Trustee — entity legal name is 'EMERALD GATE CHARITABLE TRUST DAVID C DOMINIK TTEE'",
+      "wealth_source": "Golden Gate Capital (founded by Dominik 2000 after 10 years as Bain Capital Managing Director). $15B AUM peak. $12.2B March 2023. Dominik is co-founder, President, CIO, Managing Director.",
+      "documented_personal_liquidity": "SEC Form 4 CIK 0001211590: $638.9M cashed out from Herbalife in 2011 alone (34.3M shares). Aggregate $640M+ across 2005-2018. Estimated net worth excluding GGC carry: $660M-$1.43B.",
+      "cumulative_contributions_to_egct_2015_2024": 187200000,
+      "year_by_year_contributions": {"2015-2016": 18000000, "2017": 20000000, "2018": 25000000, "2019": 25000000, "2020": 30000000, "2021": 31000000, "2022": 15000000, "2023": 15000000, "2024": 0},
+      "wyoming_domicile_interpretation": "Jackson WY chosen for tax/estate planning (no state income tax, no inheritance tax, dynasty trust laws, asset-protection statutes). Multi-decade horizon, multi-generational intent. Strategic ask should be framed as multi-decade institutional partnership, not one-time grant.",
+      "ions_board_history": "Served on IONS board through FY20; off board by FY23. May have stewarded his own giving down during board tenure to avoid governance optics; that constraint now removed.",
+      "founders_circle_status": "Edgar Mitchell Founders Circle ($1M+ lifetime)",
+      "approach_priority": 0.95,
+      "approach_note": "Senior-board-chair closing-moment contact. Welss should be invited into a Dominik conversation by Yotopoulos AFTER an institutional-partnership conversation has matured. NOT the cold entry-point."
+    },
+    "jason_yotopoulos": {
+      "role_at_egct": "CEO + Trustee ($454K total comp 2024). Operational decision-maker.",
+      "wealth_source": "Mach49 sale to Next 15, August 2020. $18M base, $300M earnout cap announced Feb 2022 after a $400M+ five-year contract. Current Next 15 carrying value $91.2M.",
+      "mach49_lawsuit_vindication": "2022 economic-torts lawsuit against Linda Yates, Russ Lampert et al (Santa Clara Case 22CV399097, settled with prejudice under seal). Independently corroborated June 25 2025 when Next 15 announced same individuals terminated for 'potential serious misconduct' and matter referred to law enforcement. The Mach49 earnout payment was halted.",
+      "irc_4941_structural_constraint": "As CEO + Trustee, Yotopoulos is a disqualified person under IRC §4941. Material capital contributions from him to EGCT would trigger self-dealing excise taxes. Structurally rules him out as a material capital contributor to the Trust — refines the v0.22 hypothesis that both Dominik and Yotopoulos fund Emerald Gate hypothesis: Dominik provides all or near-all the capital; Yotopoulos provides leadership.",
+      "synergos_2020_convening": "Yotopoulos co-presented with Walker, Lorenzo Cohen (MD Anderson), Elliott Donnelley, Peggy Dulany on Energy Healing field-building at Synergos virtual convening 2020. Already inside Synergos GPC SCA Group ecosystem — Welss has dual paths (Winsor formal + Yotopoulos direct).",
+      "no_personal_foundation_documented": "No standalone Yotopoulos personal foundation surfaces in public 990 search. Personal philanthropy channel runs through EGCT operational role and SEFC co-founder role.",
+      "approach_priority": 0.98,
+      "approach_note": "PEER-CEO. Welss's first move is a peer-CEO institutional-partnership conversation with Yotopoulos, not Dominik. Karen Renfroe runs the working-level cultivation underneath. The IONS Exceptional Healer Study + MD Anderson Scientific Reports paper is the credentialing asset the conversation rests on."
+    },
+    "golden_gate_capital_emerald_gate_naming_overlap": {
+      "internal_fund_evidence": ["Emerald Gate Credit Fund LLC", "Emerald Gate Equities Portfolio LLC", "Emerald Gate Treasury Fund LLC"],
+      "interpretation": "Three GGC-managed private fund LLCs use the 'Emerald Gate' name. Deliberate Golden Gate → Emerald Gate brand pun. Strong signal that the Charitable Trust's $178.9M endowment is invested in or alongside these GG-managed vehicles. A Part II 'Investments-Other' Schedule pull on the most recent 990-PF would directly confirm.",
+      "trustee_ggc_overlap": "Three of four EGCT trustees are GGC-affiliated: Dominik (co-founder), Davies (EVP, ex-PwC partner who advised GGC for a decade), Yotopoulos (CEO). Only Shahroody (added 2023) lacks documented GGC affiliation."
+    },
+    "schedule_b_regulatory_clarification": {
+      "v23_2_over_reading_corrected": "Earlier v0.23.2 thread inferred that Schedule B contributor names for private foundations are public per Sec. 6104(b). Per IRS 2025 Schedule B instructions, contributor names on Schedule B for 501(c)(3) private foundations ARE REDACTED by the IRS before public release. The named-contributor data is not directly retrievable from public records.",
+      "operative_confidence_basis": "Structural inference: Dominik as named trustee in entity legal name + 3-of-4 GG-affiliated trustees + Emerald Gate naming convention across GGC fund family + documented $640M+ Herbalife liquidity. This stack of evidence is sufficient for strategic confidence; the named Schedule B data would only refine it."
+    }
+  },
+
+  "bridge_builders_sefc_equivalence": {
+    "claim": "Bridge Builders Collaborative and Subtle Energy Funders Collective are effectively the same room — overlapping principals, parallel theses (BBC for-profit investment, SEFC philanthropic), one bridge constellation cluster not two.",
+    "evidence": {
+      "shared_principals": [{"name": "Austin Hearst", "bbc_role": "Founder/Principal", "sefc_role": "Partner"}, {"name": "Jeffrey C. Walker", "bbc_role": "Partner ('Bridge Builders investment fund for Mindful Wellness')", "sefc_role": "Co-founder"}],
+      "interpretive_note": "v0.20 and v0.22 treated BBC as a separate cluster ('funder collective bridging IONS to major transformational giving networks'). The correct read: BBC and SEFC are co-located. Approaching one means approaching the other. The Charlie Hartwell + Hearst + Walker triangle in BBC IS the same partnership architecture running SEFC."
+    }
+  },
+
+  "strategic_recommendations_v23": [
+    {
+      "rank": 1,
+      "action": "Welss writes Yotopoulos as peer-CEO requesting an institutional-partnership conversation",
+      "framing": "Continuing the Exceptional Healer Study collaboration into a co-branded next-stage research program. NOT a grant renewal ask.",
+      "supporting_assets": ["7 peer-reviewed publications in the Exceptional Healer Study series", "MD Anderson pancreatic cancer biofield therapy paper in Scientific Reports April 2026 (Emerald Gate sole-funded)", "IONS Discovery Lab as the consciousness-research anchor institution SEFC needs"],
+      "timing": "Q3 2026",
+      "expected_outcome": "Multi-year program-related commitment $1.5M-$3M / 3 years; positions IONS for closing-moment Dominik conversation"
+    },
+    {
+      "rank": 2,
+      "action": "Welss-to-Jill-Shah brief proposal within 60 days framed as research collaboration with the new Center for Comprehensive Healing at BWH+MGH",
+      "framing": "Not a grant ask. Cultivation register: ally with field expertise (15+ years integrative-medicine ecosystem), not check-writer-spouse.",
+      "supporting_assets": ["IONS Discovery Lab's biofield research methodology", "Wahbeh research portfolio", "Joint authorship potential on integrative-medicine outcomes papers"],
+      "timing": "Within 60 days (July 2026)",
+      "expected_outcome": "Research-collaboration MOU; opens the SEFC-orbit pathway through the most institutionally adjacent vehicle"
+    },
+    {
+      "rank": 3,
+      "action": "APEI's Library of Light pitch through LightEn — scale up the ask",
+      "framing": "v0.22 sized this at '$150K-$500K initial'. v0.23 correction: Hohn umbrella is 3× larger than understood. LightEn alone £33.1M FY25 (not £10.5M). Initial pitch range should be £500K-£1M with multi-year potential.",
+      "supporting_assets": ["Library of Light platform (APEI's React SPA)", "Forward from Love wellness-retreat infrastructure Mallorca", "Kylie Hohn's Cambridge/Harvard academic credibility as receiver"],
+      "timing": "APEI's active channel; landing strategy Q3 2026",
+      "expected_outcome": "First-stage LightEn funding for Library of Light; opens IONS-side institutional pathway to Hohn umbrella"
+    },
+    {
+      "rank": 4,
+      "action": "Synergos GPC Spiritual Civilization Affinity Group — dual-path activation",
+      "framing": "Monica Winsor is VP Synergos + Donner Foundation trustee + SEFC partner + Garrison advisory. Yotopoulos is already inside Synergos GPC SCA ecosystem (co-presented 2020 with Walker, Cohen, Donnelley, Dulany). Two warm paths to the same room.",
+      "supporting_assets": ["APEI + Karen's existing Synergos GPC pursuit (v0.22 queue)", "IONS Discovery Lab research positioning"],
+      "timing": "2026-2027",
+      "expected_outcome": "Synergos GPC presentation slot; opens broader transformational-giving network access"
+    },
+    {
+      "rank": 5,
+      "action": "Bedari Foundation cultivation — through Yotopoulos warm introduction",
+      "framing": "Bedari→EGCT $50K funder-to-funder grant documents the relationship. Bedari has no public website, gives 6-8 grants/year, max ~$1.54M. Path is warm introduction from Yotopoulos or Dingledine, not cold outreach. Note: UCLA Bedari Kindness Institute director changed in 2024 (Fessler → Myers); v0.20's Fessler framing is stale.",
+      "supporting_assets": ["EGCT-Bedari funder-bridge edge", "Ben Bedi on IONS Science Committee (existing institutional connection — verify still active)"],
+      "timing": "2027 (after EGCT and Shah landings)",
+      "expected_outcome": "$250K-$1M Bedari grant cycle"
+    }
+  ],
+
+  "outstanding_research_for_next_pass": [
+    "Michele Shahroody profile — new 2023 EGCT trustee, only non-GGC-affiliated trustee",
+    "Stephen Oetgen departure context — exited EGCT board pre-2023",
+    "Dominik 2024 zero-contribution: confirm whether transitioning through other vehicles or endowment-complete",
+    "EGCT 2024 grantee list — confirm whether IONS received a 2024 grant (only 8 grants total, IONS not yet confirmed in)",
+    "Paradox Science Institute mission/vehicle structure — Moll's newer entity",
+    "Bridge Builders deal flow beyond visible portfolio — investment pipeline 2024-2026",
+    "Austin TX mystery EGCT 2023 recipient — unidentified in v0.22",
+    "Seven new Donner trustees added 10/19/2024 — especially Eliza Winsor as Monica Winsor's family generational bridge",
+    "Jesse T. Rogers — GGC co-founder not on EGCT board; parallel philanthropy vehicle worth tracing",
+    "Schedule B Part II 'Investments-Other' on EGCT 990-PF — would confirm whether endowment is invested in GGC-managed Emerald Gate Credit/Equities/Treasury LLCs"
+  ],
+
+  "provenance": {
+    "primary_sources": [
+      "ProPublica Nonprofit Explorer 990-PF filings: Emerald Gate (EIN 476977596), Walker Family Foundation (EIN 061543752), Shah Charitable Foundation (EIN 815082563), Donner Foundation (EIN 231611346), Bedari Foundation (EIN 456661063)",
+      "UK Charity Commission register: LightEn Education Network (charity 1198876), CIFF, CH Foundation",
+      "SEC EDGAR Form 4 filings CIK 0001211590 (David Dominik) — Herbalife disposals 2005-2018",
+      "emeraldgatefoundation.org — Exceptional Healer Study page, Team page, Projects/SEFC page",
+      "funderscollective.org/about-us — full SEFC partner roster with bios",
+      "Subtle Energy and Biofield Healing: Evidence, Practice and Future Directions (CHI/Emerald Gate/Walker/Dingledine 2020 field scan)",
+      "Sherry Consulting 'A Brief Overview of Funding in the Field of Consciousness' field scan June 2020",
+      "IRS 2025 Schedule B instructions for 501(c)(3) private foundations",
+      "Center for Comprehensive Healing at BWH+MGH announcement February 2025",
+      "MD Anderson + Emerald Gate biofield therapy paper, Scientific Reports (Nature) April 2026",
+      "Cause IQ, Instrumentl, grantmakers.io for verified 990 figures (May 2026 data)"
+    ],
+    "thread_provenance": "v0.23 deep-dive conducted across multiple sessions May 2026, consolidating v0.23 → v0.23.3 in original thread. v0.23 in this constellation tool integrates the structural findings into the visualization layer + adds dedicated SEFC orbit tab and companion memo.",
+    "confidence_overall": "Verified (capacity figures, SEFC roster, regulatory structure); High (strategic inferences, equivalence claims); Medium (Schedule B-dependent contributor specifics — gated)",
+    "last_refresh_date": "2026-05-15"
+  }
+}

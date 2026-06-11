@@ -1,0 +1,742 @@
+{
+  "cohort": "B_active_individual",
+  "description": "Active individual major donors to deepen — 14 people currently giving",
+  "nodes": [
+    {
+      "id": "OBryant",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Linda G. O'Bryant",
+        "display_name": "Linda O'Bryant",
+        "type": "Individual",
+        "primary_role": "IONS Director; Founders Circle ($1M+ cumulative); endowed $100K annual Noetic Sciences Research Prize"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "estate_phase": "Active legacy planning"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 3,
+        "ionsx_score": 3,
+        "global_mindchange_score": 3,
+        "strong_foundation_score": 3,
+        "best_fit_ions_program": "Cross-pillar — endowed Research Prize is signature philanthropic act"
+      },
+      "existing_relationship": {
+        "status": "Active major (Founders Circle)",
+        "first_ions_gift_year": "Pre-1990 (member since 1980s)",
+        "ions_giving_history": {
+          "FY20": "$250K-499K",
+          "FY23": "Founders Circle / lifetime $1M+",
+          "FY24": "$500K-999K",
+          "FY25": "$500K-999K"
+        },
+        "cumulative_giving_tier": "$1M+ Founders Circle",
+        "notable_ions_interactions": [
+          "Member since 1980s after psychic experiences",
+          "Endowed Linda G. O'Bryant Noetic Sciences Research Prize ($100K annual)",
+          "IONS Director and Fund Development Committee member",
+          "FY20 Donor of Distinction"
+        ],
+        "current_owner_at_ions": "Welss + Karen Renfroe; principal-gift attention"
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "readiness_rationale": "Already at maximum integration. Question is stewardship + legacy planning depth, not new ask.",
+        "recommended_ask_type": "Legacy planning conversation",
+        "recommended_ask_owner": "Welss directly"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20, FY23-24, FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.75,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "LeHew",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Calvin and Marilyn LeHew",
+        "display_name": "Calvin & Marilyn LeHew",
+        "type": "Individual (couple)",
+        "primary_role": "IONS Director; Founders Circle ($1M+ cumulative as of FY20)",
+        "location": "Tennessee"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "primary_wealth_source": "Tennessee real estate / business career"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 3,
+        "ionsx_score": 2,
+        "global_mindchange_score": 3,
+        "strong_foundation_score": 3
+      },
+      "existing_relationship": {
+        "status": "Active major (Founders Circle) - FY25 decline concerning",
+        "ions_giving_history": {
+          "FY20": "$1M+ Founders Circle",
+          "FY23": "$100K-249K",
+          "FY24": "Honor Roll",
+          "FY25": "$5K-9K"
+        },
+        "notable_ions_interactions": [
+          "Reached Founders Circle ($1M+) in FY20",
+          "Calvin: 'mind-matter relationship has shaped my life in extraordinary ways'",
+          "FY20 Donor of Distinction spotlight",
+          "FY25 giving notably lower - investigation needed"
+        ],
+        "current_owner_at_ions": "Welss; needs principal-gift attention"
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "readiness_rationale": "Founders Circle level but FY25 declined to $5-9K from $100K+. Investigation needed.",
+        "recommended_ask_owner": "Welss directly"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20, FY23-24, FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Zimmer",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "George Zimmer",
+        "display_name": "George Zimmer",
+        "type": "Individual",
+        "primary_role": "IONS Director; Men's Wearhouse founder",
+        "primary_wealth_source": "Men's Wearhouse (founder, removed 2013)"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High"
+      },
+      "existing_relationship": {
+        "status": "Active major - elevated then declined",
+        "ions_giving_history": {
+          "FY23": "$25K-99K",
+          "FY24": "$100K-249K",
+          "FY25": "$25K-99K"
+        },
+        "current_owner_at_ions": "Welss + Karen Renfroe"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "global_mindchange_score": 3,
+        "strong_foundation_score": 2
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "recommended_ask_size": "$250K-500K return to FY24 tier or above"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY23-25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Huntington",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Elizabeth (Liz) Huntington",
+        "display_name": "Liz Huntington",
+        "type": "Individual",
+        "primary_role": "IONS Director + Development Committee Chair; runs John Brockway Huntington Foundation"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "High"
+      },
+      "existing_relationship": {
+        "status": "Active major (board + foundation)",
+        "current_owner_at_ions": "Self (Dev Committee Chair)"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 2,
+        "global_mindchange_score": 3,
+        "strong_foundation_score": 2
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "readiness_rationale": "Maximum integration as Dev Committee Chair; pathway is personal legacy + her role as network catalyst"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY23-25 Reports + Spotlight"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.75,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "Cultivation touch — deepen relationship before any ask",
+        "next_move_owner": "Self (Dev Committee Chair)",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Faggin",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Federico Faggin",
+        "display_name": "Federico Faggin",
+        "type": "Individual (paired with Faggin Foundation)",
+        "primary_role": "Inventor of Intel 4004 microprocessor; consciousness theorist; long-time IONS supporter",
+        "age_or_founded": "Born December 1, 1941 (age 84)",
+        "location": "Los Altos Hills, CA",
+        "nationality": "Italian-American",
+        "primary_website": "https://www.fagginfoundation.org",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Federico_Faggin",
+        "linkedin_url": "https://www.linkedin.com/in/federicofaggin"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "assets_usd": 13111397,
+        "typical_grant_size": "$3,500 - $367,500 (avg ~$60K)",
+        "largest_documented_gift": "$1M (UC Santa Cruz Faggin Family Presidential Chair, 2015)",
+        "primary_wealth_source": "Intel/Zilog/Cygnet/Synaptics (founder, multiple exits)",
+        "estate_phase": "Active legacy planning at age 84",
+        "application_policy": "Written proposals; preselected"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 3,
+        "ionsy_rationale": "D'Ariano-Faggin quantum-information theory directly aligned with IONSy theoretical foundation",
+        "ionsx_score": 1,
+        "strong_foundation_score": 1,
+        "global_mindchange_score": 1,
+        "stated_funding_priorities": [
+          "Scientific study of consciousness at US universities and research institutes"
+        ],
+        "best_fit_ions_program": "IONSy theoretical work + parapsychology data testing his framework"
+      },
+      "existing_relationship": {
+        "status": "Active major (personal); foundation NOT yet a grantee",
+        "first_ions_gift_year": "Pre-FY20 (long-time supporter)",
+        "ions_giving_history": {
+          "FY23": "Honor Roll",
+          "FY24": "Honor Roll",
+          "FY25": "Honor Roll"
+        },
+        "notable_ions_interactions": [
+          "IONS hosted Faggin's book launch event April 2021",
+          "Helané Wahbeh interviewed him on stage",
+          "Featured at IONS BEYOND 2024",
+          "Personal donor; Foundation NOT yet documented IONS grantee"
+        ],
+        "personal_connections_at_ions": [
+          "Helané Wahbeh (scientific peer)",
+          "Welss"
+        ],
+        "current_owner_at_ions": "Wahbeh (scientific) + Welss",
+        "in_network_status": "Active or historical IONS donor — see giving history"
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "Federico and Elvia Faggin Foundation",
+          "Synaptics",
+          "Zilog",
+          "Cygnet Technologies"
+        ],
+        "co_funded_with": [
+          "UC Santa Cruz (endowed chair)"
+        ],
+        "close_collaborators": [
+          "Giacomo Mauro D'Ariano (Pavia)",
+          "Bernardo Kastrup (Essentia Foundation)",
+          "Donald Hoffman (UC Irvine)",
+          "Stuart Hameroff (TSC)"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "readiness_rationale": "Warmest relationship + foundation never asked + age makes urgency real",
+        "recommended_ask_size": "$300K-$1M over 3 years",
+        "recommended_ask_timing": "Q1-Q2 2026",
+        "recommended_ask_type": "Foundation grant + personal legacy conversation",
+        "recommended_ask_owner": "Wahbeh (scientific lead) + Welss (relational close)",
+        "risks_and_nuances": "Age 84 — urgency real but pressure inappropriate; relational investment must precede the ask"
+      },
+      "action_layer": {
+        "next_step_summary": "Wahbeh schedules scientific catch-up call (Q1 2026)",
+        "next_step_owner": "Helané Wahbeh",
+        "draft_email_subject": "Following our IONS conversation — IONS and the quantum-information frontier",
+        "draft_email_body": "Dear Federico,\n\nIt has been a privilege to be in scientific conversation with you these past years — the dialogues following your book launch at IONS in 2021 and our exchanges since have shaped my own thinking about how we frame the empirical work here.\n\nAs IONS enters a new strategic phase with our partnership in CEQUAL (Center for Exploring Quantum Aspects of Life), the bridge between your and Giacomo's theoretical framework and our empirical data has become much more direct. I would like to share with you a proposal we are drafting — a research project testing quantum-information predictions about consciousness using IONS' parapsychology data archive — and to hear your reactions before we formalize anything.\n\nMight we schedule a call in February to discuss?\n\nWith deep respect,\n\nHelané"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY23-24 + FY25 Annual Reports Honor Roll",
+          "ProPublica 990 EIN 451027778",
+          "Wikipedia: Federico Faggin",
+          "fagginfoundation.org",
+          "Beshara Magazine interview (2022)",
+          "noetic.org book launch event 2021"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "Federico Faggin (inventor of the microprocessor, Nobel-tier figure) is one of IONS's most prestigious named-relationship individuals. He has a personal practice and explicit consciousness-frame writing. Existing relationship is captured in earlier sessions and likely current. The value of this relationship is convening and credibility leverage, not financial scale — Faggin's name on a research advisory line opens doors elsewhere.",
+      "priority_weight": 0.7,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Vishen",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Vishen Lakhiani",
+        "display_name": "Vishen Lakhiani",
+        "type": "Individual",
+        "primary_role": "Founder and CEO Mindvalley; NEW FY25 IONS donor",
+        "age_or_founded": "Born January 14, 1976 (age 50)",
+        "location": "Kuala Lumpur (Mindvalley HQ); Tallinn Estonia residence",
+        "nationality": "Malaysian-Indian",
+        "primary_website": "https://www.vishen.com",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Vishen_Lakhiani",
+        "linkedin_url": "https://www.linkedin.com/in/vishen/"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "High",
+        "primary_wealth_source": "Mindvalley (~$150M revenue, 300 employees, 2M subscribers, ~$40M personal net worth)"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 1,
+        "ionsx_score": 1,
+        "global_mindchange_score": 3,
+        "global_mindchange_rationale": "Mindvalley platform reaches 2M+ in IONS' target demographic — direct content amplification value",
+        "strong_foundation_score": 2,
+        "stated_funding_priorities": [
+          "Personal transformation education",
+          "Conscious entrepreneurship",
+          "Education access in underserved nations",
+          "Mindvalley Foundation - Malaysia entrepreneurship"
+        ],
+        "best_fit_ions_program": "Global Mindchange via Mindvalley content partnership"
+      },
+      "existing_relationship": {
+        "status": "Active major - new in FY25",
+        "ions_giving_history": {
+          "FY25": "$25K-99K (NEW DONOR)"
+        },
+        "current_owner_at_ions": "Karen Renfroe - identify entry vector",
+        "in_network_status": "Active or historical IONS donor — see giving history"
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "Mindvalley",
+          "Mindvalley Foundation",
+          "Mindvalley Academy",
+          "Mindvalley University",
+          "Future Human festival"
+        ],
+        "boards_served": [
+          "X Prize Foundation Innovation Board"
+        ],
+        "close_collaborators": [
+          "Neale Donald Walsch",
+          "Barbara Marx Hubbard (deceased)",
+          "Ken Wilber",
+          "Michael Beckwith",
+          "Katherine Woodward Thomas"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "readiness_rationale": "Brand new $25K+ donor in FY25 - immediate stewardship priority",
+        "recommended_ask_size": "$100K-$250K next cycle + content partnership terms",
+        "recommended_ask_timing": "Q3 2026",
+        "recommended_ask_type": "Personal gift + Mindvalley content partnership (programmatic)",
+        "recommended_ask_owner": "Welss (peer-to-peer founder relationship)",
+        "stewardship_before_ask": [
+          "Understand how relationship originated in FY25",
+          "Invite to Circle Weekend 2026",
+          "Explore Mindvalley featuring IONS scientists as guest content creators (Wahbeh, Radin)",
+          "Reciprocal: IONS featuring Vishen on ConnectIONS Live"
+        ]
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY25 Annual Report Honor Roll",
+          "Wikipedia: Vishen Lakhiani",
+          "vishen.com",
+          "Wikipedia: Mindvalley"
+        ],
+        "last_refresh_date": "2026-05-12",
+        "unverified_claims_requiring_user_input": [
+          "How did Vishen first connect with IONS?",
+          "Which Mindvalley contact made the introduction?"
+        ]
+      },
+      "ions_alignment_narrative": "Vishen Lakhiani (Mindvalley founder) is the largest consciousness-meets-media platform in the world by audience. Modest direct philanthropic relationship; transformational platform amplification opportunity if framed correctly. Pathway via Welss's network or Dinan (Shift Network peer). Audience-handoff partnerships are more valuable than gift solicitation here.",
+      "priority_weight": 0.5,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "WatsonIV",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Ian and Victoria Watson",
+        "display_name": "Ian & Victoria Watson",
+        "type": "Individual (couple)",
+        "primary_role": "IONS Life Directors; multi-decade major donors; Legacy Society"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "High"
+      },
+      "existing_relationship": {
+        "status": "Active major (Life Directors + Legacy)",
+        "ions_giving_history": {
+          "FY20": "Honor Roll",
+          "FY23": "Honor Roll",
+          "FY24": "Honor Roll",
+          "FY25": "Honor Roll"
+        },
+        "current_owner_at_ions": "Welss"
+      },
+      "network_position": {
+        "co_funded_with": [
+          "Ogren-Watson Charitable Fund (with Jan Ogren)"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "recommended_ask_type": "Legacy planning depth"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.75,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Gordon",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Betsy Gordon",
+        "display_name": "Betsy Gordon",
+        "type": "Individual",
+        "primary_role": "IONS Life Director; Betsy Gordon Foundation"
+      },
+      "existing_relationship": {
+        "status": "Active major (Life Director)",
+        "ions_giving_history": {
+          "FY20": "$10K-24K",
+          "FY23": "Honor Roll",
+          "FY24": "Honor Roll",
+          "FY25": "Honor Roll"
+        },
+        "current_owner_at_ions": "Welss"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "global_mindchange_score": 2
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "recommended_ask_size": "$50K-100K elevation discussion"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "CrockerWhite",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Daphne Crocker-White",
+        "display_name": "Daphne Crocker-White",
+        "type": "Individual"
+      },
+      "existing_relationship": {
+        "status": "Active major",
+        "ions_giving_history": {
+          "FY23": "Honor Roll",
+          "FY24": "Honor Roll",
+          "FY25": "Honor Roll"
+        },
+        "current_owner_at_ions": "Karen Renfroe"
+      },
+      "readiness": {
+        "readiness_score": 3
+      },
+      "provenance": {
+        "confidence_overall": "Likely",
+        "sources": [
+          "IONS FY23-25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.47,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Renfroe",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Baumann",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Peter and Alison Baumann",
+        "display_name": "Peter & Alison Baumann",
+        "type": "Individual (couple)",
+        "primary_role": "IONS Life Directors; Baumann Foundation"
+      },
+      "existing_relationship": {
+        "status": "Active major (Life Directors + Legacy)",
+        "current_owner_at_ions": "Welss"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 3,
+        "global_mindchange_score": 3,
+        "strong_foundation_score": 2
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "recommended_ask_type": "Legacy + foundation co-funding pathway"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12",
+        "unverified_claims_requiring_user_input": [
+          "Baumann Foundation capacity and priorities"
+        ]
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "Cultivation touch (target ask: Legacy + foundation co-funding pathway)",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Twist",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Lynne Twist",
+        "display_name": "Lynne Twist",
+        "type": "Individual",
+        "primary_role": "IONS Life Director; Founder Soul of Money Institute; Co-founder Pachamama Alliance"
+      },
+      "existing_relationship": {
+        "status": "Active (Life Director)",
+        "current_owner_at_ions": "Welss"
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "Soul of Money Institute",
+          "Pachamama Alliance"
+        ],
+        "close_collaborators": [
+          "Hunger Project (former staff)",
+          "Wayne Maultsby (IONS Circle Member, FY25 Spotlight)"
+        ]
+      },
+      "strategic_alignment_ions": {
+        "global_mindchange_score": 3
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "recommended_ask_type": "Network catalyst role + legacy"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "Cultivation touch (target ask: Network catalyst role + legacy)",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Angermeir",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Carole Angermeir & Wilford H. Welch",
+        "display_name": "Angermeir & Welch",
+        "type": "Individual (couple)",
+        "primary_role": "IONS Life Director; Legacy Society"
+      },
+      "existing_relationship": {
+        "status": "Active (Life Directors)",
+        "current_owner_at_ions": "Welss"
+      },
+      "readiness": {
+        "readiness_score": 4
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "Cultivation touch — deepen relationship before any ask",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Crosby",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Harriett Crosby",
+        "display_name": "Harriett Crosby",
+        "type": "Individual",
+        "primary_role": "IONS Director; Coyote Wisdom Fund advisor at Tides Foundation"
+      },
+      "existing_relationship": {
+        "status": "Active major (board)",
+        "ions_giving_history": {
+          "FY20": "$5K-9K (Coyote Wisdom Fund)",
+          "FY23": "$5K-9K",
+          "FY24": "Honor Roll",
+          "FY25": "$10K-24K"
+        },
+        "current_owner_at_ions": "Welss + Karen Renfroe"
+      },
+      "readiness": {
+        "readiness_score": 4
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.61,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Temple",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Diane Temple (and Paul Temple, deceased)",
+        "display_name": "Diane Temple",
+        "type": "Individual",
+        "primary_role": "IONS Life Director; co-founder IONS (Paul Temple); major donor"
+      },
+      "existing_relationship": {
+        "status": "Active major (Life Director + Co-founder Legacy)",
+        "ions_giving_history": {
+          "FY20": "$25K-99K",
+          "FY23": "$25K-99K",
+          "FY24": "Honor Roll",
+          "FY25": "$10K-24K"
+        },
+        "current_owner_at_ions": "Welss"
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "recommended_ask_type": "Founder Legacy depth"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "IONS FY20-FY25 Reports"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.75,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Q3 FY26 update + thank-you touch; renewal conversation Q4",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": true
+      }
+    }
+  ]
+}

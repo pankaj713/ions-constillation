@@ -1,0 +1,1736 @@
+{
+  "cohort": "C_external_prospect",
+  "description": "External transformational prospects — 15 high-capacity foundations and people outside current giving",
+  "nodes": [
+    {
+      "id": "Walker",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Jeffrey C. Walker",
+        "display_name": "Jeff Walker",
+        "type": "Individual",
+        "primary_role": "Co-founder SEFC; Founder BridgeBuilders Collaborative; Chair New Profit; 40-year meditator",
+        "location": "Palm Beach FL + NYC",
+        "linkedin_url": "https://www.linkedin.com/in/jeffwalker33/"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "assets_usd": 10127768,
+        "annual_giving_usd": 4083921,
+        "primary_wealth_source": "CCMP Capital ($12B AUM, former CEO); JPMorgan Partners",
+        "estate_phase": "Active deployment (90% of time on philanthropy)"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "ionsx_score": 3,
+        "ionsx_rationale": "Co-funded CHI Subtle Energy Roadmap = exact IONSx fit",
+        "strong_foundation_score": 3,
+        "strong_foundation_rationale": "'Systems entrepreneur' philosophy maps directly to Strong Foundation",
+        "global_mindchange_score": 3,
+        "global_mindchange_rationale": "40-year meditator; supports David Lynch Foundation, Foundation for a Mindful Society",
+        "stated_funding_priorities": [
+          "Systems entrepreneurship",
+          "Mindfulness in education and healthcare",
+          "UVA Contemplative Sciences Center (Chair Advisory Board)",
+          "Compassionate Schools Project"
+        ],
+        "best_fit_ions_program": "Strong Foundation campaign cabinet role + IONSx via SEFC"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect (FY20: $1K-2.5K only)",
+        "ions_giving_history": {
+          "FY20": "$1K-2.5K",
+          "FY23-FY25": "Not Honor Roll"
+        },
+        "current_owner_at_ions": "Welss + Karen Renfroe (initiate)",
+        "in_network_status": "Active or historical IONS donor — see giving history"
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "BridgeBuilders Collaborative",
+          "SEFC (co-founder)",
+          "Walker Family Foundation",
+          "UVA Contemplative Sciences Center (advisory chair)"
+        ],
+        "boards_served": [
+          "New Profit (Chair)",
+          "Berklee College of Music",
+          "Lincoln Film Center Society",
+          "Millennium Promise (former Chair)",
+          "UN Envoy's Office for Health Finance and Malaria (Vice Chair)"
+        ],
+        "co_funded_with": [
+          "Emerald Gate (CHI Roadmap)",
+          "Tom Dingledine (CHI Roadmap)",
+          "Hartwell + Hearst (BBC founders)"
+        ],
+        "close_collaborators": [
+          "Jen McCrea (Generosity Network co-author)",
+          "Charlie Hartwell (BBC)",
+          "Austin Hearst (BBC)"
+        ],
+        "direct_connections_to_active_ions_donors": [
+          {
+            "name": "Emerald Gate",
+            "nature_of_connection": "Co-founded SEFC"
+          },
+          {
+            "name": "Tom Dingledine",
+            "nature_of_connection": "Co-funded CHI Roadmap"
+          }
+        ]
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "readiness_rationale": "Best engaged as campaign cabinet asset, not check-writer. Network value (SEFC, BBC, New Profit, Synergos) is the real prize.",
+        "recommended_ask_size": "Campaign cabinet role first; $250K-$500K personal commitment after engagement matures",
+        "recommended_ask_timing": "Q3 2026",
+        "recommended_ask_type": "Campaign cabinet role + Jeffersonian dinner host",
+        "recommended_ask_owner": "Welss via Synergos GPC adjacency",
+        "risks_and_nuances": "Walker's grant outlay ($4M/yr) understates his network influence. Misjudging him as 'just a donor' loses the network multiplier."
+      },
+      "action_layer": {
+        "next_step_summary": "Welss requests introductory call via Synergos GPC adjacency",
+        "draft_email_subject": "An introduction — IONS, systems entrepreneurship, and a conversation worth having",
+        "draft_email_body": "Dear Jeff,\n\nWe haven't met directly, but our worlds have been adjacent for years — Synergos, the systems entrepreneurship movement you've been catalyzing, and IONS' parallel work in the consciousness research field that overlaps so closely with your meditation practice and the contemplative science investments you've supported through UVA and the David Lynch Foundation.\n\nIONS is at an inflection point. We've completed a strategic reframing and are mobilizing toward a transformational commitment phase that mirrors many of the patterns you've articulated in your work with New Profit and the Generosity Network. I would value a conversation with you — not to ask anything specific, but to share where IONS is heading and to invite your strategic thinking on how this moment might be most effectively shaped.\n\nMight we find 45 minutes in your calendar in the coming weeks?\n\nWith respect,\n\nClaudia Welss"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "Inside Philanthropy 2017 profile",
+          "ProPublica 990 Walker Family Foundation",
+          "Wikipedia + BBC site",
+          "funderscollective.org/about-us"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "Jeff Walker is one of the most interconnected high-capacity individuals in the entire dataset. He chairs the UVA Contemplative Sciences Center advisory board (founded by Paul Tudor Jones, with Owsley Brown III as fellow board member). Co-founder of BridgeBuilders Collaborative. Co-founder of SEFC. Direct LightEn relationship. Board chair of Berklee College of Music; on boards of New Profit, Just Capital, MIT Media Lab, Harvard School of Public Health, On Being (Krista Tippett). Author of The Generosity Network. The pattern: he is everywhere, and a relationship with him opens roughly six adjacent institutions. Walker should be approached via the UVA CSC route (Brophy → Germano → Walker as board chair) rather than cold — this gives the right framing and the right venue. He responds to peer-CEO conversation; do not delegate.",
+      "priority_weight": 0.9,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "Approach via UVA CSC route (Brophy → Germano → Walker as board chair); never cold. Peer-CEO conversation framed around contemplative science at scale",
+        "next_move_owner": "Brophy (via Germano)",
+        "next_move_by": "Q4 2026",
+        "_seeded": false
+      }
+    },
+    {
+      "id": "LightEn",
+      "node_kind": "foundation_priority",
+      "identity": {
+        "full_name": "LightEn Education Network",
+        "display_name": "LightEn",
+        "type": "Charitable foundation",
+        "primary_role": "Hohn family vehicle (UK); Mediterranean adjacency to APEI lead Mallorca base",
+        "location": "UK registered; Mallorca + NC operational centers",
+        "primary_website": "https://light-en.org",
+        "secondary_links": [
+          "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5188939"
+        ]
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "annual_giving_usd": 41500000,
+        "fy25_income_gbp": 33100000,
+        "fy25_expenditure_gbp": 14950000,
+        "tci_contribution_fy25_gbp": 17050000,
+        "primary_wealth_source": "Hohn family (TCI Fund Management — Sir Christopher Hohn). v0.23 Hohn umbrella resize: aggregate 2024 giving across four vehicles £1.44 billion — first Brit ever over £1bn in single year. LightEn FY25 income £33.1M (3x larger than v0.22 understood). Other Hohn vehicles: CIFF £66.7M FY24, CH Foundation £119.3M FYE March 2025."
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "global_mindchange_score": 3,
+        "strong_foundation_score": 2,
+        "stated_funding_priorities": [
+          "Consciousness education",
+          "Contemplative practice",
+          "Wisdom traditions"
+        ]
+      },
+      "existing_relationship": {
+        "status": "Cold prospect with warm bridges",
+        "current_owner_at_ions": "Mark Gober (SoWE board) + Welss",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "LightEn Education Network (Dr Kylie Hohn chair)"
+        ],
+        "close_collaborators": [
+          "SEFC (Kylie Hohn is Partner)"
+        ],
+        "direct_connections_to_active_ions_donors": [
+          {
+            "name": "Mark Gober (IONS Director)",
+            "nature_of_connection": "SoWE / LightEn NC Center board member"
+          }
+        ]
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_size": "v0.23 reframe: £500K-£1M initial with multi-year potential up to £3M-£5M. v0.22's '$500K-$2M/year' undersized the channel — LightEn alone deploys £14.95M FY25 expenditure, and the umbrella has £1.44bn aggregate 2024 capacity.",
+        "recommended_ask_owner": "Mark Gober (initiator, SoWE board) + Welss. APEI's parallel Library of Light pitch through LightEn is the active live channel.",
+        "stewardship_before_ask": [
+          "Mallorca convening at LightEn Mediterranean center",
+          "Frame as peer-institution dialogue not grant ask",
+          "Coordinate with APEI's Library of Light pitch so the two channels reinforce rather than crowd"
+        ]
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "UK Charity Commission 5188939",
+          "SEFC partner page"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "LightEn is the highest-priority active institutional target in the IONS portfolio. Mark Gober sits on the SoWE/LightEn NC Center board, giving IONS a direct warm path via a current Board Director. Jeff Walker is connected to LightEn (specific nature TBD per user — modeled as direct funder relationship). The natural cultivation strategy: (1) Gober briefs LightEn on IONS at his next board meeting; (2) Welss or Brophy follows up with Kylie Hohn for a 30-minute introduction call framed around the Webinar-to-Warm-Handoff strategic thesis; (3) IONS proposes a specific research collaboration or capacity-building project at $250K-$750K. APEI Mallorca-UK geographic adjacency is a practical advantage. This is the model for what 'active cultivation' looks like in the constellation.",
+      "priority_weight": 0.95,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "Board-member-to-board-member briefing via Gober; then Welss/Brophy to Kylie Hohn (LightEn) for intro call framed around Webinar-to-Warm-Handoff thesis; then specific research collaboration proposal $250K-$750K",
+        "next_move_owner": "Gober (Board-to-Board) → Welss",
+        "next_move_by": "Q3 2026 — Gober briefing within 4-6 weeks of next LightEn board meeting",
+        "_seeded": false
+      }
+    },
+    {
+      "id": "Hohn",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Sir Christopher Hohn",
+        "display_name": "Sir Christopher Hohn",
+        "type": "Individual",
+        "primary_role": "Founder TCI Fund Management; founder Children's Investment Fund Foundation",
+        "primary_wealth_source": "TCI Fund Management ($40B+ AUM, ~$11.2B personal)"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect via Kylie Hohn / LightEn",
+        "current_owner_at_ions": "Only after LightEn relationship matures"
+      },
+      "readiness": {
+        "readiness_score": 1,
+        "readiness_rationale": "Multi-year cultivation horizon via LightEn pathway"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "Public TCI filings",
+          "LightEn registration"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "priority_weight": 0.14
+    },
+    {
+      "id": "Templeton",
+      "node_kind": "foundation_priority",
+      "identity": {
+        "full_name": "Templeton World Charity Foundation",
+        "display_name": "Templeton WCF",
+        "type": "Private foundation",
+        "primary_role": "$3.5B endowment; ARC (Accelerating Research on Consciousness) initiative direct IONS overlap",
+        "location": "Nassau, Bahamas",
+        "primary_website": "https://www.templetonworldcharity.org"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "assets_usd": 3500000000,
+        "annual_giving_usd": 100000000,
+        "typical_grant_size": "$100K-$5M",
+        "primary_wealth_source": "John Templeton estate"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 3,
+        "ionsx_score": 3,
+        "ionsx_rationale": "ARC initiative directly funds consciousness science research",
+        "strong_foundation_score": 1,
+        "global_mindchange_score": 2,
+        "best_fit_ions_program": "IONSx empirical work via ARC initiative; IONSy theoretical proposals"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect",
+        "current_owner_at_ions": "Wahbeh + Welss",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "network_position": {
+        "co_funded_with": [
+          "Fetzer Institute (multiple historical projects)"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_size": "$500K-$2M ARC-aligned proposal",
+        "recommended_ask_type": "ARC research proposal",
+        "recommended_ask_owner": "Wahbeh-led + Welss"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "Public 990; templeton.org"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "TWCF (Templeton World Charity Foundation, distinct from parent JTF) runs the $20M Accelerating Research on Consciousness initiative — the largest dedicated consciousness research fund in global philanthropy. Dawid Potgieter is the program officer (now a node in this constellation). TWCF's methodology is structured adversarial collaboration. IONS's IDL research program can be framed within this methodology. Pathway: Brandmeyer (BrainMind summit co-attendee with Potgieter) → Potgieter → TWCF research grant. Wahbeh authors the research case.",
+      "priority_weight": 0.85,
+      "action": {
+        "stage": "qualification",
+        "next_move": "Approach via Potgieter (Senior Program Officer, $20M Accelerating Research on Consciousness initiative). Brandmeyer is the warm-intro pathway. Wahbeh authors",
+        "next_move_owner": "Wahbeh (via Potgieter via Brandmeyer)",
+        "next_move_by": "Q4 2026",
+        "_seeded": false
+      }
+    },
+    {
+      "id": "Bedari",
+      "node_kind": "foundation_priority",
+      "identity": {
+        "full_name": "Bedari Foundation",
+        "display_name": "Bedari Foundation",
+        "type": "Private foundation",
+        "primary_role": "Matt & Jen Harris vehicle; co-funder Biofield Research Fellowship; $20M UCLA Bedari Kindness Institute",
+        "primary_wealth_source": "Matt Harris / Global Infrastructure Partners"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "annual_giving_usd": 20000000
+      },
+      "existing_relationship": {
+        "status": "Cold prospect",
+        "current_owner_at_ions": "Wahbeh + Welss",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "global_mindchange_score": 3
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_size": "$500K-$2M via SEFC pooled commitment"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "SEFC partner pages",
+          "UCLA Bedari Kindness Institute"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "CORRECTION FROM PRIOR VERSIONS: Bedari is NOT a cold prospect. Ben Bedi sits on the IONS Board Science Committee as an External Advisor — meaning the foundation principal is already inside the IONS scientific governance structure. The Bedari ask is NOT 'how do we approach this cold' but 'how do we deepen this existing institutional adjacency.' Route the conversation through Wahbeh (Science Committee chair on the staff side) and the Board (Welss can convene). The ask framing should presume the relationship, not establish it.",
+      "priority_weight": 0.85,
+      "action": {
+        "stage": "stewardship",
+        "next_move": "Deepen existing institutional adjacency — Bedi is on Science Committee. Wahbeh to convene specific research framing; Welss to invite board-level conversation on transformational gift",
+        "next_move_owner": "Wahbeh + Welss",
+        "next_move_by": "Q3 2026",
+        "_seeded": false
+      }
+    },
+    {
+      "id": "Samueli",
+      "node_kind": "foundation_priority",
+      "identity": {
+        "full_name": "Samueli Foundation",
+        "display_name": "Samueli Foundation",
+        "type": "Private foundation",
+        "primary_role": "Henry Samueli vehicle ($14B+ wealth); Wayne Jonas leads integrative health program",
+        "primary_wealth_source": "Henry Samueli / Broadcom"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect",
+        "current_owner_at_ions": "Initiate via Wayne Jonas",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "global_mindchange_score": 2
+      },
+      "network_position": {
+        "close_collaborators": [
+          "SEFC (Wayne Jonas is Partner)"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_size": "$500K-$2M biofield/integrative health"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "Public press"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "Samueli Foundation funds health-and-wellness research broadly. Paul Mills (UC San Diego) sits on the IONS Board Science Committee AND has Samueli Foundation funding — direct overlap. The ask framing routes through the Samueli-funded research community that already includes an IONS Science Committee member. Wahbeh authors.",
+      "priority_weight": 0.55,
+      "action": {
+        "stage": "qualification",
+        "next_move": "Qualification call — confirm capacity, affinity, and willingness to engage",
+        "next_move_owner": "Initiate via Wayne Jonas",
+        "next_move_by": "Q4 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Evolve",
+      "node_kind": "foundation_priority",
+      "identity": {
+        "full_name": "Evolve Ventures Foundation",
+        "display_name": "Evolve VF",
+        "type": "Investment fund + foundation",
+        "primary_role": "Bo Shao + Oleg Gorelik vehicle ($100M); Julius Mokrauer Managing Director",
+        "primary_website": "https://www.evolveventuresfdn.org"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "annual_giving_usd": 5000000
+      },
+      "existing_relationship": {
+        "status": "Cold prospect via Stephen Dinan",
+        "current_owner_at_ions": "Dinan → Welss",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "global_mindchange_score": 3,
+        "ionsx_score": 2
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_size": "$500K-$1M E&E pillar gift",
+        "recommended_ask_owner": "Welss via Dinan introduction"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "Evolve public materials",
+          "Shift Network Series A press"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "Evolve VF (Bo Shao) is in the consciousness-tech and well-being-app investment space. BridgeBuilders Collaborative co-investor with Walker. Direct IONS-adjacency through Stephen Dinan (Shift Network — already in IONS network). The natural ask is portfolio company introduction and joint convening, not direct grant. Bo Shao has a personal practice and is approachable on consciousness-frame conversations.",
+      "priority_weight": 0.6,
+      "action": {
+        "stage": "qualification",
+        "next_move": "Qualification call — confirm capacity, affinity, and willingness to engage",
+        "next_move_owner": "Welss",
+        "next_move_by": "Q4 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "BoShao",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Bo Shao",
+        "display_name": "Bo Shao",
+        "type": "Individual",
+        "primary_role": "Co-founder Evolve Ventures Foundation; Co-founder EachNet (sold to eBay)",
+        "primary_wealth_source": "EachNet exit + Evolve Ventures partner"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect via Stephen Dinan",
+        "current_owner_at_ions": "Dinan",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "global_mindchange_score": 3,
+        "ionsy_score": 2
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "Evolve Ventures Foundation"
+        ],
+        "close_collaborators": [
+          "Stephen Dinan (Shift Network)",
+          "Tibetan Buddhist community"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_size": "$500K-$1M personal commitment"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "Evolve public materials"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "Bo Shao runs Evolve VF and is a co-founder of BridgeBuilders Collaborative. Personal contemplative practice; introspection-and-growth focus. Direct IONS-adjacency through Dinan and the broader BridgeBuilders portfolio. Pathway in via Walker (BBC co-founder) or directly via Dinan (Shift Network CEO, former IONS director).",
+      "priority_weight": 0.7,
+      "action": {
+        "stage": "qualification",
+        "next_move": "Qualification call — confirm capacity, affinity, and willingness to engage",
+        "next_move_owner": "Dinan",
+        "next_move_by": "Q4 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "1440",
+      "node_kind": "foundation_priority",
+      "identity": {
+        "full_name": "1440 Foundation",
+        "display_name": "1440 Foundation",
+        "type": "Private foundation",
+        "primary_role": "Scott Kriens (founder Juniper Networks) vehicle; relational mindfulness focus"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "global_mindchange_score": 3
+      },
+      "readiness": {
+        "readiness_score": 2
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "1440 Foundation public site"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "1440 Foundation (Scott and Joanie Kriens) supports inner-fitness and contemplative-research organizations. They co-founded 1440 Multiversity (Scotts Valley CA retreat). Scott Kriens is in BridgeBuilders Collaborative with Walker. Mina Lee's consciousness-philanthropy study was presented at 1440 Multiversity. Pathway via Walker or via Synergos GPC (where Kriens family convenes). Currently no IONS giving history — clear cold-to-warm opportunity.",
+      "priority_weight": 0.7,
+      "action": {
+        "stage": "identification",
+        "next_move": "Identify warm-intro path before direct outreach",
+        "next_move_owner": null,
+        "next_move_by": "FY26 — TBD",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "BBC",
+      "node_kind": "vc_fund",
+      "identity": {
+        "full_name": "BridgeBuilders Collaborative",
+        "display_name": "BridgeBuilders Coll.",
+        "type": "VC fund (not foundation)",
+        "primary_role": "Founded 2012 by Walker + Hartwell + Hearst; 36 portfolio investments; 18 partners",
+        "primary_website": "https://www.bbcollaborative.com"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Substantial (fund vehicle)"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect (institutional positioning)",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 2,
+        "global_mindchange_score": 3
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "BridgeBuilders Collaborative"
+        ],
+        "co_funded_with": [
+          "Evolve (Conscious Innovation; Shift Network Series A)"
+        ],
+        "close_collaborators": [
+          "Charlie Hartwell (Managing Partner)",
+          "18 partners"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "readiness_rationale": "Not a grant target - science validation partnership positioning",
+        "recommended_ask_type": "Programmatic partnership (Conscious Innovation science validation)"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "bbcollaborative.com",
+          "PitchBook",
+          "Tracxn"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "BridgeBuilders Collaborative — Walker, Kriens, Beck, Brooks, Shao, Hartwell, Pelton, Cammack. Portfolio includes PEAR Therapeutics, Insight Timer, Happify, Headspace, InteraXon (Muse). IONS-adjacency through Hartwell (current operating partner, already in IONS network) and Dinan (Shift Network is BBC-portfolio-adjacent). The BBC collaborative model is a fundable initiative shape that IONS could propose IDL-research integration with.",
+      "priority_weight": 0.7,
+      "action": {
+        "stage": "identification",
+        "next_move": "Identify warm-intro path before direct outreach",
+        "next_move_owner": null,
+        "next_move_by": "FY26 — TBD",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "SEFC",
+      "node_kind": "foundation_priority",
+      "identity": {
+        "full_name": "Subtle Energy Funders Collective",
+        "display_name": "SEFC",
+        "type": "Funder collective — operated by Emerald Gate Charitable Trust as a 'Field-Building Initiative'",
+        "primary_role": "Three co-founders: Jason Yotopoulos (Emerald Gate CEO), Jeffrey C. Walker, David Leibsohn (SEFC Managing Director). Plus 10 partner foundations. v0.23 correction: SEFC is operationally Emerald Gate's, not a separate collaborative.",
+        "primary_website": "https://www.funderscollective.org",
+        "secondary_links": [
+          "https://emeraldgatefoundation.org/projects/sefc"
+        ]
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High (pooled)",
+        "estimated_annual_deployment_usd_excl_hohn_umbrella": "$50M-$80M",
+        "estimated_annual_deployment_usd_incl_hohn_umbrella": "$70M-$120M",
+        "verification_basis": "Built from 990-PF and UK Charity Commission verified figures for member foundations — see sefc_constellation.json → sefc_member_capacity_reference",
+        "ions_current_capture_pct_of_orbit": "~0.2-0.3% (single $136K EGCT line item against $50M-$120M pool)"
+      },
+      "existing_relationship": {
+        "status": "Adjacent — IONS Exceptional Healer Study is a flagship 'Published' research project on Emerald Gate Foundation site (the SEFC operator). 7 peer-reviewed publications + MD Anderson Scientific Reports April 2026 paper. Co-publication research partner relationship, not arm's-length cold prospect.",
+        "current_owner_at_ions": "Welss → Yotopoulos as peer-CEO entry. Karen + Welss for working-level cultivation.",
+        "in_network_status": "Active institutional research partnership (via Exceptional Healer Study) — not a funded relationship yet at SEFC-orbit scale"
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "global_mindchange_score": 2,
+        "ionsy_score": 2,
+        "best_fit_ions_program": "IONS Discovery Lab as the consciousness-research anchor institution SEFC needs (credentialing positioning, not grant ask)"
+      },
+      "network_position": {
+        "co_founders": [
+          {
+            "name": "Jason Yotopoulos",
+            "role": "Emerald Gate CEO; SEFC co-founder; operational decision-maker"
+          },
+          {
+            "name": "Jeffrey C. Walker",
+            "role": "SEFC co-founder; also Bridge Builders Collaborative partner"
+          },
+          {
+            "name": "David Leibsohn",
+            "role": "SEFC Managing Director; runs day-to-day operations; operational gatekeeper for IONS access"
+          }
+        ],
+        "partners_full_roster_2026": [
+          "Tom Dingledine (UVA DOPS advisory board + Wake Forest Life Trustee)",
+          "Austin Hearst (Hearst Corp Board + Bridge Builders founder/principal)",
+          "Dr. Kylie & Sir Christopher Hohn (LightEn / CIFF / CH Foundation / TCI — one combined partnership)",
+          "Wayne Jonas MD (Healing Works Foundation; former Samueli CEO; former NIH OAM Director; proposed 'noetic medicine' framing at Menla)",
+          "Jorge Moll MD PhD (D'Or Institute / Paradox Science Institute; Brazil neuroscience)",
+          "Ivy Ross (Google Chief Design Officer; co-author Your Brain on Art)",
+          "Jill Shah (Shah Charitable Foundation; Wayfair family; Center for Comprehensive Healing at BWH+MGH)",
+          "Winslow Strong PhD (Consciousness Foundation; QRI board)",
+          "Monica Winsor (Synergos VP + Donner Foundation trustee + Garrison advisory — multi-institutional bridge)"
+        ],
+        "staff": [
+          "Meredith Sprengel (Director of Research & Programs)"
+        ],
+        "co_funded_with": [
+          "CHI Subtle Energy Roadmap",
+          "Biofield Research Fellowship Program",
+          "Emerald Gate operates SEFC as a field-building initiative"
+        ],
+        "bridge_builders_equivalence": "Hearst (BBC founder/principal) + Walker (BBC partner) are both SEFC. BBC is the investment-side twin of SEFC — same principals, parallel mind/wellness investment thesis (Headspace, Pear, eMindful, Interaxon, Happify). v0.22 treated BBC and SEFC as separate clusters; v0.23 correction: they are co-located."
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "recommended_ask_type": "Institutional credentialing positioning — IONS as the consciousness-research anchor institution for the SEFC orbit. Not a grant ask. The Exceptional Healer Study + MD Anderson paper is the credential. Multi-year program-related partnership with EGCT as anchor commitment opens SEFC-orbit pathway.",
+        "recommended_ask_size": "$1.5M-$3M from EGCT as anchor commitment; with downstream pathway to LightEn (£500K-£1M+), Shah Charitable ($250K-$500K through BWH+MGH Center for Comprehensive Healing), and Bedari ($250K-$1M through Yotopoulos warm intro). Aggregate Year-1-2 SEFC-orbit potential: $3M-$6M.",
+        "recommended_ask_owner": "Welss as institutional peer to Yotopoulos. NOT Karen alone. NOT Welss-to-Walker via UVA CSC long route (v0.22's framing). The shorter, faster path is Welss-to-Yotopoulos via the existing Exceptional Healer Study research-partner relationship."
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "funderscollective.org/about-us (full SEFC partner roster + bios)",
+          "emeraldgatefoundation.org/projects/sefc (SEFC listed as EGCT field-building initiative)",
+          "Per-foundation 990-PFs (see sefc_constellation.json capacity reference)"
+        ],
+        "last_refresh_date": "2026-05-15"
+      },
+      "ions_alignment_narrative": "v0.23 reframe: SEFC is operationally Emerald Gate's field-building initiative, not an independent funder collaborative. IONS is already in the room as a co-publication research partner — the Exceptional Healer Study is a flagship 'Published' project on Emerald Gate's own website with 7 peer-reviewed publications. The Welss-to-Yotopoulos peer-CEO conversation is the operational entry. v0.22's framing of 'long-cycle institutional credentialing via UVA CSC' was the longest, slowest path. The shorter path: Exceptional Healer + MD Anderson Scientific Reports April 2026 paper IS the credential. What's missing is deliberate institutional positioning — IONS as the consciousness-research anchor for the orbit — not the work itself. See sefc_constellation.json for the full roster, per-partner capacity reference, and the Dominik/Yotopoulos/Golden Gate wealth pipeline behind EGCT.",
+      "priority_weight": 0.92,
+      "action": {
+        "stage": "institutional_partnership_pursuit",
+        "next_move": "Welss writes Yotopoulos as peer-CEO Q3 2026 (institutional-partnership conversation about Exceptional Healer Study continuation + biofield-oncology line). EGCT anchor commitment opens SEFC-orbit pathway. Karen runs working-level cultivation underneath. Dual parallel paths: APEI/LightEn (Hohn umbrella) + Welss/Shah Charitable (BWH+MGH Center for Comprehensive Healing) running simultaneously to compound the orbit signal.",
+        "next_move_owner": "Welss → Yotopoulos (institutional entry); APEI → LightEn (parallel); Welss → Jill Shah (parallel within 60 days)",
+        "next_move_by": "Q3 2026",
+        "_seeded": false
+      }
+    },
+    {
+      "id": "Dingledine",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Tom Dingledine",
+        "display_name": "Tom Dingledine",
+        "type": "Individual",
+        "primary_role": "SEFC Partner; President Virginia Exploration Inc.; co-funded CHI Roadmap"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "High"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect via SEFC",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "global_mindchange_score": 2
+      },
+      "network_position": {
+        "co_funded_with": [
+          "Walker Family Foundation",
+          "Emerald Gate (CHI Roadmap)"
+        ],
+        "boards_served": [
+          "Wake Forest Program for Leadership and Character"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_size": "$100K-$500K biofield work"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "CHI Subtle Energy Roadmap acknowledgements",
+          "Wake Forest"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "Tom Dingledine is a co-author with Walker and Yotopoulos on the Subtle Energy and Biofield Healing roadmap (Sherry doc reference). Direct collaboration with Emerald Gate Foundation. The biofield/subtle-energy research vector is exactly where IONS's IDL has authentic content to contribute. Pathway: via Yotopoulos at Emerald Gate (already an IONS Visionaries-tier donor via the Trust).",
+      "priority_weight": 0.7,
+      "action": {
+        "stage": "identification",
+        "next_move": "Identify warm-intro path before direct outreach",
+        "next_move_owner": null,
+        "next_move_by": "FY26 — TBD",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Ross",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Ivy Ross",
+        "display_name": "Ivy Ross",
+        "type": "Individual",
+        "primary_role": "Chief Design Officer Google Consumer Devices; SEFC Partner; co-author Your Brain on Art"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "High"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect via SEFC",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "global_mindchange_score": 3,
+        "ionsx_score": 2
+      },
+      "network_position": {
+        "boards_served": [
+          "Cooper Hewitt board",
+          "Vatican Arts and Technology Commission advisor"
+        ],
+        "co_funded_with": [
+          "SEFC partner pool"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "readiness_rationale": "Network access primarily; pathway via Your Brain on Art neuroaesthetics conversation",
+        "recommended_ask_owner": "Wahbeh"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "SEFC partner page",
+          "Your Brain on Art"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "Ivy Ross (VP of Hardware Design at Google) is in the design-meets-consciousness conversation (Daniel Schmachtenberger, Tim Chang adjacent). Author of Your Brain on Art. Modest-but-real philanthropic capacity; significantly greater convening capacity. Pathway via Chang or via the broader design-thinking adjacent network.",
+      "priority_weight": 0.45
+    },
+    {
+      "id": "Chang",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Tim Chang",
+        "display_name": "Tim Chang",
+        "type": "Individual",
+        "primary_role": "Venture Partner Mayfield Fund; co-founder The Portal; 2x Forbes Midas List"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "High"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect",
+        "current_owner_at_ions": "Wahbeh/Radin via Wisdom 2.0",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "global_mindchange_score": 3,
+        "ionsx_score": 1
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "The Portal (personal vehicle)"
+        ],
+        "close_collaborators": [
+          "Wisdom 2.0 community",
+          "Transformative Tech Conference"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 2,
+        "readiness_rationale": "18-24 month cultivation horizon"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "mayfield.com/team",
+          "LinkedIn"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "Tim Chang (Mayfield Fund Partner) is in the gamification-and-quantified-self investing space (Badgeville, HealthTap, Basis, Lumos Labs). Personally a body-and-consciousness hacking enthusiast. On Auryn Project team. Forbes Midas list 2x. Pathway via BridgeBuilders-adjacent or via Auryn introduction. Approachable on practitioner conversation.",
+      "priority_weight": 0.6,
+      "action": {
+        "stage": "qualification",
+        "next_move": "Qualification call — confirm capacity, affinity, and willingness to engage",
+        "next_move_owner": "Wahbeh",
+        "next_move_by": "Q4 2026",
+        "_seeded": true
+      }
+    },
+    {
+      "id": "Humanitas",
+      "node_kind": "foundation_priority",
+      "identity": {
+        "full_name": "Humanitas Foundation",
+        "display_name": "Humanitas (Ginesta)",
+        "type": "Foundation",
+        "primary_role": "Xavi Ginesta vehicle - newly funded post-Voxel exit 2024; transformational philanthropy framing",
+        "location": "Barcelona, Spain"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "High"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "ionsy_score": 2,
+        "global_mindchange_score": 3,
+        "strong_foundation_score": 2
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "Humanitas Foundation",
+          "Festival of Consciousness"
+        ],
+        "close_collaborators": [
+          "Synergos Cultivate the Soul podcast",
+          "INAB Barcelona",
+          "Conscious Capitalism Spain (former MD)"
+        ]
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "readiness_rationale": "Geographic adjacency to APEI lead + actively deploying capital + ideologically near-identical framing",
+        "recommended_ask_owner": "APEI lead directly via Festival of Consciousness attendance"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "Humanitas public materials",
+          "Synergos podcast",
+          "Festival of Consciousness"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "Humanitas Foundation (Xavi Ginesta) is the most geographically natural relationship for IONS — APEI lives in Mallorca and the Festival of Consciousness in Spain is the Ginesta-hosted annual event. Jeff Dunne (ICRL) has presented at Festival of Consciousness, so there's a PEAR-lineage warm signal here too. APEI is the primary owner and the obvious author of the first sustained outreach. Multi-year programmatic relationship potential, not a one-off ask.",
+      "priority_weight": 0.85,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "APEI direct first-name relationship via Mallorca geographic adjacency and Festival of Consciousness programming. Multi-year programmatic relationship target",
+        "next_move_owner": "APEI",
+        "next_move_by": "Q3 2026",
+        "_seeded": false
+      }
+    },
+    {
+      "id": "Ginesta",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Xavi Ginesta",
+        "display_name": "Xavi Ginesta",
+        "type": "Individual",
+        "primary_role": "Founder Humanitas Foundation; founder Voxel (sold to Amadeus 2024); founder Festival of Consciousness",
+        "location": "Barcelona, Spain"
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Very High",
+        "primary_wealth_source": "Voxel exit (sold to Amadeus 2024)"
+      },
+      "existing_relationship": {
+        "status": "Cold prospect",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship"
+      },
+      "strategic_alignment_ions": {
+        "global_mindchange_score": 3,
+        "ionsy_score": 2
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "recommended_ask_owner": "APEI lead direct via Festival of Consciousness 2026"
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "Synergos podcast",
+          "Festival of Consciousness",
+          "Crónica Global Sept 2025"
+        ],
+        "last_refresh_date": "2026-05-12"
+      },
+      "ions_alignment_narrative": "Xavi Ginesta is the founder of Humanitas Foundation and the Festival of Consciousness in Spain. APEI direct relationship via Mallorca geographic adjacency and Festival programming. First-name relationship potential; this is APEI's relationship to steward.",
+      "priority_weight": 0.85,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "APEI direct relationship; first-name basis. Conversation about Festival of Consciousness IONS participation + research collaboration",
+        "next_move_owner": "APEI",
+        "next_move_by": "Q3 2026",
+        "_seeded": false
+      }
+    },
+    {
+      "id": "Hearst",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Austin Hearst",
+        "display_name": "Austin Hearst",
+        "type": "Individual + Bridge Builders principal",
+        "primary_role": "Hearst Corporation Board member; SEFC Partner; founder/principal Bridge Builders Collaborative",
+        "location": "New York NY",
+        "linkedin_url": ""
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Ultra High",
+        "primary_wealth_source": "Hearst family ($28B+ aggregate); BBC investment portfolio",
+        "documented_bbc_investments": [
+          "Headspace",
+          "eMindful",
+          "Happify",
+          "Pear Therapeutics",
+          "Interaxon"
+        ],
+        "assets_usd": 0,
+        "annual_giving_usd": 0,
+        "estate_phase": ""
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "global_mindchange_score": 3,
+        "strong_foundation_score": 2,
+        "best_fit_ions_program": "Strong Foundation campaign cabinet role + media/distribution amplification (Hearst Corp / ESPN / A&E / Lifetime / HISTORY reach) + IONSx via SEFC",
+        "ionsy_score": 0,
+        "ionsy_rationale": "",
+        "ionsx_rationale": "",
+        "strong_foundation_rationale": "",
+        "global_mindchange_rationale": "",
+        "stated_funding_priorities": []
+      },
+      "existing_relationship": {
+        "status": "Cold prospect",
+        "current_owner_at_ions": "Welss (via Yotopoulos warm intro after SEFC entry)",
+        "in_network_status": "Not a current IONS donor; field-affinity cold relationship via SEFC + BBC",
+        "ions_giving_history": {
+          "FY20": "Not Honor Roll",
+          "FY23-FY25": "Not Honor Roll"
+        }
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "Bridge Builders Collaborative (founder/principal)",
+          "Pioneer Works (Chairman)"
+        ],
+        "boards_served": [
+          "Hearst Corporation",
+          "ESPN",
+          "A&E",
+          "Lifetime",
+          "HISTORY",
+          "Save the Children Action Network",
+          "The Blue School (Advisory)"
+        ],
+        "spouse": "Gabriela Hearst (fashion designer)",
+        "close_collaborators": [
+          "Jeffrey C. Walker (BBC partner + SEFC co-founder)",
+          "Charlie Hartwell (BBC partner)"
+        ],
+        "co_funded_with": [],
+        "direct_connections_to_active_ions_donors": [],
+        "direct_connections_to_prospects": []
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "readiness_rationale": "v0.23 finding: Single most underweighted prospect in the entire IONS map. Combines unprecedented media reach (Hearst Corp), tech-wellness investment thesis (BBC), and SEFC consciousness-research orientation. No documented IONS giving. Bridge Builders ≡ SEFC equivalence means engaging Hearst engages two clusters simultaneously.",
+        "recommended_ask_size": "$500K-$2M initial; capital-campaign anchor candidate $5M-$10M",
+        "recommended_ask_owner": "Welss + Brophy via Yotopoulos warm introduction (post-EGCT institutional landing)",
+        "recommended_ask_timing": "FY27 — after EGCT anchor lands",
+        "recommended_ask_type": "",
+        "risks_and_nuances": ""
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "funderscollective.org/about-us — Austin Hearst page",
+          "bridgebuilderscollab.com"
+        ],
+        "last_refresh_date": "2026-05-15"
+      },
+      "ions_alignment_narrative": "Austin Hearst is the bridge that collapses what v0.20-v0.22 modeled as two separate clusters (SEFC and Bridge Builders Collaborative) into one. He is principal of BBC AND a SEFC partner. His Hearst Corp board seat brings media-distribution capacity. His BBC portfolio (Headspace, Pear, eMindful, Interaxon, Happify) is the consciousness-tech investment thesis. No cold direct outreach — pursue through Yotopoulos warm introduction after the EGCT institutional partnership lands.",
+      "priority_weight": 0.9,
+      "action": {
+        "stage": "identification",
+        "next_move": "After Welss-Yotopoulos institutional partnership conversation lands EGCT anchor, request Yotopoulos warm introduction to Hearst",
+        "next_move_owner": "Welss (via Yotopoulos)",
+        "next_move_by": "FY27 (sequenced after EGCT)",
+        "_seeded": false
+      },
+      "action_layer": {
+        "next_step_summary": "After Welss-Yotopoulos institutional partnership conversation lands EGCT anchor, request Yotopoulos warm introduction to",
+        "draft_email_subject": "",
+        "draft_email_body": ""
+      }
+    },
+    {
+      "id": "Jonas",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Wayne B. Jonas MD",
+        "display_name": "Wayne Jonas",
+        "type": "Individual + Healing Works Foundation president",
+        "primary_role": "President Healing Works Foundation; SEFC Partner; former Samueli Institute CEO 2001-2016; former NIH Director Office of Alternative Medicine 1995-1999; retired Lt Col Army Medical Corps",
+        "location": "Alexandria VA",
+        "linkedin_url": ""
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "High personal authority; institutional capacity via Samueli network",
+        "healing_works_foundation_status": "EIN not surfacing in 990 databases — likely fiscally sponsored under Samueli umbrella or small operating org under $5M revenue",
+        "assets_usd": 0,
+        "annual_giving_usd": 0,
+        "estate_phase": "",
+        "primary_wealth_source": ""
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "ionsy_score": 3,
+        "global_mindchange_score": 3,
+        "best_fit_ions_program": "IONSx biofield research positioning + 'noetic medicine' framing claim (Jonas proposed the renaming of the field at Menla Biofield Research Conference — open invitation for IONS to claim the terminology)",
+        "strong_foundation_score": 0,
+        "ionsy_rationale": "",
+        "ionsx_rationale": "",
+        "strong_foundation_rationale": "",
+        "global_mindchange_rationale": "",
+        "stated_funding_priorities": []
+      },
+      "existing_relationship": {
+        "status": "Adjacent (Menla Biofield Research Conference participant; proposed noetic medicine framing)",
+        "current_owner_at_ions": "Wahbeh + Welss",
+        "in_network_status": "Field-affinity active engagement via Menla; not yet a funded relationship",
+        "ions_giving_history": {
+          "FY20": "Not Honor Roll",
+          "FY23-FY25": "Not Honor Roll"
+        }
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "Healing Works Foundation (President)"
+        ],
+        "former_roles": [
+          "Samueli Institute (CEO 2001-2016)",
+          "NIH Office of Alternative Medicine (Director 1995-1999)"
+        ],
+        "close_collaborators": [
+          "Samueli Foundation network",
+          "SEFC partners"
+        ],
+        "boards_served": [],
+        "co_funded_with": [],
+        "direct_connections_to_active_ions_donors": [],
+        "direct_connections_to_prospects": []
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "readiness_rationale": "Jonas's institutional value is through his Samueli network and his personal authority + NIH credibility, not HWF treasury. He literally proposed 'noetic medicine' as the renaming of the field at Menla — that is an unclaimed naming asset IONS could capture. Caution: Jonas's wife died recently (per his Nov 2025 'Caregiving and Healing' essay) — approach cadence and tone need adjustment.",
+        "recommended_ask_type": "Scientific collaboration + co-authorship + endorsement of 'noetic medicine' field-framing led by IONS Discovery Lab. NOT direct grant ask from HWF.",
+        "recommended_ask_owner": "Wahbeh (scientific peer) → Welss (institutional follow-through)",
+        "recommended_ask_timing": "Q4 2026 with sensitivity to personal context",
+        "recommended_ask_size": "",
+        "risks_and_nuances": ""
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "funderscollective.org/about-us — Wayne Jonas page",
+          "Healing Works Foundation site",
+          "Menla Biofield Research Conference report"
+        ],
+        "last_refresh_date": "2026-05-15"
+      },
+      "ions_alignment_narrative": "Wayne Jonas is the integrative-medicine establishment figure SEFC connects IONS to. Former NIH OAM Director + Samueli Institute CEO + currently runs HWF. He proposed 'noetic medicine' as the renaming of the consciousness-medicine field at the Menla Biofield Research Conference — an open invitation IONS hasn't claimed. Approach is scientific (Wahbeh as peer), with appropriate gentleness about timing given his wife's recent death.",
+      "priority_weight": 0.78,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "Wahbeh writes Jonas requesting scientific collaboration conversation on 'noetic medicine' field-framing and IONS Discovery Lab's biofield research program. Sensitive timing — no first-touch sympathy framing, go to substantive collaboration with appropriate gentleness on cadence.",
+        "next_move_owner": "Wahbeh (scientific peer) → Welss",
+        "next_move_by": "Q4 2026",
+        "_seeded": false
+      },
+      "action_layer": {
+        "next_step_summary": "Wahbeh writes Jonas requesting scientific collaboration conversation on 'noetic medicine' field-framing and IONS Discove",
+        "draft_email_subject": "",
+        "draft_email_body": ""
+      }
+    },
+    {
+      "id": "Moll",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Jorge Moll MD PhD",
+        "display_name": "Jorge Moll",
+        "type": "Individual + D'Or Institute / Paradox Science Institute founder",
+        "primary_role": "Brazilian neurologist/neuroscientist; founder/Chairman D'Or Institute for Research and Education (IDOR); founder Paradox Science Institute; SEFC Partner",
+        "location": "Rio de Janeiro, Brazil",
+        "linkedin_url": ""
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "High institutional (non-US)",
+        "vehicle_note": "Non-US 990 status (Brazil entity). D'Or is one of the largest private neuroscience research institutions in Latin America. Paradox is newer Moll vehicle for 'rigorous science to frontier areas of human consciousness'.",
+        "assets_usd": 0,
+        "annual_giving_usd": 0,
+        "estate_phase": "",
+        "primary_wealth_source": ""
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "ionsy_score": 3,
+        "best_fit_ions_program": "Co-publication + scientific advisory + Latin America consciousness-research market positioning",
+        "strong_foundation_score": 0,
+        "global_mindchange_score": 0,
+        "ionsy_rationale": "",
+        "ionsx_rationale": "",
+        "strong_foundation_rationale": "",
+        "global_mindchange_rationale": "",
+        "stated_funding_priorities": []
+      },
+      "existing_relationship": {
+        "status": "Cold prospect (field-affinity)",
+        "current_owner_at_ions": "Wahbeh / Radin (scientific peers) + Welss",
+        "in_network_status": "Field-affinity cold relationship via SEFC",
+        "ions_giving_history": {
+          "FY20": "Not Honor Roll",
+          "FY23-FY25": "Not Honor Roll"
+        }
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "D'Or Institute (IDOR)",
+          "Paradox Science Institute"
+        ],
+        "former_roles": [
+          "NIH postdoc",
+          "Stanford visiting scientist"
+        ],
+        "boards_served": [],
+        "close_collaborators": [],
+        "co_funded_with": [],
+        "direct_connections_to_active_ions_donors": [],
+        "direct_connections_to_prospects": []
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_type": "Scientific collaboration + co-publication + advisory relationship. NOT direct grant ask.",
+        "recommended_ask_owner": "Radin / Wahbeh (scientific peers)",
+        "recommended_ask_timing": "FY27",
+        "readiness_rationale": "",
+        "recommended_ask_size": "",
+        "risks_and_nuances": ""
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "funderscollective.org/about-us — Jorge Moll page"
+        ],
+        "last_refresh_date": "2026-05-15"
+      },
+      "ions_alignment_narrative": "Jorge Moll is the bridge to Latin America consciousness-research market and to Stanford neuroscience. Mission overlap with IONS is exact (Paradox Science Institute mission: 'rigorous science to frontier areas of human consciousness'). Pursue via co-publication and scientific advisory, not direct grant ask.",
+      "priority_weight": 0.6,
+      "action": {
+        "stage": "identification",
+        "next_move": "Radin/Wahbeh outreach for scientific collaboration conversation; potential D'Or/IONS joint research line",
+        "next_move_owner": "Radin (scientific peer)",
+        "next_move_by": "FY27",
+        "_seeded": false
+      },
+      "action_layer": {
+        "next_step_summary": "Radin/Wahbeh outreach for scientific collaboration conversation; potential D'Or/IONS joint research line",
+        "draft_email_subject": "",
+        "draft_email_body": ""
+      }
+    },
+    {
+      "id": "JillShah",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Jill Shah",
+        "display_name": "Jill Shah",
+        "type": "Individual + Shah Charitable Foundation president",
+        "primary_role": "President Shah Charitable Foundation (EIN 81-5082563, NOT 'Shah Family Foundation' — that's a different FL/GA entity). SEFC Partner. Co-founder Center for Comprehensive Healing at BWH+MGH (Feb 2025 $10M gift). Founded Jill's List 2008 (alternative-medicine practitioner directory; sold to MindBody 2013).",
+        "location": "Boston MA",
+        "linkedin_url": ""
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Ultra High",
+        "shah_charitable_foundation_assets_usd": 85000000,
+        "shah_charitable_foundation_assets_year": "2022 (peak $92.8M 2021, $24M 2017)",
+        "primary_wealth_source": "Niraj Shah (co-founder/CEO Wayfair, Board Director of Shah Charitable Foundation)",
+        "headline_grant_feb_2025": "$10M to establish Center for Comprehensive Healing at BWH+MGH Department of Psychiatry",
+        "assets_usd": 0,
+        "annual_giving_usd": 0,
+        "estate_phase": ""
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "ionsy_score": 2,
+        "global_mindchange_score": 3,
+        "best_fit_ions_program": "Research collaboration with BWH+MGH Center for Comprehensive Healing — integrative-medicine institutional play at scale. IONS Discovery Lab + Wahbeh portfolio as scientific contribution; joint authorship on integrative-medicine outcomes papers.",
+        "strong_foundation_score": 0,
+        "ionsy_rationale": "",
+        "ionsx_rationale": "",
+        "strong_foundation_rationale": "",
+        "global_mindchange_rationale": "",
+        "stated_funding_priorities": []
+      },
+      "existing_relationship": {
+        "status": "Cold prospect with high alignment",
+        "current_owner_at_ions": "Welss directly (peer-to-peer; Jill Shah is field-expertise ally not check-writer)",
+        "in_network_status": "Not a current IONS donor; strongest direct SEFC-orbit cultivation target after EGCT",
+        "ions_giving_history": {
+          "FY20": "Not Honor Roll",
+          "FY23-FY25": "Not Honor Roll"
+        }
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "Shah Charitable Foundation (President)",
+          "Jill's List (founder, sold 2013)",
+          "MindBody Boston (runs)",
+          "Center for Comprehensive Healing at BWH+MGH (co-founder)"
+        ],
+        "boards_served": [
+          "Beth Israel Deaconess Medical Center",
+          "MFA Boston",
+          "Providence College"
+        ],
+        "spouse_role": "Niraj Shah (Wayfair) — Board Director of Shah Charitable Foundation",
+        "close_collaborators": [],
+        "co_funded_with": [],
+        "direct_connections_to_active_ions_donors": [],
+        "direct_connections_to_prospects": []
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "readiness_rationale": "v0.23 finding: The most direct SEFC-orbit vehicle for IONS to engage right now. Jill personally has 15+ years in integrative-medicine ecosystem — ally with field expertise, NOT check-writer-spouse to be courted. Feb 2025 Center for Comprehensive Healing at BWH+MGH is the institutional vehicle. Welss-to-Jill-Shah brief proposal within 60 days framed as research collaboration, NOT grant ask.",
+        "recommended_ask_size": "$250K-$500K research collaboration MOU + multi-year potential",
+        "recommended_ask_owner": "Welss directly (peer-to-peer with Jill Shah)",
+        "recommended_ask_timing": "Within 60 days (July 2026)",
+        "recommended_ask_type": "",
+        "risks_and_nuances": ""
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "ProPublica 990-PF EIN 815082563",
+          "Inside Philanthropy 2024",
+          "Center for Comprehensive Healing announcement Feb 2025",
+          "funderscollective.org/about-us"
+        ],
+        "last_refresh_date": "2026-05-15"
+      },
+      "ions_alignment_narrative": "Jill Shah is the most direct SEFC-orbit vehicle for IONS right now. The Shah Charitable Foundation Feb 2025 $10M gift established the Center for Comprehensive Healing at Brigham & Women's + Mass General Department of Psychiatry — direct integrative-medicine institutional play at scale. Jill personally has 15+ years in the ecosystem (founded Jill's List 2008, sold to MindBody 2013). Welss-to-Jill-Shah brief proposal within 60 days framed as a research-collaboration discussion with the new Center, NOT a grant ask. Cultivation register: ally with field expertise.",
+      "priority_weight": 0.93,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "Welss writes Jill Shah directly within 60 days requesting research-collaboration conversation with the Center for Comprehensive Healing. Frame: IONS Discovery Lab biofield methodology + Wahbeh portfolio contributing to integrative-medicine outcomes research. NOT a grant ask.",
+        "next_move_owner": "Welss directly",
+        "next_move_by": "July 2026",
+        "_seeded": false
+      },
+      "action_layer": {
+        "next_step_summary": "Welss writes Jill Shah directly within 60 days requesting research-collaboration conversation with the Center for Compre",
+        "draft_email_subject": "",
+        "draft_email_body": ""
+      }
+    },
+    {
+      "id": "Strong",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Winslow Strong PhD",
+        "display_name": "Winslow Strong",
+        "type": "Individual + Consciousness Foundation chair",
+        "primary_role": "Chair Consciousness Foundation (CoFo, Puerto Rico); SEFC Partner; co-founder/CTO Palo Alto Neuroscience; QRI board member",
+        "location": "Puerto Rico",
+        "linkedin_url": ""
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "High personal; researcher-philanthropist",
+        "consciousness_foundation_status": "Puerto Rico registration; different tax structure; not in US 990 search",
+        "vehicle_note": "Strong is a researcher-philanthropist, not a major dollar source. SEFC value is intellectual.",
+        "assets_usd": 0,
+        "annual_giving_usd": 0,
+        "estate_phase": "",
+        "primary_wealth_source": ""
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "ionsy_score": 3,
+        "best_fit_ions_program": "Scientific collaboration with IONS Discovery Lab; direct mission overlap (CoFo mission: 'addressing underfunding of consciousness research, democratizing access to consciousness')",
+        "strong_foundation_score": 0,
+        "global_mindchange_score": 0,
+        "ionsy_rationale": "",
+        "ionsx_rationale": "",
+        "strong_foundation_rationale": "",
+        "global_mindchange_rationale": "",
+        "stated_funding_priorities": []
+      },
+      "existing_relationship": {
+        "status": "Cold prospect (field-affinity)",
+        "current_owner_at_ions": "Radin / Wahbeh (scientific peers)",
+        "in_network_status": "Field-affinity cold relationship via SEFC",
+        "ions_giving_history": {
+          "FY20": "Not Honor Roll",
+          "FY23-FY25": "Not Honor Roll"
+        }
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "The Consciousness Foundation (CoFo, Chair)",
+          "Palo Alto Neuroscience (co-founder/CTO)"
+        ],
+        "boards_served": [
+          "Qualia Research Institute (board)",
+          "Far Out Initiative"
+        ],
+        "academic": "PhD Statistics UCSB 2011; Princeton physics undergrad",
+        "close_collaborators": [],
+        "co_funded_with": [],
+        "direct_connections_to_active_ions_donors": [],
+        "direct_connections_to_prospects": []
+      },
+      "readiness": {
+        "readiness_score": 3,
+        "recommended_ask_type": "Scientific collaboration framing, not grant. QRI/CoFo joint research line with IONS Discovery Lab on consciousness measurement methodology.",
+        "recommended_ask_owner": "Radin (scientific peer)",
+        "recommended_ask_timing": "FY27",
+        "readiness_rationale": "",
+        "recommended_ask_size": "",
+        "risks_and_nuances": ""
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "funderscollective.org/about-us — Winslow Strong page"
+        ],
+        "last_refresh_date": "2026-05-15"
+      },
+      "ions_alignment_narrative": "Winslow Strong is a researcher-philanthropist with direct mission overlap with IONS — Consciousness Foundation explicitly addresses 'underfunding of consciousness research'. Engage on scientific terms (Radin/Wahbeh collaboration framing), not grant terms.",
+      "priority_weight": 0.55,
+      "action": {
+        "stage": "identification",
+        "next_move": "Radin outreach for scientific collaboration conversation; potential CoFo/QRI/IONS joint research line",
+        "next_move_owner": "Radin (scientific peer)",
+        "next_move_by": "FY27",
+        "_seeded": false
+      },
+      "action_layer": {
+        "next_step_summary": "Radin outreach for scientific collaboration conversation; potential CoFo/QRI/IONS joint research line",
+        "draft_email_subject": "",
+        "draft_email_body": ""
+      }
+    },
+    {
+      "id": "Winsor",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Monica Winsor",
+        "display_name": "Monica Winsor",
+        "type": "Individual + multi-institutional bridge",
+        "primary_role": "VP Synergos Institute; Director and Governor William H. Donner Foundation ($201M) + Donner Canadian Foundation; SEFC Partner; chair Batonga Foundation; chair Ketamine Research Foundation; founder Center for Natural Intelligence NYC; advisory board (former chair) Garrison Institute; founding vice chair Women Moving Millions",
+        "location": "New York NY",
+        "linkedin_url": ""
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Ultra High institutional",
+        "primary_wealth_source": "Donner family multi-generational philanthropic system (US Donner $201M + Donner Canadian $100M+ aggregate historical)",
+        "vehicle_note": "Monica Winsor is the bridge across the entire Donner family philanthropic system AND into SEFC + Synergos + Garrison.",
+        "assets_usd": 0,
+        "annual_giving_usd": 0,
+        "estate_phase": ""
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 2,
+        "global_mindchange_score": 3,
+        "strong_foundation_score": 3,
+        "best_fit_ions_program": "Synergos GPC Spiritual Civilization Affinity Group pathway + Garrison Institute connection + Donner foundation cultivation",
+        "ionsy_score": 0,
+        "ionsy_rationale": "",
+        "ionsx_rationale": "",
+        "strong_foundation_rationale": "",
+        "global_mindchange_rationale": "",
+        "stated_funding_priorities": []
+      },
+      "existing_relationship": {
+        "status": "Cold prospect with extraordinary institutional reach",
+        "current_owner_at_ions": "Welss + Karen (Synergos GPC pursuit already in v0.22 queue)",
+        "in_network_status": "Field-affinity cold relationship via SEFC; multiple parallel institutional bridges",
+        "ions_giving_history": {
+          "FY20": "Not Honor Roll",
+          "FY23-FY25": "Not Honor Roll"
+        }
+      },
+      "network_position": {
+        "founded_or_chairs": [
+          "Synergos Institute (VP)",
+          "Batonga Foundation (Chair)",
+          "Ketamine Research Foundation (Chair)",
+          "Center for Natural Intelligence NYC (Founder)",
+          "Women Moving Millions (founding vice chair)",
+          "Inspired Philanthropy Group (co-founder)"
+        ],
+        "boards_served": [
+          "William H. Donner Foundation (Director and Governor)",
+          "Donner Canadian Foundation (board)",
+          "Garrison Institute (advisory, former chair)"
+        ],
+        "interpretive_note": "Bridges that converge in one person: Donner US ↔ Donner Canada ↔ SEFC ↔ Synergos ↔ Garrison ↔ Women Moving Millions ↔ Inspired Philanthropy Group. Highest network-connectivity prospect in the entire IONS extended map.",
+        "close_collaborators": [],
+        "co_funded_with": [],
+        "direct_connections_to_active_ions_donors": [],
+        "direct_connections_to_prospects": []
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "recommended_ask_type": "Multi-path: (1) Synergos GPC Spiritual Civilization Affinity Group invitation via Winsor's VP role; (2) Donner Foundation grant cultivation via her trustee role; (3) Garrison Institute collaboration. NOT a single grant ask.",
+        "recommended_ask_owner": "Welss + Karen via dual paths: Winsor formal (Synergos VP) + Yotopoulos warm intro (SEFC partner overlap)",
+        "recommended_ask_timing": "2026-2027 — long-cycle multi-touch cultivation",
+        "readiness_rationale": "",
+        "recommended_ask_size": "",
+        "risks_and_nuances": ""
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "funderscollective.org/about-us — Monica Winsor page",
+          "ProPublica 990-PF EIN 231611346 Donner",
+          "Synergos Institute leadership page"
+        ],
+        "last_refresh_date": "2026-05-15"
+      },
+      "ions_alignment_narrative": "Monica Winsor is the institutional bridge into Synergos GPC SCA Group (v0.22 flagged as open queue item). VP of Synergos + Donner Foundation trustee + Garrison advisory + SEFC partner. v0.23 finding: dual warm path now available — Winsor formal (Synergos VP) + Yotopoulos direct (already inside Synergos GPC SCA ecosystem from his 2020 co-presentation with Walker, Lorenzo Cohen, Elliott Donnelley, Peggy Dulany on Energy Healing).",
+      "priority_weight": 0.88,
+      "action": {
+        "stage": "cultivation",
+        "next_move": "Activate dual-path Synergos approach: (1) Welss + Karen request Synergos GPC SCA Group presentation slot via Winsor's VP role formally; (2) Welss separately asks Yotopoulos for warm-intro support to Winsor given SEFC partner overlap. Run in parallel.",
+        "next_move_owner": "Welss + Karen (formal); Welss (via Yotopoulos for warm intro)",
+        "next_move_by": "Q4 2026",
+        "_seeded": false
+      },
+      "action_layer": {
+        "next_step_summary": "Activate dual-path Synergos approach: (1) Welss + Karen request Synergos GPC SCA Group presentation slot via Winsor's VP",
+        "draft_email_subject": "",
+        "draft_email_body": ""
+      }
+    },
+    {
+      "id": "Leibsohn",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "David Leibsohn",
+        "display_name": "David Leibsohn",
+        "type": "Individual + SEFC Managing Director",
+        "primary_role": "Managing Director and Co-Founder Subtle Energy Funders Collective. Runs SEFC day-to-day. Operational gatekeeper for any SEFC-orbit institutional engagement.",
+        "location": "California",
+        "linkedin_url": ""
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "N/A — operational role, not capital source",
+        "vehicle_note": "Leibsohn is the person Karen needs to know for SEFC-orbit access. JD/MBA Georgetown magna cum laude. Background: Ygrene Energy Fund SVP Business Development; GPS data startup founder; Excite@Home corporate development; Wilson Sonsini corporate attorney. Early advisor to Transformative Technology Conference, Consciousness Hacking, Shift Network. Co-founder Elevate Humanity Summit.",
+        "assets_usd": 0,
+        "annual_giving_usd": 0,
+        "estate_phase": "",
+        "primary_wealth_source": ""
+      },
+      "strategic_alignment_ions": {
+        "best_fit_ions_program": "Operational gateway to SEFC-orbit access — Leibsohn knows the partners, runs the convenings, gates the invitations",
+        "ionsy_score": 0,
+        "ionsx_score": 0,
+        "strong_foundation_score": 0,
+        "global_mindchange_score": 0,
+        "ionsy_rationale": "",
+        "ionsx_rationale": "",
+        "strong_foundation_rationale": "",
+        "global_mindchange_rationale": "",
+        "stated_funding_priorities": []
+      },
+      "existing_relationship": {
+        "status": "Cold prospect (operational, not capital)",
+        "current_owner_at_ions": "Karen Renfroe (working-level relationship to develop)",
+        "in_network_status": "Not yet engaged at working level",
+        "ions_giving_history": {
+          "FY20": "Not Honor Roll",
+          "FY23-FY25": "Not Honor Roll"
+        }
+      },
+      "network_position": {
+        "role_at_sefc": "Managing Director + Co-Founder (with Yotopoulos and Walker)",
+        "close_collaborators": [
+          "Yotopoulos (co-founder)",
+          "Walker (co-founder)",
+          "All SEFC partners"
+        ],
+        "founded_or_chairs": [],
+        "boards_served": [],
+        "co_funded_with": [],
+        "direct_connections_to_active_ions_donors": [],
+        "direct_connections_to_prospects": []
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "recommended_ask_type": "Working-level relationship development. Karen meets Leibsohn before Welss-Yotopoulos institutional conversation, so the operational side is warm when the institutional side lands.",
+        "recommended_ask_owner": "Karen Renfroe directly (operational peer)",
+        "recommended_ask_timing": "Q2-Q3 2026 (precede Welss-Yotopoulos)",
+        "readiness_rationale": "",
+        "recommended_ask_size": "",
+        "risks_and_nuances": ""
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "funderscollective.org/about-us — David Leibsohn page"
+        ],
+        "last_refresh_date": "2026-05-15"
+      },
+      "ions_alignment_narrative": "Leibsohn is SEFC's operational gatekeeper — the person who runs the day-to-day, gates partner invitations, and curates the convenings. v0.22 didn't document him. For IONS to access SEFC orbit successfully, Karen Renfroe should develop a working-level relationship with Leibsohn BEFORE Welss writes Yotopoulos at institutional altitude. That way the operational side is warm when the institutional side lands.",
+      "priority_weight": 0.75,
+      "action": {
+        "stage": "working_level_relationship_development",
+        "next_move": "Karen reaches out to Leibsohn for introductory call about SEFC research-program landscape and how IONS Discovery Lab's biofield work fits. Working-level relationship, no ask attached. Precedes Welss-Yotopoulos institutional conversation by 4-8 weeks.",
+        "next_move_owner": "Karen Renfroe directly",
+        "next_move_by": "Q2-Q3 2026",
+        "_seeded": false
+      },
+      "action_layer": {
+        "next_step_summary": "Karen reaches out to Leibsohn for introductory call about SEFC research-program landscape and how IONS Discovery Lab's b",
+        "draft_email_subject": "",
+        "draft_email_body": ""
+      }
+    },
+    {
+      "id": "Yotopoulos",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "Jason Yotopoulos",
+        "display_name": "Jason Yotopoulos",
+        "type": "Individual + Emerald Gate CEO + SEFC co-founder",
+        "primary_role": "CEO and Trustee Emerald Gate Charitable Trust ($454K total comp 2024); SEFC co-founder; operational decision-maker for the entire EGCT/SEFC structure",
+        "location": "Bay Area CA",
+        "linkedin_url": ""
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Ultra High personal",
+        "primary_wealth_source": "Mach49 sale to Next 15 August 2020 ($18M base; $300M earnout cap announced Feb 2022 after a $400M+ five-year contract; current Next 15 carrying value $91.2M)",
+        "personal_foundation_status": "No standalone Yotopoulos personal foundation surfaces in 990 search — personal philanthropy channel runs through EGCT operational role and SEFC co-founder role",
+        "irc_4941_constraint": "As EGCT CEO + Trustee, Yotopoulos is a disqualified person under IRC §4941. Material capital contributions from him to EGCT would trigger self-dealing excise taxes. Structurally rules him out as material capital contributor — he is operational decision-maker, Dominik is wealth source.",
+        "assets_usd": 0,
+        "annual_giving_usd": 0,
+        "estate_phase": ""
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "global_mindchange_score": 2,
+        "best_fit_ions_program": "Institutional partnership level — Welss to Yotopoulos as peer-CEO conversation about Exceptional Healer Study continuation + biofield-oncology line continuing MD Anderson Scientific Reports April 2026 paper",
+        "ionsy_score": 0,
+        "strong_foundation_score": 0,
+        "ionsy_rationale": "",
+        "ionsx_rationale": "",
+        "strong_foundation_rationale": "",
+        "global_mindchange_rationale": "",
+        "stated_funding_priorities": []
+      },
+      "existing_relationship": {
+        "status": "Active institutional research partnership (via EGCT Exceptional Healer Study)",
+        "current_owner_at_ions": "Welss as peer-CEO",
+        "in_network_status": "Already in the room as a co-publication research partner via EGCT — Exceptional Healer Study is a flagship 'Published' project on EGCT's own website with 7 peer-reviewed publications",
+        "ions_giving_history": {
+          "FY20": "Not Honor Roll",
+          "FY23-FY25": "Not Honor Roll"
+        }
+      },
+      "network_position": {
+        "co_founded": [
+          "Emerald Gate Charitable Trust (CEO + Trustee)",
+          "Subtle Energy Funders Collective (co-founder)"
+        ],
+        "synergos_inside": "Co-presented with Walker, Lorenzo Cohen (MD Anderson), Elliott Donnelley, Peggy Dulany on Energy Healing field-building at Synergos virtual convening 2020. Already inside Synergos GPC SCA Group ecosystem.",
+        "mach49_vindication": "2022 economic-torts lawsuit against Linda Yates, Russ Lampert et al settled with prejudice under seal. Independently corroborated June 25 2025 when Next 15 announced same individuals terminated for 'potential serious misconduct' and matter referred to law enforcement.",
+        "founded_or_chairs": [],
+        "boards_served": [],
+        "close_collaborators": [],
+        "co_funded_with": [],
+        "direct_connections_to_active_ions_donors": [],
+        "direct_connections_to_prospects": []
+      },
+      "readiness": {
+        "readiness_score": 5,
+        "readiness_rationale": "v0.23 highest-priority finding: Yotopoulos is the institutional entry-point for the entire SEFC-orbit. Welss writes him as peer-CEO at institutional-partnership altitude. He invites Welss into a Dominik conversation at the closing moment. He is also a parallel warm path into Synergos (he is already inside the GPC SCA ecosystem from his 2020 co-presentation). Karen Renfroe should NOT be writing Yotopoulos at working level — that crowds the altitude.",
+        "recommended_ask_type": "Institutional research partnership — Exceptional Healer Study continuation + biofield-oncology line. Multi-year program-related $1.5M-$3M / 3 years. Frame as continuing a co-branded research portfolio, NOT a grant renewal ask.",
+        "recommended_ask_owner": "Welss directly as peer-CEO",
+        "recommended_ask_timing": "Q3 2026",
+        "recommended_ask_size": "",
+        "risks_and_nuances": ""
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "emeraldgatefoundation.org — team page",
+          "funderscollective.org/about-us — Jason Yotopoulos page",
+          "EGCT 990-PF EIN 476977596",
+          "Santa Clara Case 22CV399097 docket + Next 15 June 2025 press release"
+        ],
+        "last_refresh_date": "2026-05-15"
+      },
+      "ions_alignment_narrative": "Jason Yotopoulos is the highest-priority single relationship in the entire v0.23 SEFC-orbit map. He is the operational decision-maker for EGCT, the SEFC co-founder, the parallel warm path into Synergos, and the institutional peer to Welss. v0.22's framing of him at working-level (Karen+Yotopoulos) was at too low an altitude — this is a peer-CEO conversation. The IONS Exceptional Healer Study + MD Anderson Scientific Reports April 2026 paper is the credentialing asset the conversation rests on. He invites Welss into a Dominik conversation at the closing moment, not at the entry.",
+      "priority_weight": 0.98,
+      "action": {
+        "stage": "institutional_partnership_pursuit",
+        "next_move": "Welss writes Yotopoulos Q3 2026 as peer-CEO requesting institutional-partnership conversation about Exceptional Healer Study continuation + biofield-oncology line continuing the MD Anderson Scientific Reports paper. Frame: continuing co-branded research portfolio. Karen Renfroe runs working-level cultivation underneath via Leibsohn.",
+        "next_move_owner": "Welss directly",
+        "next_move_by": "Q3 2026",
+        "_seeded": false
+      },
+      "action_layer": {
+        "next_step_summary": "Welss writes Yotopoulos Q3 2026 as peer-CEO requesting institutional-partnership conversation about Exceptional Healer S",
+        "draft_email_subject": "",
+        "draft_email_body": ""
+      }
+    },
+    {
+      "id": "Dominik",
+      "node_kind": "person_focus",
+      "identity": {
+        "full_name": "David C. Dominik",
+        "display_name": "David Dominik",
+        "type": "Individual + Emerald Gate settlor/Trustee + Golden Gate Capital co-founder",
+        "primary_role": "Settlor and Trustee Emerald Gate Charitable Trust (IRS legal entity name: 'EMERALD GATE CHARITABLE TRUST DAVID C DOMINIK TTEE'). Co-founder, President, CIO, Managing Director Golden Gate Capital. Former IONS Board member through FY20.",
+        "location": "Jackson WY (Wyoming dynasty trust domicile)",
+        "linkedin_url": ""
+      },
+      "capacity": {
+        "wealth_or_assets_tier": "Ultra High",
+        "primary_wealth_source": "Golden Gate Capital ($15B AUM peak, $12.2B March 2023, founded by Dominik 2000 after 10 years as Bain Capital MD)",
+        "documented_personal_liquidity": "SEC Form 4 CIK 0001211590: $638.9M cashed out from Herbalife in 2011 alone (34.3M shares). Aggregate $640M+ across 2005-2018. Estimated net worth excluding GGC carry: $660M-$1.43B.",
+        "cumulative_egct_contributions_2015_2024_usd": 187200000,
+        "founders_circle_status": "Edgar Mitchell Founders Circle ($1M+ lifetime IONS giving)",
+        "assets_usd": 0,
+        "annual_giving_usd": 0,
+        "estate_phase": ""
+      },
+      "strategic_alignment_ions": {
+        "ionsx_score": 3,
+        "best_fit_ions_program": "Closing-moment capital commitment for multi-year institutional research partnership at $1.5M-$3M / 3 years and beyond; capital-campaign anchor candidate $5M-$10M",
+        "ionsy_score": 0,
+        "strong_foundation_score": 0,
+        "global_mindchange_score": 0,
+        "ionsy_rationale": "",
+        "ionsx_rationale": "",
+        "strong_foundation_rationale": "",
+        "global_mindchange_rationale": "",
+        "stated_funding_priorities": []
+      },
+      "existing_relationship": {
+        "status": "Edgar Mitchell Founders Circle member + former IONS Board through FY20 (off board by FY23)",
+        "current_owner_at_ions": "Welss + Brophy — but Welss does NOT cold-write Dominik. Yotopoulos invites Welss into the Dominik conversation at closing moment.",
+        "in_network_status": "Founders Circle + Board alumnus; relationship constraints removed since off-board",
+        "off_board_interpretation": "Dominik may have stewarded his own giving down during board tenure to avoid governance optics. Now off board, the constraint is removed.",
+        "ions_giving_history": {
+          "FY20": "Not Honor Roll",
+          "FY23-FY25": "Not Honor Roll"
+        }
+      },
+      "network_position": {
+        "co_founded": [
+          "Golden Gate Capital (2000)",
+          "Emerald Gate Charitable Trust (2015)"
+        ],
+        "ggc_emerald_gate_naming_overlap": [
+          "Emerald Gate Credit Fund LLC (GGC-managed)",
+          "Emerald Gate Equities Portfolio LLC (GGC-managed)",
+          "Emerald Gate Treasury Fund LLC (GGC-managed)"
+        ],
+        "trustee_overlap": "Three of four EGCT trustees are GGC-affiliated: Dominik (co-founder), Davies (EVP, ex-PwC partner who advised GGC for a decade), Yotopoulos (CEO). Only Shahroody (added 2023) lacks documented GGC affiliation.",
+        "wyoming_domicile_interpretation": "Jackson WY chosen for tax/estate planning (no state income tax, dynasty trust laws, asset-protection statutes). Multi-decade horizon, multi-generational intent. Strategic ask framed as multi-decade institutional partnership, not one-time grant.",
+        "founded_or_chairs": [],
+        "boards_served": [],
+        "close_collaborators": [],
+        "co_funded_with": [],
+        "direct_connections_to_active_ions_donors": [],
+        "direct_connections_to_prospects": []
+      },
+      "readiness": {
+        "readiness_score": 4,
+        "readiness_rationale": "Welss does NOT cold-write Dominik directly (v0.22 architecture error — corrected in v0.23). The corporate-philanthropy architecture is: Yotopoulos is operational entry (Welss-as-peer-CEO), Dominik is closing-moment capital commitment. Yotopoulos invites Welss into a Dominik conversation AFTER the institutional partnership has matured.",
+        "recommended_ask_size": "$1.5M-$3M anchor + multi-decade institutional partnership potential; capital-campaign anchor candidate $5M-$10M for founding-tier major center",
+        "recommended_ask_owner": "Welss + Brophy (closing-moment role; entered via Yotopoulos invitation)",
+        "recommended_ask_timing": "Q4 2026 / Q1 2027 — sequenced after Welss-Yotopoulos institutional conversation matures",
+        "recommended_ask_type": "",
+        "risks_and_nuances": ""
+      },
+      "provenance": {
+        "confidence_overall": "Verified",
+        "sources": [
+          "EGCT 990-PF EIN 476977596 (legal entity name)",
+          "SEC EDGAR Form 4 CIK 0001211590 (Herbalife disposals)",
+          "Golden Gate Capital private fund disclosures",
+          "IONS Annual Reports FY17-FY25 (Founders Circle)"
+        ],
+        "last_refresh_date": "2026-05-15"
+      },
+      "ions_alignment_narrative": "David Dominik is the wealth-source decision-maker behind Emerald Gate Charitable Trust — the IRS legal entity name itself is 'EMERALD GATE CHARITABLE TRUST DAVID C DOMINIK TTEE'. v0.22 pointed Welss + Brophy directly at Dominik; v0.23 corrects this: for corporate-philanthropy vehicles of this structure (PE founder + named-trustee trust + operational CEO), the correct architecture is Welss-to-Yotopoulos at institutional altitude, then Yotopoulos invites Welss into a Dominik conversation at the closing moment. Dominik is the closing-moment senior trustee, not the cold entry-point. The Wyoming dynasty-trust domicile signals multi-decade, multi-generational intent — frame as institutional partnership, not one-time grant. Documented personal liquidity ($640M+ Herbalife disposals 2005-2018) and cumulative EGCT contributions ($187.2M 2015-2024) mean Dominik has the wealth to anchor a $5M-$10M capital-campaign founding gift if the institutional partnership matures right.",
+      "priority_weight": 0.95,
+      "action": {
+        "stage": "closing_moment_role",
+        "next_move": "Sequenced AFTER Welss-Yotopoulos institutional conversation matures (Q3 2026 → Q4 2026). Welss enters Dominik conversation via Yotopoulos invitation, not cold-written. Frame: multi-decade institutional partnership and potential founding-tier capital-campaign anchor commitment.",
+        "next_move_owner": "Welss + Brophy (closing-moment role, entered via Yotopoulos invitation)",
+        "next_move_by": "Q4 2026 / Q1 2027",
+        "_seeded": false
+      },
+      "action_layer": {
+        "next_step_summary": "Sequenced AFTER Welss-Yotopoulos institutional conversation matures (Q3 2026 → Q4 2026). Welss enters Dominik conversati",
+        "draft_email_subject": "",
+        "draft_email_body": ""
+      }
+    }
+  ]
+}

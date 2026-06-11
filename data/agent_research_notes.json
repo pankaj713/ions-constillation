@@ -1,0 +1,311 @@
+{
+  "schema_version": "1.0",
+  "compiled": "2026-05-14",
+  "source_note": "All data from public sources: 990 filings (ProPublica), organization websites, news articles, Wikipedia. No Schedule B donor identity data.",
+  "agents": [
+    {
+      "id": "Welss",
+      "name": "Claudia Welss",
+      "role": "Board Chair & Interim CEO",
+      "category": "network_node",
+      "salary_at_ions": 300000,
+      "salary_year": "FY24",
+      "personal_giving_capacity": "moderate (impact investor scale)",
+      "publicly_named_beneficiaries": [
+        "World Future Coin",
+        "HeartMath Global Coherence Initiative (board, advisor, funder)",
+        "Flow Genome Project",
+        "Foundation for Conscious Evolution (former board)",
+        "Space for Humanity (board)",
+        "NEXUS Global Invest in Yourself Working Group (founding chair)",
+        "Edgar Mitchell Overview Effect VR Experience (executive producer)"
+      ],
+      "self_descriptor": "citizen scientist, impact investor and philanthropist",
+      "wealth_signals": [
+        "former UC Berkeley Haas faculty director (academic)",
+        "self-described impact investor",
+        "multi-decade board service across consciousness-aligned nonprofits"
+      ],
+      "highest_leverage_use": "convening and network-bridging; opening doors at NEXUS Global, Space for Humanity, HeartMath events",
+      "what_NOT_to_do": "Don't pitch her as a major-gifts donor; her capital is now also tied to IONS payroll",
+      "warm_paths_she_opens": ["NEXUS Global delegations", "HeartMath co-events", "Space for Humanity events", "Evolutionary Leaders Circle"]
+    },
+    {
+      "id": "Brophy",
+      "name": "Thomas Brophy",
+      "role": "President (since March 2024)",
+      "category": "scientific_credibility",
+      "salary_at_ions": null,
+      "salary_year": "TBD in FY25 990",
+      "personal_giving_capacity": "low (faculty-level)",
+      "publicly_named_beneficiaries": [],
+      "self_descriptor": "physicist",
+      "wealth_signals": ["former CIHS President", "Society for Consciousness Studies President", "NASA Voyager/Cassini science work"],
+      "highest_leverage_use": "credibility passport for science-aligned funders (Templeton, BIAL, federal grants, CEQUAL); co-present at major institutional pitches",
+      "what_NOT_to_do": "Don't pitch him as a donor",
+      "warm_paths_he_opens": ["CIHS network", "Society for Consciousness Studies", "Hal Puthoff / UAP-aligned science network", "NASA science alumni"]
+    },
+    {
+      "id": "Wahbeh",
+      "name": "Helané Wahbeh",
+      "role": "Director of Research",
+      "category": "scientific_credibility",
+      "salary_at_ions": 143094,
+      "salary_year": "FY24 (incl retirement)",
+      "personal_giving_capacity": "low (faculty-level)",
+      "publicly_named_beneficiaries": [],
+      "self_descriptor": "naturopathic physician, clinical researcher",
+      "wealth_signals": [],
+      "research_funding_history": [
+        {
+          "funder": "NIH",
+          "grant": "VET-MIND study (meditation for veterans with PTSD)",
+          "amount_estimated": "$300K-$1.5M typical NIH range",
+          "amount_disclosed": null,
+          "note": "NIH funding for parapsychology-adjacent research is rare and validates federal credibility"
+        },
+        {
+          "funder": "BIAL Foundation",
+          "grant": "Mind2Mind (telepathy/telesomatic) program",
+          "amount_estimated": "€40K-€150K BIAL typical cycle",
+          "amount_disclosed": null
+        }
+      ],
+      "credentials": [
+        "ND from National University of Natural Medicine",
+        "MCR from OHSU",
+        "Adjunct Assistant Professor, Dept of Neurology, OHSU (since 2006)",
+        "President, Parapsychological Association",
+        "Two post-doctoral research fellowships"
+      ],
+      "highest_leverage_use": "PI on every restricted research ask to mainstream-science funders (NIH, NSF, BIAL, TWCF, JTF)",
+      "warm_paths_she_opens": ["BIAL Foundation (multi-year)", "Bedari Foundation (Bedi on Science Committee)", "OHSU faculty/admin", "Parapsychological Association membership"]
+    },
+    {
+      "id": "Radin",
+      "name": "Dean Radin",
+      "role": "Chief Scientist",
+      "category": "scientific_credibility",
+      "salary_at_ions": null,
+      "salary_year": "below $100K threshold in recent 990s",
+      "personal_giving_capacity": "low (author income)",
+      "publicly_named_beneficiaries": [],
+      "self_descriptor": "scientist, author",
+      "wealth_signals": ["multiple bestseller book royalties"],
+      "research_funding_history": [
+        {
+          "funder": "BIAL Foundation",
+          "grant": "Psi, Nonlocality and Entangled Photons",
+          "amount_estimated": "€40K-€150K BIAL cycle",
+          "amount_disclosed": null
+        },
+        {
+          "funder": "BIAL Foundation",
+          "grant": "Genetics of Psychic Ability (with Yount, Nolan/Stanford)",
+          "amount_estimated": null,
+          "amount_disclosed": null
+        }
+      ],
+      "books_funding_ions_via_royalties": ["Entangled Minds", "The Conscious Universe", "Real Magic", "Supernormal"],
+      "highest_leverage_use": "longest BIAL relationship in the org; warmest path for BIAL renewal/expansion; Stanford bridge via Garry Nolan",
+      "warm_paths_he_opens": ["BIAL Foundation (decades-long)", "Garry Nolan (Stanford, UAP-adjacent)", "Hal Puthoff", "SETI-aligned scientists"]
+    },
+    {
+      "id": "Renfroe",
+      "name": "Karen Renfroe",
+      "role": "Major Gift Officer",
+      "category": "operational",
+      "salary_at_ions": null,
+      "salary_year": "below $100K threshold",
+      "personal_giving_capacity": "n/a (staff)",
+      "highest_leverage_use": "tool user; executes cultivation strategy across all other agents' relationships",
+      "warm_paths_she_opens": ["all donor relationships managed through her workflow"]
+    },
+    {
+      "id": "APEI",
+      "name": "APEI Consultant",
+      "role": "Advancement and Philanthropic Engagement Initiative",
+      "category": "operational",
+      "salary_at_ions": "Autónomo consulting basis",
+      "personal_giving_capacity": "n/a (consultant)",
+      "highest_leverage_use": "system designer for cultivation infrastructure (CRM/UTM, paid-media, Webinar-to-Warm-Handoff cycle, Director of Advancement job spec, CFO job spec)",
+      "warm_paths_he_opens": ["LightEn (1-hop direct, warmest external path in dataset)"]
+    },
+    {
+      "id": "Gober",
+      "name": "Mark Gober",
+      "role": "Board Director (since 2019)",
+      "category": "platform_amplifier",
+      "salary_at_ions": 0,
+      "personal_giving_capacity": "moderate",
+      "publicly_named_beneficiaries": [],
+      "wealth_signals": [
+        "Partner, Sherpa Technology Group (Silicon Valley advisory)",
+        "Princeton magna cum laude (economics)",
+        "Former investment banking analyst, New York",
+        "Royalty income from 7-book Upside Down series"
+      ],
+      "platform_value": [
+        "7 books in consciousness/UFO/medicine space (IPPY award)",
+        "Where Is My Mind? podcast",
+        "Board of SoWE (School of Wholeness and Enlightenment)"
+      ],
+      "highest_leverage_use": "media amplification + SoWE/LightEn ecosystem bridging; cultivation of contrarian-curious tech wealth, PSFC overlap",
+      "match_caveat": "later books take heterodox positions (anti-Great Reset, vaccine-skeptical, germ-theory-skeptical); strong fit for UAP/NHI audience and libertarian-curious wealth, less fit for mainstream-science funders like TWCF/JTF",
+      "warm_paths_he_opens": ["LightEn (via SoWE board)", "SoWE NC Center", "Beyond Words / consciousness-publishing ecosystem"]
+    },
+    {
+      "id": "Khamisa",
+      "name": "Azim Khamisa",
+      "role": "Board Vice Chair",
+      "category": "network_bridge",
+      "salary_at_ions": 0,
+      "personal_giving_capacity": "moderate (35-45 yr investment banking career; La Jolla CA resident)",
+      "publicly_named_beneficiaries": [
+        "Tariq Khamisa Foundation (founder, takes $0 compensation; $800K-$1M revenue org)"
+      ],
+      "tkf_financials_recent": {
+        "ein": "33-0688465",
+        "fy2024": { "revenue": 803307, "expenses": 1046684, "net_assets": 458244 },
+        "fy2023": { "revenue": 861333, "expenses": 827900, "net_assets": 691001 },
+        "fy2022": { "revenue": 684994, "expenses": 701766 },
+        "fy2021": { "revenue": 1036520, "expenses": 930009, "note": "PPP-era peak" }
+      },
+      "recognition": [
+        "National Crime Victims Special Community Service Award (President Clinton)",
+        "California Peace Prize (California Wellness Foundation)",
+        "Spoken alongside Desmond Tutu, Dalai Lama, Ted Koppel"
+      ],
+      "highest_leverage_use": "peace/forgiveness network access (Dalai Lama legacy, Tutu legacy); event co-positioning; not personal mega-checks",
+      "natural_initiative_fits": ["Convening Pipeline", "Mind2Mind/Telesomatic (relational psi)", "Esoteric Traditions / Siddhis"],
+      "warm_paths_he_opens": ["Dalai Lama / Mind & Life network", "Tariq Khamisa Foundation donor base", "restorative justice / peace funding circles", "California Wellness Foundation"]
+    },
+    {
+      "id": "Cohn",
+      "name": "Richard Cohn",
+      "role": "Board Secretary",
+      "category": "platform_amplifier",
+      "salary_at_ions": 0,
+      "personal_giving_capacity": "high (multi-decade publishing wealth)",
+      "wealth_signals": [
+        "Founder & President, Beyond Words Publishing (1983)",
+        "Published The Secret (Rhonda Byrne) — 30M+ copies sold worldwide",
+        "Co-publishing agreement with Atria Books / Simon & Schuster",
+        "Stanford undergrad + Johns Hopkins SAIS masters",
+        "Family sold Cohn Bros. furniture business 1982 (seed capital for Beyond Words)",
+        "Nine grandchildren (multi-generational succession)"
+      ],
+      "publicly_named_beneficiaries": [],
+      "notable_publications_authored_via_beyond_words": [
+        "Masaru Emoto - Hidden Messages in Water",
+        "John Gray - Men, Women and Relationships (1990)",
+        "Dr. Jerry Jampolsky - Forgiveness: The Greatest Healer"
+      ],
+      "highest_leverage_use": "co-publishing IONS content (books, audio, film); Atria/S&S distribution-network co-funded initiatives; mind-body-spirit author network",
+      "natural_initiative_fits": ["Convening Pipeline (media co-investment)", "AI-Assisted Mapping (educational/publishing infrastructure)"],
+      "next_generation_note": "9 grandchildren = multi-generational wealth transfer in motion; cultivate younger Cohn family members alongside Richard",
+      "warm_paths_he_opens": ["Simon & Schuster / Atria Books", "Beyond Words mind-body author network", "Rhonda Byrne / The Secret ecosystem", "film/media distribution channels"]
+    },
+    {
+      "id": "Yampolsky",
+      "name": "Paulina Yampolsky",
+      "role": "Board Director",
+      "category": "legacy_transformational",
+      "salary_at_ions": 0,
+      "personal_giving_capacity": "transformational",
+      "family_legacy_context": {
+        "father": "Paul N. Temple (IONS co-founder 1973 with Edgar Mitchell)",
+        "mother": "Diane Temple (current IONS Life Director, still active on the board)",
+        "father_death_year": 2019,
+        "estate_status": "in distribution phase post-2019 — classic major-gift cultivation window"
+      },
+      "family_giving_footprint": [
+        "IONS — primary co-founder funder for ~46 years (1973-2019)",
+        "Temple Awards for Creative Altruism (1989 founding gift, ongoing endowment)",
+        "International Foundation (interfaith)",
+        "neuroscience research",
+        "private citizen diplomacy for US-Soviet peace (Cold War era)"
+      ],
+      "wealth_signals": [
+        "Paul Temple originally described as 'investor' in IONS founding records",
+        "Multi-decade sustained giving suggests $30M-$100M+ family-foundation-scale wealth",
+        "Senator Claiborne Pell called Paul Temple 'the most truly good man I know'"
+      ],
+      "highest_leverage_use": "THE TRANSFORMATIONAL CULTIVATION OPPORTUNITY ON THE BOARD. Multi-generational legacy + post-death estate window + active board seat + UAP/NHI initiative directly tied to Edgar Mitchell origin story (which Paul Temple co-founded with)",
+      "ideal_ask_structure": "Major legacy/naming initiative: Temple-family-named endowment or center around UAP/NHI consciousness research, OR expansion of Temple Awards endowment, OR Temple-named research professorship",
+      "ask_range": "$1M-$10M+",
+      "natural_initiative_fits": ["UAP/NHI Consciousness Initiative (DEAD-CENTER fit)", "any Edgar-Mitchell-legacy-framed initiative"],
+      "coordinated_cultivation": "Mother Diane Temple still alive as Life Director — multi-generational coordinated cultivation possible. A Temple-named multi-generational naming gift can leverage both lives.",
+      "priority_rank": "HIGHEST PRIORITY FY26 transformational ask"
+    },
+    {
+      "id": "Shores",
+      "name": "Rusty Shores",
+      "role": "Director of Operations",
+      "category": "operational",
+      "salary_at_ions": null,
+      "personal_giving_capacity": "n/a (staff)",
+      "highest_leverage_use": "internal operations + analytics infrastructure (Webinar-to-Warm-Handoff cycle, CRM/UTM data)",
+      "warm_paths_he_opens": ["internal cross-departmental coordination"]
+    }
+  ],
+  "supporting_context": {
+    "ions_990_financials": {
+      "ein": "23-7236986",
+      "fy2024": { "revenue": 4320931, "contributions": 2143733, "expenses": 3175633, "net_assets": 18298519, "investment_income": 1944212 },
+      "fy2023": { "revenue": 5361289, "contributions": 4075687, "expenses": 3610990, "net_assets": 17153221 },
+      "fy2022": { "revenue": 12874224, "contributions": 2490730, "note": "FY22 includes $9.1M one-time gain from EarthRise campus sale" },
+      "fy2021": { "revenue": 4201204, "contributions": 2806165, "expenses": 3844915, "net_assets": 6404843 },
+      "fy2020": { "revenue": 5355912, "contributions": 3302279, "expenses": 4969849, "net_assets": 6048554 },
+      "fy2019": { "revenue": 5712024, "contributions": 2584346, "expenses": 5698747, "net_assets": 5662491 }
+    },
+    "investment_income_share_of_revenue": "45% in FY24 — unusual for $3-4M nonprofit; reflects EarthRise sale proceeds invested",
+    "annual_contributions_range": "$2.1M-$4.1M over last 6 fiscal years",
+    "strategic_kis_total_unfunded_ask": "approximately $9.5M-$23M cumulative across 22 KIs"
+  },
+  "key_non_agent_donors_for_context": {
+    "OBryant": {
+      "name": "Linda G. O'Bryant",
+      "role": "Board Director (until 2024 rotation)",
+      "named_gift": "Linda G. O'Bryant Noetic Sciences Research Prize",
+      "annual_value": 100000,
+      "years_running": 3,
+      "cumulative_given_via_prize": 300000,
+      "note": "Established the prize in IONS's 50th year (2023); IONS member since 1980s; only publicly-disclosed recurring named gift on the IONS board",
+      "naming_pattern": "annual prize structure — sustainable; suggests trust-based recurring giving capacity"
+    },
+    "Zimmer": {
+      "name": "George Zimmer (former board)",
+      "role": "Long-time IONS board member, recently rotated off",
+      "wealth_source": "Founder of Men's Wearhouse (1.8M shares at $37/share = $67M+ disclosed 2013; built into multi-billion-dollar company)",
+      "philanthropic_focus_outside_ions": ["MDMA research", "MAPS network", "Cannabis Prop 19 ($170,500 disclosed)", "Patriotic Millionaires", "Oakland Zoo", "Chabad SF / Bill Graham Menorah Project"],
+      "self_description_as_ions_donor": "Forbes 2016 profile described him as 'betrayed benefactor' — confirming significant past IONS giving",
+      "current_status": "rotated off board but available as warm reactivation target for MDMA/psychedelic-aligned initiatives (Psychedelic & Psi)",
+      "note": "Zimmer's MDMA + cannabis philanthropy makes him the natural bridge to PSFC (Psychedelic Science Funders Collaborative) and Bronner-aligned wealthy donors"
+    },
+    "Dominik": {
+      "name": "David Dominik (former board)",
+      "role": "Long-time IONS board director, recently rotated off",
+      "wealth_source": "Founder/CIO Golden Gate Capital ($20B AUM private equity; >75% personal ownership stake)",
+      "philanthropic_focus_outside_ions": "no public footprint",
+      "current_status": "rotated off board",
+      "note": "LARGEST WEALTH HOLDER EVER ASSOCIATED WITH IONS BOARD. No public philanthropy footprint means either (a) very private giving (likely DAFs) or (b) untapped potential. A Dominik reactivation conversation could be the single highest-leverage move outside of Yampolsky. Harvard Law + Harvard College pedigree; Bain Capital alumnus."
+    },
+    "LeHew": {
+      "name": "Calvin LeHew (still on board)",
+      "wealth_source": "Real-estate development (Cool Springs Galleria; The Factory; multiple Franklin TN historic buildings)",
+      "disclosed_major_gifts": [
+        { "recipient": "Heritage Foundation of Williamson County TN - Old, Old Jail project", "amount": 1000000, "year": "2014" }
+      ],
+      "philanthropic_focus": "geographic — Franklin, TN historic preservation",
+      "note": "Big checks go locally, not to consciousness causes. IONS board role is interest-based. Expect smaller aligned-purpose gifts."
+    },
+    "Temples_legacy": {
+      "name": "Paul N. Temple (deceased 2019) + Diane Temple (Life Director)",
+      "role": "Co-founders 1973; primary financial sustainers for ~46 years",
+      "named_gifts": ["Temple Awards for Creative Altruism (1989-present)"],
+      "estate_timing": "post-2019 distribution window",
+      "note": "Paulina Yampolsky is the next-generation conduit. See full Yampolsky profile."
+    }
+  }
+}
